@@ -1,4 +1,12 @@
 @echo off
+setlocal
 cd /d "%~dp0"
-".venv\Scripts\python.exe" check_connection.py
+set "SIGNAL_LAB_PYTHON=.venv-home\Scripts\python.exe"
+if not exist "%SIGNAL_LAB_PYTHON%" set "SIGNAL_LAB_PYTHON=.venv\Scripts\python.exe"
+if not exist "%SIGNAL_LAB_PYTHON%" (
+  echo Chua co moi truong Python. Tao .venv-home va cai requirements.txt truoc.
+  pause
+  exit /b 1
+)
+"%SIGNAL_LAB_PYTHON%" check_connection.py
 pause

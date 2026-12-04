@@ -1,0 +1,28 @@
+{
+  "schema": "ppt-master.source_to_md.profile.v1",
+  "converter": "ppt_to_md.py",
+  "conversion_type": "pptx",
+  "source": {
+    "path": "D:/Project/IOT/presentation-output/Signal_Lab_12_Trang_20261109/Signal_Lab_12_Trang.pptx",
+    "name": "Signal_Lab_12_Trang.pptx",
+    "suffix": ".pptx",
+    "kind": "file",
+    "exists": true,
+    "size_bytes": 448595
+  },
+  "outputs": {
+    "markdown": "readback.md",
+    "asset_dir": "readback_files",
+    "image_manifest": "readback_files/image_manifest.json",
+    "image_count": 3
+  },
+  "markdown": {
+    "line_count": 480,
+    "char_count": 12268,
+    "heading_count": 25,
+    "table_count": 0,
+    "image_ref_count": 3,
+    "link_count": 0
+  },
+  "warnings": []
+}

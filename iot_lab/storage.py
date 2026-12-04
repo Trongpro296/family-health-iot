@@ -3,6 +3,7 @@ from pymongo import MongoClient, ASCENDING
 from pymongo.errors import DuplicateKeyError, CollectionInvalid
 from pymongo.write_concern import WriteConcern
 import config
+from data_tombstones import reject_session,session_deleted
 
 
 class ConflictError(ValueError): pass
@@ -17,6 +18,11 @@ class MongoStore:
         self.db=self.client[database or config.MONGO_DB]
 
     def ping(self): self.client.admin.command("ping")
+
+    def health_records(self):
+        """DATA-02: explicit repository access; does not provision on startup."""
+        from health_records import HealthRecords
+        return HealthRecords(self.db)
 
     def setup(self):
         self.ping()
@@ -40,6 +46,7 @@ class MongoStore:
         self.db.processed_registry.create_index("expires_at",expireAfterSeconds=0)
 
     def save_raw(self,record):
+        data=record['data'];reject_session(self.db,data['device_id'],data['session_id'])
         document={**record,"expires_at":record["ts"]+timedelta(days=config.RETENTION_DAYS),"projected":False}
         collection=self.db.get_collection("raw_inbox",write_concern=WriteConcern(w=1,j=True))
         try:
@@ -50,17 +57,30 @@ class MongoStore:
             if not existing or existing["digest"]!=record["digest"]:
                 raise ConflictError("same device/session/batch with different contents")
             fresh=False
+        if session_deleted(self.db,data['device_id'],data['session_id']):
+            collection.delete_one({'_id':record['_id']})
+            reject_session(self.db,data['device_id'],data['session_id'])
         return fresh
 
-    def project_pending(self,limit=100):
+    def project_pending(self,limit=100,*,sessions=None):
         # Run ONE collector instance. Raw inbox is durable source of truth.
         # A crash may replay a TS insert: every reader deduplicates by batch_id.
         n=0
-        for row in self.db.raw_inbox.find({"projected":False}).sort("ts",1).limit(limit):
+        pending={"projected":False}
+        if sessions is not None:
+            if not sessions:return 0
+            pending['$or']=[{'meta.device_id':device,'session_id':sid} for device,sid in sessions]
+        for row in self.db.raw_inbox.find(pending).sort("ts",1).limit(limit):
+            device=row['meta']['device_id'];session=row['session_id']
+            if session_deleted(self.db,device,session):
+                self.db.raw_inbox.delete_one({'_id':row['_id']});continue
             if not self.db.raw_timeseries.find_one({"batch_id":row["_id"]},{"_id":1}):
                 doc={k:v for k,v in row.items() if k not in ("_id","projected","expires_at")}
                 doc["batch_id"]=row["_id"]
                 self.db.raw_timeseries.insert_one(doc)
+            if session_deleted(self.db,device,session):
+                self.db.raw_timeseries.delete_many({'meta.device_id':device,'session_id':session})
+                self.db.raw_inbox.delete_one({'_id':row['_id']});continue
             self.db.raw_inbox.update_one({"_id":row["_id"]},{"$set":{"projected":True}})
             n+=1
         return n
@@ -84,6 +104,7 @@ class MongoStore:
             {"$sort":{"ts":-1}},{"$limit":100}]))
 
     def packets(self,device,session,processed=False):
+        if session_deleted(self.db,device,session):return []
         name="processed_timeseries" if processed else "raw_timeseries"
         return list(self.db[name].aggregate([
             {"$match":{"meta.device_id":device,"session_id":session}},

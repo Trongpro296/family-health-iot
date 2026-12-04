@@ -1,0 +1,1 @@
+Phương ánA và các font/màu/canvas giữ theo phê duyệt trước. Người dùng cho phép cập nhật nội dung và thêm trang ngày09/11/2026; bản này22trang, không yêu cầu duyệt thiết kế lại. Chi tiết trong Plan_Review.md và design_spec.md.

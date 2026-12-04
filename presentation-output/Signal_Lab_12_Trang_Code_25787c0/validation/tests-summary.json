@@ -1,0 +1,27 @@
+[
+  {
+    "name": "unit",
+    "exit_code": 0,
+    "tail": "_does_not_return_saved_ack) ... ok\r\ntest_native_fall_sequence (test_wearable.WearableProtocolTests.test_native_fall_sequence) ... ok\r\ntest_remote_clear_confirmed_only_by_matching_device_event (test_wearable.WearableProtocolTests.test_remote_clear_confirmed_only_by_matching_device_event) ... ok\r\ntest_replay_idempotent_and_cleared_never_reopens (test_wearable.WearableProtocolTests.test_replay_idempotent_and_cleared_never_reopens) ... ok\r\ntest_validate_topic_and_types (test_wearable.WearableProtocolTests.test_validate_topic_and_types) ... ok\r\n\r\n----------------------------------------------------------------------\r\nRan 52 tests in 2.676s\r\n\r\nOK\r\n"
+  },
+  {
+    "name": "ui",
+    "exit_code": 0,
+    "tail": "Loading Streamlit test runtime\r\nRunning dashboard\r\nUI passed: 3 research metrics, 4 tabs, visible demo and clinical limits\r\n2026-11-09 23:12:51.921 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.\r\n"
+  },
+  {
+    "name": "mongo_ui",
+    "exit_code": 0,
+    "tail": "Mongo UI passed: demo -> MongoDB, create/disable/delete schedule, mark read, save thresholds; no real DB writes\r\n2026-11-09 23:12:57.459 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.\r\n"
+  },
+  {
+    "name": "extended_ui",
+    "exit_code": 0,
+    "tail": "Extended UI PASS: sources/devices/sessions/time filter, no data, auto update toggle, processed data, invalid/valid schedule forms, edit/re-enable, invalid/valid thresholds, unread filter, raw plot settings, persisted state. No production writes.\r\n2026-11-09 23:13:03.146 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.\r\n"
+  },
+  {
+    "name": "system",
+    "exit_code": 0,
+    "tail": "can be ignored when running in bare mode.\r\nok\r\ntest_11_worker_runs_without_an_open_web_session (__main__.SystemTests.test_11_worker_runs_without_an_open_web_session) ... ok\r\ntest_12_database_write_failure_never_produces_saved_ack (__main__.SystemTests.test_12_database_write_failure_never_produces_saved_ack) ... ERROR:collector:Mongo write failed: no application ACK; publisher must retry\r\nok\r\ntest_13_wrong_device_measurement_does_not_complete_schedule (__main__.SystemTests.test_13_wrong_device_measurement_does_not_complete_schedule) ... ok\r\n\r\n----------------------------------------------------------------------\r\nRan 13 tests in 6.047s\r\n\r\nOK\r\n"
+  }
+]

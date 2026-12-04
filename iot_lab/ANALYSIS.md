@@ -1,6 +1,6 @@
 # Phân tích phiên IR/RED và nhiệt độ trên web
 
-Phiên bản `ppg-research-v1`, ngày02/11/2026. Thuật toán trong `physiology.py` chạy khi xem web, dùng raw từ MongoDB; không yêu cầu quyền ghi Atlas và không sửa firmware. Không ghi đè raw hoặc tự lưu các ước tính vào database. Có thể tải JSON phân tích trên tab Dữ liệu thô.
+Phiên bản hiện tại `ppg-research-v3`, cập nhật 29/11/2026: profile thử nghiệm có nhãn và đối chiếu ứng viên chu kỳ đôi; profile strict giữ các ngưỡng nền v1 mô tả bên dưới. Xem [cấu hình LED và ngưỡng thử](../docs/PPG_THU_NGHIEM_LED_VA_CHAT_LUONG.md) để biết khác biệt. Thuật toán trong `physiology.py` chạy khi xem web, dùng raw từ MongoDB; không yêu cầu quyền ghi Atlas. Không ghi đè raw hoặc tự lưu các ước tính khi xem web. Có thể tải JSON phân tích trên tab Dữ liệu.
 
 ## 1. Nhiệt độ: dùng trung vị, không dùng mẫu cuối hoặc lấy cực đại
 
@@ -62,3 +62,26 @@ Kiểm tra:
 ```
 
 Tests dùng waveform tổng hợp có nhịp biết trước, hai cực tính/tần số mẫu khác nhau; kiểm tra ratio, khoảng ngưỡng, gap, clipping, flatline, nhiễu, hai kênh bất đồng và median nhiệt độ có mẫu lệch. Đây không phải kiểm chứng độ chính xác trên người hoặc so với SaO₂.
+
+## 5. Dò đỉnh theo cửa sổ trên web — 30/11/2026
+
+`window_ppg.py` / `web-window-ppg-v1` chỉ được web gọi khi bật **Dò đỉnh và đối chiếu cửa sổ** (mặc định bật). Tắt lựa chọn này để đối chiếu với thuật toán cũ. Không đổi firmware, raw, database hoặc thuật toán mặc định của collector/monitoring.
+
+- Lọc Butterworth bậc 3, 0,5–3,5 Hz, lọc hai chiều offline; Elgendi/NeuroKit2 0.3.0 dò đỉnh ở cả hai cực tính, loại 0,75 giây ở hai đầu cửa sổ. Kiểm tra raw phẳng, clipping, khoảng nhịp và bằng chứng tự tương quan gần chu kỳ đo từ đỉnh. Không ép chu kỳ về cực đại tự tương quan toàn phiên hoặc tự nhân đôi/chia đôi BPM.
+- Cửa sổ 10 giây, bước 1 giây; cần hai cửa sổ liên tiếp thống nhất trong max(5 bpm, 10%). Nếu các cặp hợp lệ tạo nhóm nhịp khác nhau quá max(8 bpm, 15%), không chọn một nhóm để báo số. Các cửa sổ chồng lấn chỉ kiểm tra nhất quán, không phải phép đo độc lập.
+- Dùng profile strict/experimental đã cấu hình: experimental AC≥0,25, CV≤0,40, sai khác chu kỳ đỉnh/tự tương quan ≤max(10 bpm,20%), tương quan RED/IR≥0,70. Không thay công thức SpO₂, không ép vào 95–100%. Kênh IR có thể cho BPM khi RED lỗi; nếu hai kênh đều đạt nhưng nhịp khác nhau thì loại cửa sổ. SpO₂ cần RED đạt và hai cửa sổ có SpO₂ lệch không quá 2 điểm phần trăm.
+- Trả version, method, profile, giới hạn, từng ứng viên/cực tính, cửa sổ chọn, vị trí đỉnh; web hiển thị bảng và chấm đỉnh để kiểm tra. CSV/raw không bị thay đổi. Không gán mức sức khỏe từ kết quả thuật toán mới; SpO₂ vẫn chưa hiệu chuẩn.
+
+Kiểm thử: **62 test PASS**, gồm 54 test nền hiện tại và 8 test bộ phân tích/giao diện mới. Chạy riêng: `.\.venv-home\Scripts\python.exe -B -m unittest discover -s tests -p test_window_ppg.py -v`. Có kiểm tra nhịp biết trước ở nhiều Fs/cực tính, nhiễu, phẳng/clipping/mất mẫu, IR tốt/RED lỗi, hai kênh khác nhịp, nhiều nhóm cửa sổ bất đồng, bảo toàn raw/nhiệt độ và UI bật/tắt đối chiếu thuật toán cũ. Các test thích nghi trước đây kiểm tra một luồng đã được khôi phục về bản cũ, không đại diện đường phân tích web mới này. Log kiểm tra hiện tại: `data/web-window-regression.log`.
+
+Đối chiếu chỉ đọc 6 phiên thật gần nhất: phiên `esp32-01-5f2e2a2ac4366bd6-1` có ứng viên ở sáu cửa sổ khoảng 78–83 bpm; cặp chọn 0–11 giây cho khoảng 78,9 bpm, SpO₂ chưa đạt. Năm phiên còn lại chưa đủ nhất quán. Đây là kết quả thuật toán trên dữ liệu đã lưu, **chưa có máy tham chiếu đồng thời để xác nhận nhịp thật**. Chi tiết local: `data/latest-web-quality.json`; không ghi ngược kết quả hoặc sửa dữ liệu Atlas.
+
+### Cập nhật chọn cực tính v2 — 30/11/2026
+
+`web-window-ppg-v2` tách ứng viên theo cực tính cho toàn phiên. Mỗi track cần ít nhất hai cửa sổ liên tiếp và khoảng nhịp giữa các cửa sổ nhất quán; nếu chưa đạt CV≤0,25/AC≥0,5 thì cần ít nhất ba cửa sổ liên tiếp. Hai track gần cùng nhịp được chọn bằng CV; hai track khác nhịp chỉ chọn khi bên thắng có ≥3 cửa sổ liên tiếp, số cửa sổ không ít hơn bên kia, median CV≤65% bên kia và tốt hơn ít nhất 0,08, median AC không kém quá 0,05. Không đổi cực tính theo từng cửa sổ. Các ngưỡng lựa chọn này là điều kiện kỹ thuật thử nghiệm, chưa được kiểm chứng độ chính xác trên người.
+
+Kiểm tra tự tương quan luôn lưu thêm giá trị đúng khoảng nhịp ứng viên. Ngoài cực đại rời rạc, cho phép đỉnh rộng/plateau khi toàn vùng ±5% lag đạt ngưỡng AC hiện tại và giá trị tại lag ứng viên ≥95% giá trị lớn nhất vùng; không hạ ngưỡng AC. Bổ sung kiểm tra phổ raw: năng lượng 0,5–8 Hz (có hài hình dạng mạch) phải chiếm ≥50% năng lượng từ 0,5 Hz trở lên, nhằm hạn chế nhiễu phổ rộng bị bộ lọc biến thành đỉnh đều. Bộ lọc dò thời điểm đỉnh vẫn 0,5–3,5 Hz.
+
+Kết quả kiểm thử v2: **67 test PASS**, gồm 54 test nền hiện tại và 13 test detector/UI. Có ca ưu thế cực tính rõ, bằng chứng tương đương phải từ chối, không đổi cực tính để ghép hai nhóm nhịp, hai cửa sổ yếu chưa đủ, kiểm tra plateau và 22 seed nhiễu trắng ở Fs100. Đây không chứng minh loại được mọi kiểu nhiễu.
+
+Đối chiếu 6 phiên chỉ đọc: phiên 17:29 (`esp32-01-1b2826bdb4557772-1`) chọn IR cực tính +1, ba cửa sổ liên tiếp, cặp 4–15 giây cho **78,2 bpm**; RED chưa đạt nên SpO₂ trống. Phiên 16:25 vẫn **78,9 bpm**; bốn phiên còn lại chưa đạt. Không ghi kết quả ngược lên Atlas. Bảng chọn cực tính, CV/AC và lý do chọn được thêm vào phần chi tiết web; collector, firmware và raw giữ nguyên.

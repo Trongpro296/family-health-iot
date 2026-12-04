@@ -1,0 +1,29 @@
+{
+  "source": "D:\\Project\\IOT\\bao-cao-IoT-cap-nhat-code-02-11-2026.docx",
+  "output": "D:\\Project\\IOT\\bao-cao-IoT-cap-nhat-code-09-11-2026.docx",
+  "source_sha256": "47116152c413e2a0fe4af3d1b69e44aba8ad129ee8767bc823459dff3ae88aa7",
+  "commit": "1fde7f0922181ff1e33b64a37bf2461ed1f48242",
+  "styles_unchanged": true,
+  "numbering_unchanged": true,
+  "sections_unchanged": true,
+  "front_matter_unchanged": true,
+  "references_unchanged": true,
+  "new_figures": 9,
+  "new_tables": 4,
+  "unittest": {
+    "run": 33,
+    "passed": 33,
+    "skipped": 0
+  },
+  "hardware_verified": false,
+  "changed_original_parts": [
+    "[Content_Types].xml",
+    "word/document.xml",
+    "word/_rels/document.xml.rels",
+    "word/settings.xml"
+  ],
+  "page_count": 31,
+  "visual_qa": "All 31 pages inspected at full render size; final diagram fix changes only page 14; no blank overflow pages, clipped content or stranded headings in authored chapters. Existing front matter and reference placeholders remain user-owned.",
+  "renderer": "Native Microsoft Word PDF export after bundled renderer unavailable; bundled pypdfium2 PNG rasterization",
+  "output_sha256": "fc6339dfe70d5547d4de1628f181352fa3b3d9685bca212672a58114f498c48b"
+}

@@ -1,0 +1,338 @@
+[
+  {
+    "output": 1,
+    "source": 1,
+    "presenter": 1,
+    "changes": []
+  },
+  {
+    "output": 2,
+    "source": 2,
+    "presenter": 1,
+    "changes": [
+      {
+        "before": "02 / 22",
+        "after": "02 / 21",
+        "type": "footer"
+      }
+    ]
+  },
+  {
+    "output": 3,
+    "source": 3,
+    "presenter": 1,
+    "changes": [
+      {
+        "before": "03 / 22",
+        "after": "03 / 21",
+        "type": "footer"
+      }
+    ]
+  },
+  {
+    "output": 4,
+    "source": 5,
+    "presenter": 1,
+    "changes": [
+      {
+        "before": "05",
+        "after": "04",
+        "type": "badge"
+      },
+      {
+        "before": "05 / 22",
+        "after": "04 / 21",
+        "type": "footer"
+      }
+    ]
+  },
+  {
+    "output": 5,
+    "source": 15,
+    "presenter": 1,
+    "changes": [
+      {
+        "before": "15",
+        "after": "05",
+        "type": "badge"
+      },
+      {
+        "before": "15 / 22",
+        "after": "05 / 21",
+        "type": "footer"
+      }
+    ]
+  },
+  {
+    "output": 6,
+    "source": 16,
+    "presenter": 1,
+    "changes": [
+      {
+        "before": "16",
+        "after": "06",
+        "type": "badge"
+      },
+      {
+        "before": "16 / 22",
+        "after": "06 / 21",
+        "type": "footer"
+      }
+    ]
+  },
+  {
+    "output": 7,
+    "source": 17,
+    "presenter": 1,
+    "changes": [
+      {
+        "before": "17",
+        "after": "07",
+        "type": "badge"
+      },
+      {
+        "before": "17 / 22",
+        "after": "07 / 21",
+        "type": "footer"
+      }
+    ]
+  },
+  {
+    "output": 8,
+    "source": 18,
+    "presenter": 1,
+    "changes": [
+      {
+        "before": "18",
+        "after": "08",
+        "type": "badge"
+      },
+      {
+        "before": "18 / 22",
+        "after": "08 / 21",
+        "type": "footer"
+      }
+    ]
+  },
+  {
+    "output": 9,
+    "source": 20,
+    "presenter": 1,
+    "changes": [
+      {
+        "before": "20",
+        "after": "09",
+        "type": "badge"
+      },
+      {
+        "before": "20 / 22",
+        "after": "09 / 21",
+        "type": "footer"
+      }
+    ]
+  },
+  {
+    "output": 10,
+    "source": 4,
+    "presenter": 2,
+    "changes": [
+      {
+        "before": "04",
+        "after": "10",
+        "type": "badge"
+      },
+      {
+        "before": "04 / 22",
+        "after": "10 / 21",
+        "type": "footer"
+      }
+    ]
+  },
+  {
+    "output": 11,
+    "source": 6,
+    "presenter": 2,
+    "changes": [
+      {
+        "before": "06",
+        "after": "11",
+        "type": "badge"
+      },
+      {
+        "before": "06 / 22",
+        "after": "11 / 21",
+        "type": "footer"
+      }
+    ]
+  },
+  {
+    "output": 12,
+    "source": 7,
+    "presenter": 2,
+    "changes": [
+      {
+        "before": "07",
+        "after": "12",
+        "type": "badge"
+      },
+      {
+        "before": "07 / 22",
+        "after": "12 / 21",
+        "type": "footer"
+      }
+    ]
+  },
+  {
+    "output": 13,
+    "source": 8,
+    "presenter": 2,
+    "changes": [
+      {
+        "before": "08",
+        "after": "13",
+        "type": "badge"
+      },
+      {
+        "before": "08 / 22",
+        "after": "13 / 21",
+        "type": "footer"
+      }
+    ]
+  },
+  {
+    "output": 14,
+    "source": 9,
+    "presenter": 2,
+    "changes": [
+      {
+        "before": "09",
+        "after": "14",
+        "type": "badge"
+      },
+      {
+        "before": "09 / 22",
+        "after": "14 / 21",
+        "type": "footer"
+      }
+    ]
+  },
+  {
+    "output": 15,
+    "source": 10,
+    "presenter": 2,
+    "changes": [
+      {
+        "before": "10",
+        "after": "15",
+        "type": "badge"
+      },
+      {
+        "before": "10 / 22",
+        "after": "15 / 21",
+        "type": "footer"
+      }
+    ]
+  },
+  {
+    "output": 16,
+    "source": 11,
+    "presenter": 2,
+    "changes": [
+      {
+        "before": "11",
+        "after": "16",
+        "type": "badge"
+      },
+      {
+        "before": "11 / 22",
+        "after": "16 / 21",
+        "type": "footer"
+      }
+    ]
+  },
+  {
+    "output": 17,
+    "source": 12,
+    "presenter": 2,
+    "changes": [
+      {
+        "before": "12",
+        "after": "17",
+        "type": "badge"
+      },
+      {
+        "before": "12 / 22",
+        "after": "17 / 21",
+        "type": "footer"
+      }
+    ]
+  },
+  {
+    "output": 18,
+    "source": 13,
+    "presenter": 2,
+    "changes": [
+      {
+        "before": "13",
+        "after": "18",
+        "type": "badge"
+      },
+      {
+        "before": "13 / 22",
+        "after": "18 / 21",
+        "type": "footer"
+      }
+    ]
+  },
+  {
+    "output": 19,
+    "source": 14,
+    "presenter": 2,
+    "changes": [
+      {
+        "before": "14",
+        "after": "19",
+        "type": "badge"
+      },
+      {
+        "before": "14 / 22",
+        "after": "19 / 21",
+        "type": "footer"
+      }
+    ]
+  },
+  {
+    "output": 20,
+    "source": 19,
+    "presenter": 2,
+    "changes": [
+      {
+        "before": "19",
+        "after": "20",
+        "type": "badge"
+      },
+      {
+        "before": "19 / 22",
+        "after": "20 / 21",
+        "type": "footer"
+      }
+    ]
+  },
+  {
+    "output": 21,
+    "source": 21,
+    "presenter": 2,
+    "changes": [
+      {
+        "before": "22",
+        "after": "21",
+        "type": "badge"
+      },
+      {
+        "before": "22 / 22",
+        "after": "21 / 21",
+        "type": "footer"
+      }
+    ]
+  }
+]

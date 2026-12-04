@@ -7,6 +7,7 @@ import pandas as pd
 from sklearn.preprocessing import MinMaxScaler
 from frames import frames
 from storage import MongoStore
+from data_tombstones import reject_session,session_deleted
 import config
 
 VERSION="lab-preprocess-v1"
@@ -42,6 +43,7 @@ def main():
     parser=argparse.ArgumentParser()
     parser.add_argument("--device",required=True);parser.add_argument("--session",required=True)
     args=parser.parse_args();store=MongoStore();store.setup()
+    reject_session(store.db,args.device,args.session)
     packets=store.packets(args.device,args.session)
     samples,temps,quality=frames(packets)
     processed,temperature=transform(samples,temps)
@@ -54,7 +56,11 @@ def main():
     doc={"batch_id":key,"ts":now,"meta":{"device_id":args.device},"session_id":args.session,
          "version":VERSION,"input_hash":input_hash,"frame":processed,"temperature_resampled":temperature,
          "quality":quality,"data":{"sample_start_index":0}}
+    reject_session(store.db,args.device,args.session)
     store.db.processed_timeseries.insert_one(doc)
+    if session_deleted(store.db,args.device,args.session):
+        store.db.processed_timeseries.delete_many({'meta.device_id':args.device,'session_id':args.session})
+        reject_session(store.db,args.device,args.session)
     store.db.processed_registry.replace_one({"_id":key},{"_id":key,"input_hash":input_hash,
         "expires_at":now+timedelta(days=config.RETENTION_DAYS)},upsert=True)
     print(f"Saved {len(processed)} processed samples; raw unchanged")

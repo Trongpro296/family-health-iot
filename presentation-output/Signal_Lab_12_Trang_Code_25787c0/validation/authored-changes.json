@@ -1,0 +1,167 @@
+[
+  {
+    "slide": 2,
+    "before": "Xem ước tính và yêu cầutắt báo động từ web.",
+    "after": "Đặt lịch và nhắc đo,\nxem cảnh báo trên web."
+  },
+  {
+    "slide": 3,
+    "before": "PPG và cảnh báo độc lập",
+    "after": "Collector xử lý nền"
+  },
+  {
+    "slide": 3,
+    "before": "Raw: khảo sát / ước tính",
+    "after": "Lịch đo / thông báo / ngưỡng"
+  },
+  {
+    "slide": 3,
+    "before": "Event: SOS / nghi ngã",
+    "after": "Kiểm tra mỗi 15 giây"
+  },
+  {
+    "slide": 3,
+    "before": "Tuyến dữ liệu có code triển khai; trạng thái cloud online cần kiểm chứng riêng.",
+    "after": "Worker chạy khi đóng web; raw và SOS/ngã vẫn dùng luồng ACK hiện có."
+  },
+  {
+    "slide": 4,
+    "before": "Mức kích LOW",
+    "after": "Báo động / nhắc; LOW"
+  },
+  {
+    "slide": 5,
+    "before": "Đỏ: báo động; lá: gửi; lam: đo. Giám sát và mạng chạy trên hai task.",
+    "after": "Lời nhắc chỉ phát còi; RESET vẫn yêu cầu một lượt đo."
+  },
+  {
+    "slide": 8,
+    "before": "Cảnh báo và tắt từ web",
+    "after": "Lịch đo, nhắc còi và cảnh báo"
+  },
+  {
+    "slide": 8,
+    "before": "NVS giữ sự kiện đến event_ack. active=1, cleared=2; revision cũ không mở lại.",
+    "after": "Collector kiểm tra lịch 15 giây/lượt; nhắc đến giờ hoặc bỏ lịch qua control/control_ack."
+  },
+  {
+    "slide": 8,
+    "before": "Streamlit",
+    "after": "Lịch đo"
+  },
+  {
+    "slide": 8,
+    "before": "Tạo alert_commands",
+    "after": "Giờ / ngày / khoảng chờ"
+  },
+  {
+    "slide": 8,
+    "before": "command • QoS 1",
+    "after": "control • QoS 1"
+  },
+  {
+    "slide": 8,
+    "before": "Khớp event + lệnh còn hạn",
+    "after": "16 ID NVS / còi tối đa 10 giây"
+  },
+  {
+    "slide": 8,
+    "before": "Ghi cleared → gửi event có command_id → máy chủ xác nhận",
+    "after": "control_ack: thiết bị chấp nhận lời nhắc, chưa xác nhận đã đo"
+  },
+  {
+    "slide": 8,
+    "before": "queued → sent → confirmed",
+    "after": "pending → published → confirmed"
+  },
+  {
+    "slide": 8,
+    "before": "Hết 60 giây chưa xác nhận → unconfirmed",
+    "after": "Broker nhận ≠ ESP32 nhận"
+  },
+  {
+    "slide": 8,
+    "before": "Bấm nút chưa có nghĩa đã tắt; chỉ xác nhận khi nhận sự kiện từ ESP32.",
+    "after": "Nhắc còi không tự bắt đầu đo; ACK chưa chứng minh người dùng đã nghe hoặc đã đo."
+  },
+  {
+    "slide": 8,
+    "before": "event_ack xác nhận lưu; lệnh tắt không retain và cần đồng hồ hợp lệ.",
+    "after": "SOS/ngã ưu tiên; tắt báo động vẫn dùng command → cleared khớp."
+  },
+  {
+    "slide": 9,
+    "before": "Lưu processed riêng, giữ raw để đối chiếu.",
+    "after": "Lưu processed; Monitor ghi tóm tắt phiên."
+  },
+  {
+    "slide": 9,
+    "before": "SpO₂ chưa hiệu chuẩn; nhiệt độ bề mặt không phải thân nhiệt.",
+    "after": "SpO₂ chưa hiệu chuẩn; Monitor chỉ cảnh báo chỉ số hợp lệ."
+  },
+  {
+    "slide": 10,
+    "before": "Dashboard từ code hiện tại",
+    "after": "Dashboard bốn tab"
+  },
+  {
+    "slide": 10,
+    "before": "Web vừa chạy lại: chọn phiên, xem ước tính và lý do chất lượng, xuất dữ liệu.",
+    "after": "Tổng quan, Lịch đo, Thông báo và Dữ liệu; giao diện chụp từ code mới."
+  },
+  {
+    "slide": 10,
+    "before": "Phiên và cảnh báo",
+    "after": "Theo dõi trên web"
+  },
+  {
+    "slide": 10,
+    "before": "01 Nguồn / thiết bị / phiên",
+    "after": "01 Tổng quan / chỉ số"
+  },
+  {
+    "slide": 10,
+    "before": "02 Ba thẻ chỉ số nghiên cứu",
+    "after": "02 Lịch đo theo thiết bị"
+  },
+  {
+    "slide": 10,
+    "before": "03 Panel SOS / nghi ngã",
+    "after": "03 Thông báo / SOS / ngã"
+  },
+  {
+    "slide": 10,
+    "before": "04 Tắt từ web / xuất dữ liệu",
+    "after": "04 Dữ liệu / CSV / JSON"
+  },
+  {
+    "slide": 10,
+    "before": "Panel có cả khi chưa có PPG.",
+    "after": "Ngưỡng cảnh báo cấu hình riêng."
+  },
+  {
+    "slide": 11,
+    "before": "Phần mềm đã kiểm tra; phần cứng cần log cùng phiên và cùng sự kiện.",
+    "after": "Đã chạy lại tại commit 25787c0: có kiểm thử lịch đo, nhắc còi và giao diện mới."
+  },
+  {
+    "slide": 11,
+    "before": "33 kiểm thử tự động đạt; UI chạy riêng đạt",
+    "after": "Đạt: 52 test tự động, 13 ca MQTT tích hợp và các bài UI"
+  },
+  {
+    "slide": 11,
+    "before": "Chưa có bằng chứng toàn tuyến phần cứng hoặc đánh giá sai số trên người.",
+    "after": "MQTT loopback thật; MongoDB và thiết bị giả lập. Chưa kiểm chứng mạch thật."
+  },
+  {
+    "slide": 12,
+    "before": "Giám sát liên tục, phân tích theo phiên.",
+    "after": "Giám sát, lịch đo và phân tích theo phiên."
+  },
+  {
+    "slide": 12,
+    "before": "Có mã nguồn và kiểm thử; cần kiểm chứng phần cứng, hiệu chỉnh ngã và chỉ số.",
+    "after": "Có lịch đo, thông báo và nhắc còi; cần kiểm chứng phần cứng và các chỉ số."
+  }
+]

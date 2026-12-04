@@ -1,0 +1,250 @@
+{
+  "schema_version": 1,
+  "questionnaire_version": "respiratory-intake-draft-v1",
+  "title": "Khai nhận triệu chứng hô hấp ban đầu (Dự thảo minh họa)",
+  "symptom_group": "respiratory",
+  "review_status": "demo_only",
+  "rules_status": "unreviewed",
+  "target_population": "Người trưởng thành từ 18 tuổi trở lên có triệu chứng hô hấp tại điểm đo",
+  "disclaimer": "Bộ câu hỏi và quy tắc sàng lọc chưa qua rà soát chuyên môn. Chỉ hỗ trợ ghi nhận thông tin và chạy chế độ minh họa trên hồ sơ giả; không thay thế thăm khám, chẩn đoán hoặc chỉ định điều trị.",
+  "sources": [
+    {
+      "id": "src_nice_ng237",
+      "title": "NICE NG237 — Suspected acute respiratory infection in over 16s: assessment at first presentation and initial management (Recommendations)",
+      "url": "https://www.nice.org.uk/guidance/ng237/chapter/Recommendations",
+      "checked_at": "2026-11-30",
+      "access_note": "Trang trả HTTP 403 qua công cụ tự động khi lập kế hoạch; cần người có chuyên môn đọc trực tiếp và rà soát trước khi bật quy tắc cho người thật.",
+      "usage": "Tham chiếu khung câu hỏi triệu chứng hô hấp, diễn biến và dấu hiệu cần chú ý cho người trưởng thành."
+    },
+    {
+      "id": "src_fda_oximeter",
+      "title": "FDA — Pulse Oximeter Accuracy and Limitations: FDA Safety Communication",
+      "url": "https://www.fda.gov/medical-devices/products-and-medical-procedures/pulse-oximeters",
+      "checked_at": "2026-11-30",
+      "access_note": "Đã đọc trực tiếp ngày 30/11/2026.",
+      "usage": "Nêu giới hạn đo SpO2 nguyên mẫu (chưa hiệu chuẩn, ảnh hưởng bởi cử động, tưới máu kém, sắc tố da); không dùng để trấn an hoặc hạ mức chú ý từ triệu chứng."
+    },
+    {
+      "id": "src_internal_analysis",
+      "title": "Signal Lab — ANALYSIS.md & THUAT_TOAN_BPM_SPO2_VA_NGUONG_THAM_KHAO.md",
+      "url": "iot_lab/ANALYSIS.md",
+      "checked_at": "2026-12-01",
+      "access_note": "Tài liệu kỹ thuật nội bộ dự án.",
+      "usage": "Xác định PPG chỉ là ước tính nghiên cứu, MLX90614 là nhiệt độ bề mặt/vật thể (không suy sốt), không có ECG/huyết áp/nhịp thở kiểm chứng."
+    }
+  ],
+  "sections": [
+    {
+      "id": "context_scope",
+      "title": "Hoàn cảnh, diễn biến và phạm vi áp dụng",
+      "description": "Ghi nhận bối cảnh khởi phát, diễn biến và các yếu tố ngoài phạm vi bộ câu hỏi người trưởng thành thông thường."
+    },
+    {
+      "id": "respiratory_symptoms",
+      "title": "Triệu chứng hô hấp và dấu hiệu cần chú ý",
+      "description": "Luôn giữ nguyên lựa chọn Có / Không / Chưa rõ. Không suy diễn câu bỏ trống hoặc Chưa rõ thành Không."
+    }
+  ],
+  "questions": [
+    {
+      "id": "symptom_course",
+      "section": "context_scope",
+      "kind": "choice",
+      "label": "Diễn biến triệu chứng so với lúc mới bắt đầu",
+      "help": "Chọn hướng thay đổi chính kể từ khi khởi phát.",
+      "required": true,
+      "show_if": null,
+      "source_id": "src_nice_ng237",
+      "review_status": "demo_only",
+      "options": [
+        {"value": "improving", "label": "Đang đỡ dần"},
+        {"value": "stable", "label": "Ổn định, ít thay đổi"},
+        {"value": "worsening", "label": "Đang nặng hơn"},
+        {"value": "fluctuating", "label": "Lúc tăng lúc giảm"},
+        {"value": "unknown", "label": "Chưa rõ"}
+      ]
+    },
+    {
+      "id": "activity_impact",
+      "section": "context_scope",
+      "kind": "choice",
+      "label": "Mức ảnh hưởng tới sinh hoạt hằng ngày",
+      "help": "Mức độ ảnh hưởng tới việc ăn uống, nói chuyện, đi lại hoặc nghỉ ngơi.",
+      "required": true,
+      "show_if": null,
+      "source_id": "src_nice_ng237",
+      "review_status": "demo_only",
+      "options": [
+        {"value": "none", "label": "Không ảnh hưởng"},
+        {"value": "mild", "label": "Nhẹ — vẫn tự sinh hoạt bình thường"},
+        {"value": "moderate", "label": "Trung bình — phải giảm hoạt động"},
+        {"value": "severe", "label": "Nhiều — hạn chế rõ rệt, cần hỗ trợ"},
+        {"value": "unknown", "label": "Chưa rõ"}
+      ]
+    },
+    {
+      "id": "symptom_context",
+      "section": "context_scope",
+      "kind": "choice",
+      "label": "Hoàn cảnh xuất hiện hoặc yếu tố liên quan",
+      "help": "Ghi nhận bối cảnh nổi bật quanh thời điểm xuất hiện triệu chứng.",
+      "required": false,
+      "show_if": null,
+      "source_id": "src_nice_ng237",
+      "review_status": "demo_only",
+      "options": [
+        {"value": "rest", "label": "Xuất hiện khi đang nghỉ ngơi"},
+        {"value": "exertion", "label": "Xuất hiện sau gắng sức hoặc đi lại"},
+        {"value": "contact_illness", "label": "Sau tiếp xúc người có triệu chứng hô hấp"},
+        {"value": "weather_env", "label": "Thay đổi thời tiết, khói bụi hoặc lạnh"},
+        {"value": "other", "label": "Hoàn cảnh khác (ghi ở phần ghi chú)"},
+        {"value": "unknown", "label": "Chưa rõ"}
+      ]
+    },
+    {
+      "id": "pregnancy_or_postpartum",
+      "section": "context_scope",
+      "kind": "tri_state",
+      "label": "Hiện đang mang thai hoặc trong giai đoạn hậu sản?",
+      "help": "Dùng để nhận biết trường hợp ngoài phạm vi bộ câu hỏi minh họa người trưởng thành thông thường.",
+      "required": false,
+      "show_if": null,
+      "source_id": "src_nice_ng237",
+      "review_status": "demo_only",
+      "scope_exclusion_on_true": "pregnancy_or_postpartum"
+    },
+    {
+      "id": "home_oxygen_therapy",
+      "section": "context_scope",
+      "kind": "tri_state",
+      "label": "Hiện có đang thở oxy hỗ trợ tại nhà?",
+      "help": "Người đang dùng oxy hỗ trợ nằm ngoài phạm vi áp dụng ngưỡng ước tính SpO2 nguyên mẫu.",
+      "required": false,
+      "show_if": null,
+      "source_id": "src_fda_oximeter",
+      "review_status": "demo_only",
+      "scope_exclusion_on_true": "home_oxygen_therapy"
+    },
+    {
+      "id": "has_cough",
+      "section": "respiratory_symptoms",
+      "kind": "tri_state",
+      "label": "Có bị ho không?",
+      "help": "Chọn Có, Không hoặc Chưa rõ.",
+      "required": true,
+      "show_if": null,
+      "source_id": "src_nice_ng237",
+      "review_status": "demo_only"
+    },
+    {
+      "id": "cough_duration",
+      "section": "respiratory_symptoms",
+      "kind": "choice",
+      "label": "Ho đã kéo dài khoảng bao lâu?",
+      "help": "Chỉ hỏi khi người đến có ho.",
+      "required": true,
+      "show_if": {"question": "has_cough", "equals": true},
+      "source_id": "src_nice_ng237",
+      "review_status": "demo_only",
+      "options": [
+        {"value": "under_3d", "label": "Dưới 3 ngày"},
+        {"value": "3_to_7d", "label": "Từ 3 đến 7 ngày"},
+        {"value": "8_to_21d", "label": "Từ 8 đến 21 ngày"},
+        {"value": "over_21d", "label": "Trên 21 ngày"},
+        {"value": "unknown", "label": "Chưa rõ"}
+      ]
+    },
+    {
+      "id": "cough_productive",
+      "section": "respiratory_symptoms",
+      "kind": "tri_state",
+      "label": "Ho có đờm hoặc dịch tiết rõ không?",
+      "help": "Nhánh bổ sung khi người đến có ho.",
+      "required": false,
+      "show_if": {"question": "has_cough", "equals": true},
+      "source_id": "src_nice_ng237",
+      "review_status": "demo_only"
+    },
+    {
+      "id": "shortness_of_breath",
+      "section": "respiratory_symptoms",
+      "kind": "tri_state",
+      "label": "Có cảm giác khó thở hoặc hụt hơi không?",
+      "help": "Chọn Có, Không hoặc Chưa rõ.",
+      "required": true,
+      "show_if": null,
+      "source_id": "src_nice_ng237",
+      "review_status": "demo_only"
+    },
+    {
+      "id": "breathless_at_rest",
+      "section": "respiratory_symptoms",
+      "kind": "tri_state",
+      "label": "Có khó thở ngay cả khi nghỉ ngơi hoặc khó nói hết câu không?",
+      "help": "Chỉ hỏi khi có cảm giác khó thở.",
+      "required": true,
+      "show_if": {"question": "shortness_of_breath", "equals": true},
+      "source_id": "src_nice_ng237",
+      "review_status": "demo_only",
+      "demo_attention_on_true": true
+    },
+    {
+      "id": "chest_pain_or_pressure",
+      "section": "respiratory_symptoms",
+      "kind": "tri_state",
+      "label": "Có đau tức ngực nặng hoặc cảm giác đè ép vùng ngực không?",
+      "help": "Ghi nhận để lưu ý trước khi tiến hành đo.",
+      "required": true,
+      "show_if": null,
+      "source_id": "src_nice_ng237",
+      "review_status": "demo_only",
+      "demo_attention_on_true": true
+    },
+    {
+      "id": "confusion_or_drowsiness",
+      "section": "respiratory_symptoms",
+      "kind": "tri_state",
+      "label": "Có lú lẫn mới xuất hiện, lơ mơ hoặc khó tỉnh táo không?",
+      "help": "Ghi nhận trạng thái tỉnh táo hiện tại.",
+      "required": true,
+      "show_if": null,
+      "source_id": "src_nice_ng237",
+      "review_status": "demo_only",
+      "demo_attention_on_true": true
+    },
+    {
+      "id": "fever_chills_reported",
+      "section": "respiratory_symptoms",
+      "kind": "tri_state",
+      "label": "Có tự cảm thấy sốt, ớn lạnh hoặc đã đo thân nhiệt tăng trước đó không?",
+      "help": "Lưu ý: cảm biến MLX90614 của thiết bị chỉ đo nhiệt độ bề mặt, không thay thế nhiệt kế thân nhiệt.",
+      "required": true,
+      "show_if": null,
+      "source_id": "src_internal_analysis",
+      "review_status": "demo_only"
+    },
+    {
+      "id": "measured_body_temp_note",
+      "section": "respiratory_symptoms",
+      "kind": "text",
+      "label": "Nhiệt độ thân nhiệt tự đo bên ngoài (nếu có)",
+      "help": "Ghi rõ trị số, vị trí đo (nách/miệng/tai) và thời điểm; không gộp với nhiệt độ bề mặt MLX90614.",
+      "required": false,
+      "show_if": {"question": "fever_chills_reported", "equals": true},
+      "source_id": "src_internal_analysis",
+      "review_status": "demo_only",
+      "max_length": 300
+    },
+    {
+      "id": "sore_throat_or_nasal",
+      "section": "respiratory_symptoms",
+      "kind": "tri_state",
+      "label": "Có đau họng, nghẹt mũi hoặc chảy mũi kèm theo không?",
+      "help": "Thông tin bổ sung về triệu chứng đường hô hấp trên.",
+      "required": false,
+      "show_if": null,
+      "source_id": "src_nice_ng237",
+      "review_status": "demo_only"
+    }
+  ]
+}

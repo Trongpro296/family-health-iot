@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "questionnaire_version": "family-routine-v1",
+  "title": "Nhật ký đo định kỳ gia đình",
+  "symptom_group": null,
+  "purpose": "routine_tracking",
+  "review_status": "record_only",
+  "rules_status": "not_applied",
+  "disclaimer": "Thông tin tự ghi nhận khi đo, không chẩn đoán hoặc phân loại tình trạng sức khỏe. Bạn có thể để trống mọi ghi chú.",
+  "sections": [{"id":"context","title":"Ghi chú khi đo (tùy chọn)","description":"Lưu hoàn cảnh đo để tiện xem lại. Không cần trả lời bảng hỏi hô hấp khi đo định kỳ."}],
+  "questions": [
+    {"id":"time_of_day","section":"context","kind":"choice","label":"Thời điểm trong ngày","required":false,"options":[{"value":"morning","label":"Buổi sáng"},{"value":"afternoon","label":"Buổi chiều"},{"value":"evening","label":"Buổi tối"},{"value":"unknown","label":"Chưa rõ"}]},
+    {"id":"activity_context","section":"context","kind":"choice","label":"Hoàn cảnh đo","required":false,"options":[{"value":"resting","label":"Đang nghỉ"},{"value":"after_activity","label":"Sau vận động"},{"value":"other","label":"Hoàn cảnh khác"},{"value":"unknown","label":"Chưa rõ"}]},
+    {"id":"self_note","section":"context","kind":"text","label":"Cảm nhận hoặc lưu ý","max_length":500,"required":false}
+  ]
+}

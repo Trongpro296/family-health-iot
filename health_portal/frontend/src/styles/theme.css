@@ -1,0 +1,110 @@
+@import "tailwindcss";
+@import "./infinity.css";
+
+@font-face {
+  font-family: "Roboto Slab";
+  src: url("../assets/fonts/roboto-slab/variable.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@theme {
+  --font-sans: "Roboto Slab", Georgia, "Times New Roman", serif;
+  --font-mono: ui-monospace, SFMono-Regular, Consolas, "Liberation Mono", Menlo, monospace;
+
+  --color-canvas: #F9FAFB;
+  --color-surface: #FFFFFF;
+  --color-surface-subtle: #F8FAFD;
+  --color-surface-selected: #EDF4FC;
+  --color-surface-hero: #EDF5F2;
+
+  --color-ink: #1F2937;
+  --color-muted: #6B7280;
+
+  --color-border: #E3E8EF;
+  --color-border-control: #7B899D;
+  --color-border-selected: #8AB3EF;
+
+  --color-brand-heart: #D73759;
+  --color-primary: #111827;
+  --color-primary-hover: #374151;
+
+  --color-pulse: #CE3155;
+  --color-pulse-text: #B32446;
+  --color-pulse-surface: #FFF0F3;
+
+  --color-oxygen: #7961BE;
+  --color-oxygen-text: #5D46A3;
+  --color-oxygen-surface: #F0ECFB;
+
+  --color-temperature: #A86528;
+  --color-temperature-text: #8F521A;
+  --color-temperature-surface: #FFF2E8;
+
+  --color-warning: #92580B;
+  --color-warning-surface: #FFF7E8;
+  --color-warning-border: #ECD8B6;
+
+  --color-error: #B4233C;
+  --color-error-surface: #FFF2F4;
+  --color-error-border: #F0CBD3;
+
+  --color-tech-ok: #1B6842;
+  --color-tech-ok-surface: #EDF9F2;
+  --color-tech-ok-border: #CDEBD9;
+
+  --radius-control: 4px;
+  --radius-card: 8px;
+  --radius-card-lg: 8px;
+
+  --shadow-card: 0 1px 3px rgba(34, 37, 44, 0.05);
+  --shadow-elevated: 0 12px 32px rgba(24, 43, 67, 0.12);
+}
+
+@layer base {
+  html,
+  body {
+    font-family: var(--font-sans);
+    font-size: 16px;
+    line-height: 1.6;
+    color: var(--color-ink);
+    background-color: var(--color-canvas);
+    margin: 0;
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--color-primary);
+    outline-offset: 3px;
+  }
+
+  button,
+  [role="button"],
+  input:not([type="checkbox"]):not([type="radio"]),
+  select {
+    min-height: 44px;
+  }
+
+  button,
+  [role="button"] {
+    min-width: 44px;
+  }
+
+  input[type="checkbox"],
+  input[type="radio"] {
+    width: 20px;
+    height: 20px;
+    accent-color: var(--color-primary);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      transition-duration: 0.01ms !important;
+      animation-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+

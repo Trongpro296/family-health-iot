@@ -10,6 +10,14 @@ from scipy import signal
 
 VERSION = "ppg-research-v1"
 LEVELS = ("Bình thường", "Cảnh báo", "Nguy hiểm")
+QUALITY_PROFILES = {
+    "strict": {"min_autocorrelation": .5, "max_ibi_cv": .25,
+               "max_difference_bpm": 5., "max_difference_fraction": .1,
+               "min_red_ir_correlation": .8},
+    "experimental": {"min_autocorrelation": .25, "max_ibi_cv": .40,
+                     "max_difference_bpm": 10., "max_difference_fraction": .20,
+                     "min_red_ir_correlation": .70},
+}
 
 
 def temperature_summary(temps):
@@ -60,8 +68,10 @@ def _invalid(reason):
             "curve": [], "peaks": [], "method": "peaks+autocorrelation / RMS ratio"}
 
 
-def estimate_ppg(samples, info):
+def estimate_ppg(samples, info, quality_profile="strict"):
     """Analyze one complete contiguous session; never bridge missing samples."""
+    if quality_profile not in QUALITY_PROFILES:raise ValueError('unknown_quality_profile')
+    limits=QUALITY_PROFILES[quality_profile]
     if not info.get("complete"):
         return _invalid("Chưa đủ phiên liên tục; chờ đủ gói, không nội suy mẫu thiếu.")
     fs = float(info.get("rate", 0))
@@ -105,7 +115,7 @@ def estimate_ppg(samples, info):
     if not len(maxima):
         return _invalid("Không tìm được chu kỳ mạch rõ trong khoảng 30–240 bpm.")
     best = float(np.max(acf[maxima]))
-    candidates = maxima[acf[maxima] >= max(.5, .9 * best)]
+    candidates = maxima[acf[maxima] >= max(limits['min_autocorrelation'], .9 * best)]
     if not len(candidates):
         return _invalid("Tính tuần hoàn yếu; chưa đủ chất lượng tính nhịp.")
     chosen = int(candidates[0])
@@ -127,18 +137,20 @@ def estimate_ppg(samples, info):
     correlation = float(np.corrcoef(x, y)[0, 1])
     ratio = (rms_red / dc_red) / (rms_ir / dc_ir)
     result = _invalid("")
+    result['quality_profile']=quality_profile
+    result['used_relaxed_quality']=False
     result["reasons"] = []
     result["quality"] = {"autocorrelation": periodicity, "red_ir_correlation": correlation,
                          "ibi_cv": cv, "bpm_autocorrelation": bpm_auto, "bpm_difference": difference,
                          "dc_ir": dc_ir, "dc_red": dc_red, "ac_ir_rms": rms_ir, "ac_red_rms": rms_red,
                          "ratio": float(ratio), "polarity": polarity}
-    if not 30 <= bpm <= 240 or difference > max(5, .1*bpm) or cv > .25:
+    if not 30 <= bpm <= 240 or difference > max(limits['max_difference_bpm'], limits['max_difference_fraction']*bpm) or cv > limits['max_ibi_cv']:
         result["reasons"].append("Các cách tính nhịp bất đồng hoặc khoảng nhịp biến thiên; cần kiểm tra waveform/đo lại.")
     else:
         result.update(bpm=bpm, bpm_valid=True)
     # Baseline only. Coefficients have NOT been calibrated to this module/filter/optics.
     spo2 = float(-45.060*ratio*ratio + 30.354*ratio + 94.845)
-    if result["bpm_valid"] and correlation >= .8 and .02 < ratio < 1.84 and 0 < spo2 <= 100:
+    if result["bpm_valid"] and correlation >= limits['min_red_ir_correlation'] and .02 < ratio < 1.84 and 0 < spo2 <= 100:
         result.update(spo2=spo2, spo2_valid=True)
     else:
         result["reasons"].append("SpO₂ chưa đủ điều kiện kỹ thuật; không ép kết quả vào 95–100%.")
@@ -150,17 +162,25 @@ def estimate_ppg(samples, info):
     # Missing a channel must never turn a session into a green "normal" result.
     if present and (len(present) == 2 or any(level != LEVELS[0] for level in present)):
         result["reference_level"] = max(present, key=LEVELS.index)
+    relaxed_pulse=result['bpm_valid'] and (periodicity < .5 or difference > max(5,.1*bpm) or cv > .25)
+    relaxed_oxygen=result['spo2_valid'] and correlation < .8
+    result['used_relaxed_quality']=bool(relaxed_pulse or relaxed_oxygen)
+    if result['used_relaxed_quality']:
+        result['reference_level']=None
+        result['reasons'].append('Ước tính thử nghiệm: chỉ đạt tiêu chuẩn nới lỏng; cần đo lại để kiểm chứng.')
     return result
 
 
-def analyze(samples, temps, info):
-    result = estimate_ppg(samples, info)
+def analyze(samples, temps, info, quality_profile="strict"):
+    result = estimate_ppg(samples, info, quality_profile)
     result["temperature"] = temperature_summary(temps)
     if result["temperature"]["object"]["count"] < 5 and result["reference_level"] == LEVELS[0]:
         result["reference_level"] = None
         result["reasons"].append("Chưa đủ 5 lần nhiệt độ vật thể hợp lệ; không tổng hợp thành mức bình thường.")
     parts = []
-    if result["bpm_valid"]:
+    if result["bpm_valid"] and result.get('used_relaxed_quality'):
+        parts.append(f'Nhịp mạch ước tính thử nghiệm {result["bpm"]:.1f} bpm; chỉ đạt tiêu chuẩn nới lỏng, cần kiểm chứng.')
+    elif result["bpm_valid"]:
         parts.append(f'Nhịp mạch ước tính {result["bpm"]:.1f} bpm: {pulse_reference(result["bpm"]).lower()} theo quy tắc tham khảo người lớn lúc nghỉ.')
     else:
         parts.append("Chưa có ước tính nhịp mạch đủ chất lượng.")

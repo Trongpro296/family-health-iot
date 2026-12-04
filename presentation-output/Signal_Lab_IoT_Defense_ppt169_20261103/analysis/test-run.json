@@ -1,0 +1,27 @@
+{
+  "run_at_utc": "2026-11-02T17:41:23.985309+00:00",
+  "python": "D:\\Project\\IOT\\report-work\\report-test-env\\Scripts\\python.exe",
+  "commit": "2d28146a5db3ef55f7cdcf6b9fe95750211fa103",
+  "scope": "Local unit tests and Streamlit AppTest demo only; no collector, simulator, DB init, cloud mutation or hardware run.",
+  "unit": {
+    "exit_code": 0,
+    "command": [
+      "D:\\Project\\IOT\\report-work\\report-test-env\\Scripts\\python.exe",
+      "-B",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "tests",
+      "-v"
+    ]
+  },
+  "ui": {
+    "exit_code": 0,
+    "command": [
+      "D:\\Project\\IOT\\report-work\\report-test-env\\Scripts\\python.exe",
+      "-B",
+      "tests/test_ui.py"
+    ]
+  }
+}

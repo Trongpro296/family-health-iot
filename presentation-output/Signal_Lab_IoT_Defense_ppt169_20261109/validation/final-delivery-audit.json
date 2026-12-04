@@ -1,0 +1,22 @@
+{
+  "date": "2026-11-09",
+  "commit": "1fde7f0922181ff1e33b64a37bf2461ed1f48242",
+  "pdf_pages": 22,
+  "pptx_pages": 22,
+  "notes": 22,
+  "editable_text_frames": 377,
+  "cover_equal_except_page_total": true,
+  "fonts": [
+    "/BCDEEE+ArialMT",
+    "/BCDFEE+Arial-BoldMT",
+    "/BCDGEE+ArialNarrow-Bold",
+    "/BCDHEE+Calibri-Bold",
+    "/BCDIEE+ArialMT",
+    "/BCDJEE+Arial-BoldMT",
+    "/BCDKEE+MicrosoftYaHei",
+    "/BCDLEE+ArialNarrow-Bold",
+    "/BCDMEE+CambriaMath"
+  ],
+  "no_times_font_in_pdf": true,
+  "pdf_sha256": "4c87d5b6fcd8a9128017ec9b961b1c772e8538d23cdc387d56838bed7734fc6d"
+}

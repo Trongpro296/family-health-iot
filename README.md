@@ -1,4 +1,24 @@
-# Signal Lab
+# Dự án Theo dõi sức khỏe gia đình — An Tâm
+
+> **Website riêng của dự án:** [An Tâm — Trợ lý sức khỏe](health_portal/README.md),
+> chạy tại **http://127.0.0.1:8600/** bằng `health_portal/run.bat`.
+> Website mới có frontend và server riêng. Phần tài liệu Signal Lab bên dưới
+> mô tả công cụ thu/kiểm tra dữ liệu nền đã có, không phải giao diện sản phẩm mới.
+
+## Sử dụng An Tâm hiện tại
+
+Đưa mã nguồn lên GitHub: xem [hướng dẫn commit và push](docs/GIT_PUSH.md).
+
+- Mở `health_portal/run.bat` cho website React tại **http://127.0.0.1:8600/** và `health_portal/run_collector.bat` cho kết nối ESP32. Giữ hai cửa sổ trong lúc đo; chỉ chạy một collector.
+- [Hướng dẫn người dùng](health_portal/HUONG_DAN_SU_DUNG.md) · [Chạy/rollback](health_portal/FRONTEND_SWITCH.md) · [Trạng thái nghiệm thu](health_portal/frontend/docs/06_THEO_DOI.md).
+- `health_portal/`: website React/Python và bản HTML gia đình để rollback.
+- `iot_lab/`: backend, collector, thuật toán, kiểm thử và công cụ thu tín hiệu nền; website hiện hành vẫn dùng các module ở đây.
+- `firmware/`, `.build/`: nguồn ESP32 và các build nạp/khôi phục cần giữ. `contracts/`, `docs/`: hợp đồng và tài liệu dự án.
+- `report-work/`, `presentation-output/`, các Word/PDF/PPTX: tài liệu báo cáo của dự án, không phải mã chạy website. Giữ thành phẩm/nguồn, đã dọn ảnh render và preview tạo lại được.
+
+[Biên bản dọn 04/12/2026](docs/DON_DEP_2026_12_04.md). Không xóa các module chỉ vì mang tên Signal Lab khi còn được backend hoặc kiểm thử sử dụng.
+
+## Công cụ nền Signal Lab — tài liệu legacy
 
 **Firmware wearable mới:** theo dõi MPU6050/SOS liên tục, LED đo/gửi, cảnh báo MQTT và tắt từ web. Xem [đấu dây, hành vi, ngưỡng thử nghiệm và kiểm tra](firmware/HealthRawDirect/README.md). Các mô tả deep sleep bên dưới thuộc phiên bản cũ.
 

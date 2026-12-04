@@ -1,0 +1,66 @@
+- link "Đến nội dung chính":
+  - /url: "#content"
+- banner:
+  - link "AN TÂM. FAMILY HEALTH":
+    - /url: /overview
+    - generic: AN TÂM.
+    - generic: FAMILY HEALTH
+  - generic: Chưa đăng nhập · Chặn dữ liệu gia đình
+  - button "AT Gia đình của bạn Chưa mở phiên":
+    - generic: AT
+    - text: Gia đình của bạn
+    - generic: Chưa mở phiên
+- complementary "Thanh điều hướng không gian gia đình":
+  - generic: KHÔNG GIAN GIA ĐÌNH
+  - navigation "Điều hướng chính":
+    - button "Tổng quan":
+      - generic: Tổng quan
+    - button "Thành viên":
+      - generic: Thành viên
+    - button "Lần theo dõi":
+      - generic: Lần theo dõi
+    - button "Kết quả & lịch sử":
+      - generic: Kết quả & lịch sử
+    - button "Thiết bị":
+      - generic: Thiết bị
+    - button "Lịch nhắc đo":
+      - generic: Lịch nhắc đo
+    - button "Hiểu kết quả":
+      - generic: Hiểu kết quả
+    - button "Dữ liệu & quyền":
+      - generic: Dữ liệu & quyền
+  - generic: ESP32 · HOME
+  - generic: Đăng nhập để kiểm tra trạng thái thiết bị
+  - button "Hướng dẫn sử dụng":
+    - text: Hướng dẫn sử dụng
+  - button "Đăng nhập / Mở phiên"
+- main:
+  - text: Không gian gia đình
+  - generic: /
+  - strong: Đăng nhập & phiên
+  - heading "Đăng nhập & phiên" [level=1]
+  - paragraph: Đăng nhập bằng tài khoản không gian hiện hành hoặc mở bản minh họa RAM tách biệt.
+  - heading "Đăng nhập không gian gia đình" [level=2]
+  - paragraph: Phiên dùng cookie HttpOnly và CSRF trong bộ nhớ; không lưu vào localStorage.
+  - generic: Đăng nhập thật có cấu hình
+  - generic: Tên đăng nhập
+  - textbox "Tên đăng nhập":
+    - /placeholder: Nhập tên tài khoản website
+  - generic: Mật khẩu
+  - textbox "Mật khẩu":
+    - /placeholder: Nhập mật khẩu
+  - button "Đăng nhập tài khoản":
+    - text: Đăng nhập tài khoản
+  - generic: Hoặc dùng dữ liệu minh họa tách biệt
+  - button "Mở bản minh họa gia đình"
+  - complementary:
+    - heading "Quyền và phiên hiện hành" [level=2]
+    - generic: "1"
+    - paragraph: Operator và admin trong cùng không gian gia đình đều xem được hồ sơ thành viên.
+    - generic: "2"
+    - paragraph: Chỉ quản trị viên (admin) thấy và thực hiện phê duyệt xóa hồ sơ.
+    - generic: "3"
+    - paragraph: Đăng xuất hoặc hết phiên 401 sẽ dừng kiểm tra nền, xóa cache và xóa dữ liệu nhập tạm.
+  - generic: AN TÂM / Theo dõi sức khỏe gia đình
+  - generic: R20 · Yêu cầu đăng nhập trước khi mở dữ liệu thành viên
+  - button "Component mẫu"

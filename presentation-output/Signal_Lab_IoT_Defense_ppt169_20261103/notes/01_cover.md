@@ -1,0 +1,1 @@
+Kính chào hội đồng. Nhóm xin trình bày Signal Lab, hệ thống IoT thu thập và phân tích tín hiệu PPG cùng nhiệt độ theo phiên. Trọng tâm của đề tài là nối chuỗi thu thập, lưu trữ và phân tích, từ cảm biến trên ESP32 đến giao diện xem lại dữ liệu. Bài trình bày lần lượt giải thích kiến trúc, cơ chế bảo toàn dữ liệu, hai nhánh phân tích và bằng chứng kiểm thử hiện có.

@@ -4,6 +4,7 @@ from pathlib import Path
 import streamlit as st
 
 ICONS = {
+    "heart": "M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8Z",
     "pulse": "M3 12h4l3-8 4 16 3-8h4",
     "oxygen": "M12 3C9 7 5 11 5 15a7 7 0 0 0 14 0c0-4-4-8-7-12Z",
     "temperature": "M9 14.5V5a3 3 0 0 1 6 0v9.5a5 5 0 1 1-6 0ZM12 8v9",
@@ -20,6 +21,7 @@ def icon(name, size=22):
 
 def styles():
     css = Path(__file__).with_name("dashboard.css").read_text(encoding="utf-8")
+    css += Path(__file__).with_name("health_theme.css").read_text(encoding="utf-8")
     st.markdown(f"<style>{css}</style>", unsafe_allow_html=True)
 
 
@@ -43,11 +45,12 @@ def chart_heading(title, subtitle, color="#3974d5"):
 
 def page_header(source, date):
     st.markdown(
-        '<div class="sl-workspace-bar"><span>SIGNAL LAB <b>/ KHÔNG GIAN THEO DÕI</b></span>'
-        f'<span class="sl-workspace-date">{icon("calendar", 15)}{escape(date)}<small>UTC+7</small></span></div>'
-        '<div class="sl-page-header"><div><div class="sl-page-kicker">BẢNG ĐIỀU KHIỂN</div><h1>Theo dõi chỉ số</h1>'
-        '<p>Nắm bắt kết quả đo. Chủ động theo dõi mỗi ngày.</p></div>'
-        f'<div class="sl-header-meta"><span>{icon("database", 15)}{escape(source)}</span></div></div>',
+        '<div class="health-appbar"><div class="health-wordmark">'+icon('heart',25)+
+        '<span>Sức khỏe<small>Signal Lab</small></span></div>'
+        '<a class="health-profile-link" href="http://127.0.0.1:8502/" target="_blank" rel="noopener">Hồ sơ người đến ↗</a></div>'
+        '<div class="health-summary-header"><div><div class="health-date">'+escape(date)+' · UTC+7</div>'
+        '<h1>Tóm tắt</h1><p>Các chỉ số sức khỏe của bạn, trong một góc nhìn.</p></div>'
+        f'<span class="health-source">{icon("database",15)}{escape(source)}</span></div>',
         unsafe_allow_html=True,
     )
 

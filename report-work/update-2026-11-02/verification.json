@@ -1,0 +1,20 @@
+{
+  "output": "D:\\Project\\IOT\\bao-cao-IoT-cap-nhat-code-02-11-2026.docx",
+  "reference": "C:\\Users\\Admin\\Desktop\\bao-cao-IoT.docx",
+  "reference_sha256": "31ab96625a38f4a21334ea4ce0f862377064327d56b2080d9b2db2dd47c02853",
+  "commit": "2d28146",
+  "date": "2026-11-02",
+  "tests_passed": 25,
+  "ui_test_passed": true,
+  "changed_parts": [
+    "word/document.xml",
+    "word/_rels/document.xml.rels",
+    "word/settings.xml"
+  ],
+  "styles_unchanged": true,
+  "chapter_one_paragraphs_updated": 6,
+  "page_count": 24,
+  "visual_qa": "All 24 final pages inspected; chapters readable, no overflow pages or stranded headings; source front matter retained outside scope",
+  "qa_renderer": "Microsoft Word hidden COM PDF export and bundled pypdfium2",
+  "output_sha256": "47116152c413e2a0fe4af3d1b69e44aba8ad129ee8767bc823459dff3ae88aa7"
+}

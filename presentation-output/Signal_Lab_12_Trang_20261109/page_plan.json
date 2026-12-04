@@ -1,0 +1,41 @@
+{
+  "schema": "ppt-master.roundtrip-page-plan.v1",
+  "pages": [
+    {
+      "source_slide": 1
+    },
+    {
+      "source_slide": 2
+    },
+    {
+      "source_slide": 3
+    },
+    {
+      "source_slide": 4
+    },
+    {
+      "source_slide": 6
+    },
+    {
+      "source_slide": 8
+    },
+    {
+      "source_slide": 13
+    },
+    {
+      "source_slide": 10
+    },
+    {
+      "source_slide": 15
+    },
+    {
+      "source_slide": 19
+    },
+    {
+      "source_slide": 20
+    },
+    {
+      "source_slide": 21
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "schema": "ppt-master.source_to_md.profile.v1",
+  "converter": "ppt_to_md.py",
+  "conversion_type": "pptx",
+  "source": {
+    "path": "D:/Project/IOT/presentation-output/Signal_Lab_2_Nguoi_20261109/exports/Signal_Lab_2_Nguoi_20261109_20261109_221416.pptx",
+    "name": "Signal_Lab_2_Nguoi_20261109_20261109_221416.pptx",
+    "suffix": ".pptx",
+    "kind": "file",
+    "exists": true,
+    "size_bytes": 243095
+  },
+  "outputs": {
+    "markdown": "readback.md",
+    "asset_dir": "readback_files",
+    "image_manifest": "readback_files/image_manifest.json",
+    "image_count": 2
+  },
+  "markdown": {
+    "line_count": 781,
+    "char_count": 10604,
+    "heading_count": 22,
+    "table_count": 0,
+    "image_ref_count": 3,
+    "link_count": 0
+  },
+  "warnings": []
+}

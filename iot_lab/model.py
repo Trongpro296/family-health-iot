@@ -71,6 +71,12 @@ def validate(message, topic, now=None):
           "ir":ir,"red":red,"object_temp":to,"ambient_temp":ta,
           "temperature_at_ms":temp_ms,"gap_detected":p.get("gap_detected") is True,
           "start_read_us":p.get("start_read_us"),"end_read_us":p.get("end_read_us")}
+    if "analysis_mode" in p:
+        if p["analysis_mode"] != "adaptive-window-v1":
+            raise ValueError("unsupported analysis_mode")
+        data.update(analysis_mode=p["analysis_mode"],
+                    led_red=integer(p.get("led_red"),"led_red",8,100),
+                    led_ir=integer(p.get("led_ir"),"led_ir",8,100))
     identity=f"{device}|{session}|{batch}"
     # sent_at_ms may change on retransmission; do not include transport time in content hash.
     digest=hashlib.sha256(json.dumps(data,sort_keys=True,separators=(",",":")).encode()).hexdigest()

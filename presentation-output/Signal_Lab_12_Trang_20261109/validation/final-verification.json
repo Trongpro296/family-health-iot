@@ -1,0 +1,40 @@
+{
+  "slides": 12,
+  "notes": 12,
+  "source_unmodified": true,
+  "backup": "D:\\Project\\IOT\\presentation-output\\backups\\Signal_Lab_21_Trang_TruocRutGon_20261109_2300.pptx",
+  "cover_native_shape_tree_unchanged": true,
+  "themes_masters_layouts_unchanged": true,
+  "pixel_checks": [
+    {
+      "page": 1,
+      "source": 1,
+      "pixels_unchanged_outside_numbering": true
+    },
+    {
+      "page": 3,
+      "source": 3,
+      "pixels_unchanged_outside_numbering": true
+    },
+    {
+      "page": 4,
+      "source": 4,
+      "pixels_unchanged_outside_numbering": true
+    },
+    {
+      "page": 6,
+      "source": 8,
+      "pixels_unchanged_outside_numbering": true
+    },
+    {
+      "page": 12,
+      "source": 21,
+      "pixels_unchanged_outside_numbering": true
+    }
+  ],
+  "web_http_status": 200,
+  "web_url": "http://127.0.0.1:8501",
+  "preview_review": "All 12 slides inspected at 1280x720; text fits, images keep aspect ratio, numbering 02/12 through 12/12.",
+  "accepted_advisory": "Keep user font Roboto Condensed, with Inter on cover and source theme Arial/Arial Narrow. Fonts rendered correctly on this machine.",
+  "output_sha256": "a67762fae343c7537c3b628392ab97c355b49a24572490f859248974729d0217"
+}

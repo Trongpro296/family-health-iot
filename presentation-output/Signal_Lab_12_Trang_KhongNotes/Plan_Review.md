@@ -1,0 +1,1 @@
+User explicitly requested removing all speaker notes. Keep the 12-slide roster and all visible slide content unchanged. No SVG edits. Export with --no-notes. No other delivery changes.

@@ -1,0 +1,174 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="1280" height="720" viewBox="0 0 1280 720" font-family="Arial, &quot;Microsoft YaHei&quot;, sans-serif"><defs><marker id="marrow1" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="3.5" markerHeight="3.5" orient="auto" markerUnits="strokeWidth"><path d="M 0 0 L 10 5 L 0 10 z" fill="#587A89" /></marker></defs><rect x="0" y="0" width="1280" height="720" fill="#FFFFFF" />
+<g id="shape-6" data-pptx-object="group" data-pptx-frame="47.04 41.33 766.57 98.63" data-pptx-source-ref="slide:6">
+<g id="shape-2" data-pptx-object="shape" data-pptx-frame="48 42 50 50" data-pptx-prst="ellipse" data-pptx-source-ref="slide:2" data-pptx-semantic-object="shape">
+<path d="M 48 67 A 25 25 0 0 1 73 42 A 25 25 0 0 1 98 67 A 25 25 0 0 1 73 92 A 25 25 0 0 1 48 67 Z" fill="#FFF4F5" stroke-width="1" stroke="#EAD8DE" data-pptx-part="geometry" />
+
+</g>
+<g id="shape-3" data-pptx-object="shape" data-pptx-frame="57.89 51 30.22 36.96" data-pptx-prst="rect" data-pptx-source-ref="slide:3" data-pptx-semantic-object="shape">
+<path d="M 57.89 51 L 88.11 51 L 88.11 87.96 L 57.89 87.96 Z" fill="none" stroke="none" data-pptx-part="geometry" />
+
+
+<text x="73" y="75" text-anchor="middle" xml:space="preserve" font-size="24" fill="#CF2444" data-pptx-text-baseline="metrics-v1">17</text>
+</g>
+<g id="shape-4" data-pptx-object="shape" data-pptx-frame="111.24 41.33 438.56 67.76" data-pptx-prst="rect" data-pptx-source-ref="slide:4" data-pptx-semantic-object="shape">
+<path d="M 111.24 41.33 L 549.8 41.33 L 549.8 109.09 L 111.24 109.09 Z" fill="none" stroke="none" data-pptx-part="geometry" />
+
+
+<text x="111.24" y="84" text-anchor="start" xml:space="preserve" font-family="&quot;Arial Narrow&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="44" fill="#CF2444" font-weight="bold" data-pptx-text-baseline="metrics-v1">Ước tính nhịp mạch</text>
+</g>
+<g id="shape-5" data-pptx-object="shape" data-pptx-frame="47.04 103 766.57 36.96" data-pptx-prst="rect" data-pptx-source-ref="slide:5" data-pptx-semantic-object="shape">
+<path d="M 47.04 103 L 813.61 103 L 813.61 139.96 L 47.04 139.96 Z" fill="none" stroke="none" data-pptx-part="geometry" />
+
+
+<text x="47.04" y="127" text-anchor="start" xml:space="preserve" font-size="24" fill="#65727E" data-pptx-text-baseline="metrics-v1">Phát hiện đỉnh và tự tương quan phải đồng thuận trước khi báo nhịp.</text>
+</g>
+</g>
+<g id="shape-33" data-pptx-object="group" data-pptx-frame="48 183 1184 278" data-pptx-source-ref="slide:33">
+<g id="shape-15" data-pptx-object="group" data-pptx-frame="281 242 585 161" data-pptx-source-ref="slide:15">
+<g id="shape-7" data-pptx-object="shape" data-pptx-frame="281 322 60 1" data-pptx-geometry-kind="custom" data-pptx-source-ref="slide:7" data-pptx-semantic-object="shape">
+<path d="M 281 322 L 341 322" data-pptx-part="geometry" fill="none" stroke-width="2" stroke="#587A89" />
+</g>
+<g id="shape-8" data-pptx-object="shape" data-pptx-frame="341 242 1 160" data-pptx-geometry-kind="custom" data-pptx-source-ref="slide:8" data-pptx-semantic-object="shape">
+<path d="M 341 242 L 341 402" data-pptx-part="geometry" fill="none" stroke-width="2" stroke="#587A89" />
+</g>
+<g id="shape-9" data-pptx-object="shape" data-pptx-frame="341 242 60 0" data-pptx-prst="line" data-pptx-source-ref="slide:9" data-pptx-semantic-object="shape">
+<path d="M 341 242 L 401 242" fill="none" stroke-width="2" stroke="#587A89" marker-end="url(#marrow1)" data-pptx-part="geometry" />
+
+</g>
+<g id="shape-10" data-pptx-object="shape" data-pptx-frame="341 402 60 0" data-pptx-prst="line" data-pptx-source-ref="slide:10" data-pptx-semantic-object="shape">
+<path d="M 341 402 L 401 402" fill="none" stroke-width="2" stroke="#587A89" marker-end="url(#marrow1)" data-pptx-part="geometry" />
+
+</g>
+<g id="shape-11" data-pptx-object="shape" data-pptx-frame="741 242 61 1" data-pptx-geometry-kind="custom" data-pptx-source-ref="slide:11" data-pptx-semantic-object="shape">
+<path d="M 741 242 L 802 242" data-pptx-part="geometry" fill="none" stroke-width="2" stroke="#587A89" />
+</g>
+<g id="shape-12" data-pptx-object="shape" data-pptx-frame="741 402 61 1" data-pptx-geometry-kind="custom" data-pptx-source-ref="slide:12" data-pptx-semantic-object="shape">
+<path d="M 741 402 L 802 402" data-pptx-part="geometry" fill="none" stroke-width="2" stroke="#587A89" />
+</g>
+<g id="shape-13" data-pptx-object="shape" data-pptx-frame="802 242 1 160" data-pptx-geometry-kind="custom" data-pptx-source-ref="slide:13" data-pptx-semantic-object="shape">
+<path d="M 802 242 L 802 402" data-pptx-part="geometry" fill="none" stroke-width="2" stroke="#587A89" />
+</g>
+<g id="shape-14" data-pptx-object="shape" data-pptx-frame="802 322 64 0" data-pptx-prst="line" data-pptx-source-ref="slide:14" data-pptx-semantic-object="shape">
+<path d="M 802 322 L 866 322" fill="none" stroke-width="2" stroke="#587A89" marker-end="url(#marrow1)" data-pptx-part="geometry" />
+
+</g>
+</g>
+<g id="shape-19" data-pptx-object="group" data-pptx-frame="48 246 233 152" data-pptx-source-ref="slide:19">
+<g id="shape-16" data-pptx-object="shape" data-pptx-frame="48 246 233 152" data-pptx-prst="roundRect" data-pptx-av-adj="val 7895" data-pptx-source-ref="slide:16" data-pptx-semantic-object="shape">
+<path d="M 48 258 A 12 12 0 0 1 60 246 L 269 246 A 12 12 0 0 1 281 258 L 281 386 A 12 12 0 0 1 269 398 L 60 398 A 12 12 0 0 1 48 386 Z" fill="#F8F9FB" stroke-width="1" stroke="#EAD8DE" data-pptx-part="geometry" />
+
+</g>
+<g id="shape-17" data-pptx-object="shape" data-pptx-frame="115.31 282.33 97.38 43.12" data-pptx-prst="rect" data-pptx-source-ref="slide:17" data-pptx-semantic-object="shape">
+<path d="M 115.31 282.33 L 212.69 282.33 L 212.69 325.45 L 115.31 325.45 Z" fill="none" stroke="none" data-pptx-part="geometry" />
+
+
+<text x="164" y="309" text-anchor="middle" xml:space="preserve" font-size="28" fill="#263444" data-pptx-text-baseline="metrics-v1">Bỏ nền</text>
+</g>
+<g id="shape-18" data-pptx-object="shape" data-pptx-frame="124.11 327.33 79.78 43.12" data-pptx-prst="rect" data-pptx-source-ref="slide:18" data-pptx-semantic-object="shape">
+<path d="M 124.11 327.33 L 203.89 327.33 L 203.89 370.45 L 124.11 370.45 Z" fill="none" stroke="none" data-pptx-part="geometry" />
+
+
+<text x="164" y="354" text-anchor="middle" xml:space="preserve" font-size="28" fill="#263444" data-pptx-text-baseline="metrics-v1">và lọc</text>
+</g>
+</g>
+<g id="shape-23" data-pptx-object="group" data-pptx-frame="405 183 336 118" data-pptx-source-ref="slide:23">
+<g id="shape-20" data-pptx-object="shape" data-pptx-frame="405 183 336 118" data-pptx-prst="roundRect" data-pptx-av-adj="val 10169" data-pptx-source-ref="slide:20" data-pptx-semantic-object="shape">
+<path d="M 405 195 A 12 12 0 0 1 417 183 L 729 183 A 12 12 0 0 1 741 195 L 741 289 A 12 12 0 0 1 729 301 L 417 301 A 12 12 0 0 1 405 289 Z" fill="#FFF4F5" stroke="none" data-pptx-part="geometry" />
+
+</g>
+<g id="shape-21" data-pptx-object="shape" data-pptx-frame="516.14 204.33 113.72 43.12" data-pptx-prst="rect" data-pptx-source-ref="slide:21" data-pptx-semantic-object="shape">
+<path d="M 516.14 204.33 L 629.86 204.33 L 629.86 247.45 L 516.14 247.45 Z" fill="none" stroke="none" data-pptx-part="geometry" />
+
+
+<text x="573" y="231" text-anchor="middle" xml:space="preserve" font-size="28" fill="#263444" font-weight="bold" data-pptx-text-baseline="metrics-v1">Dò đỉnh</text>
+</g>
+<g id="shape-22" data-pptx-object="shape" data-pptx-frame="449.28 248 247.45 36.96" data-pptx-prst="rect" data-pptx-source-ref="slide:22" data-pptx-semantic-object="shape">
+<path d="M 449.28 248 L 696.72 248 L 696.72 284.96 L 449.28 284.96 Z" fill="none" stroke="none" data-pptx-part="geometry" />
+
+
+<text x="573" y="272" text-anchor="middle" xml:space="preserve" font-size="24" fill="#65727E" data-pptx-text-baseline="metrics-v1">Khoảng giữa các nhịp</text>
+</g>
+</g>
+<g id="shape-27" data-pptx-object="group" data-pptx-frame="405 343 336 118" data-pptx-source-ref="slide:27">
+<g id="shape-24" data-pptx-object="shape" data-pptx-frame="405 343 336 118" data-pptx-prst="roundRect" data-pptx-av-adj="val 10169" data-pptx-source-ref="slide:24" data-pptx-semantic-object="shape">
+<path d="M 405 355 A 12 12 0 0 1 417 343 L 729 343 A 12 12 0 0 1 741 355 L 741 449 A 12 12 0 0 1 729 461 L 417 461 A 12 12 0 0 1 405 449 Z" fill="#F8F9FB" stroke-width="1" stroke="#EAD8DE" data-pptx-part="geometry" />
+
+</g>
+<g id="shape-25" data-pptx-object="shape" data-pptx-frame="468.33 364.33 209.34 43.12" data-pptx-prst="rect" data-pptx-source-ref="slide:25" data-pptx-semantic-object="shape">
+<path d="M 468.33 364.33 L 677.67 364.33 L 677.67 407.45 L 468.33 407.45 Z" fill="none" stroke="none" data-pptx-part="geometry" />
+
+
+<text x="573" y="391" text-anchor="middle" xml:space="preserve" font-size="28" fill="#263444" font-weight="bold" data-pptx-text-baseline="metrics-v1">Tự tương quan</text>
+</g>
+<g id="shape-26" data-pptx-object="shape" data-pptx-frame="442.23 408 261.54 36.96" data-pptx-prst="rect" data-pptx-source-ref="slide:26" data-pptx-semantic-object="shape">
+<path d="M 442.23 408 L 703.77 408 L 703.77 444.96 L 442.23 444.96 Z" fill="none" stroke="none" data-pptx-part="geometry" />
+
+
+<text x="573" y="432" text-anchor="middle" xml:space="preserve" font-size="24" fill="#65727E" data-pptx-text-baseline="metrics-v1">Chu kỳ lặp của tín hiệu</text>
+</g>
+</g>
+<g id="shape-32" data-pptx-object="group" data-pptx-frame="870 233 362 178" data-pptx-source-ref="slide:32">
+<g id="shape-28" data-pptx-object="shape" data-pptx-frame="870 233 362 178" data-pptx-prst="roundRect" data-pptx-av-adj="val 6742" data-pptx-source-ref="slide:28" data-pptx-semantic-object="shape">
+<path d="M 870 245 A 12 12 0 0 1 882 233 L 1220 233 A 12 12 0 0 1 1232 245 L 1232 399 A 12 12 0 0 1 1220 411 L 882 411 A 12 12 0 0 1 870 399 Z" fill="#263444" stroke="none" data-pptx-part="geometry" />
+
+</g>
+<g id="shape-29" data-pptx-object="shape" data-pptx-frame="982.62 264.33 136.76 43.12" data-pptx-prst="rect" data-pptx-source-ref="slide:29" data-pptx-semantic-object="shape">
+<path d="M 982.62 264.33 L 1119.38 264.33 L 1119.38 307.45 L 982.62 307.45 Z" fill="none" stroke="none" data-pptx-part="geometry" />
+
+
+<text x="1051" y="291" text-anchor="middle" xml:space="preserve" font-size="28" fill="#FFFFFF" font-weight="bold" data-pptx-text-baseline="metrics-v1">Đối chiếu</text>
+</g>
+<g id="shape-30" data-pptx-object="shape" data-pptx-frame="961.15 315 179.7 36.96" data-pptx-prst="rect" data-pptx-source-ref="slide:30" data-pptx-semantic-object="shape">
+<path d="M 961.15 315 L 1140.85 315 L 1140.85 351.96 L 961.15 351.96 Z" fill="none" stroke="none" data-pptx-part="geometry" />
+
+
+<text x="1051" y="339" text-anchor="middle" xml:space="preserve" font-size="24" fill="#FFFFFF" data-pptx-text-baseline="metrics-v1">Đạt → báo nhịp</text>
+</g>
+<g id="shape-31" data-pptx-object="shape" data-pptx-frame="920.14 357 261.73 36.96" data-pptx-prst="rect" data-pptx-source-ref="slide:31" data-pptx-semantic-object="shape">
+<path d="M 920.14 357 L 1181.86 357 L 1181.86 393.96 L 920.14 393.96 Z" fill="none" stroke="none" data-pptx-part="geometry" />
+
+
+<text x="1051" y="381" text-anchor="middle" xml:space="preserve" font-size="24" fill="#FFFFFF" data-pptx-text-baseline="metrics-v1">Không đạt → nêu lý do</text>
+</g>
+</g>
+</g>
+<g id="shape-36" data-pptx-object="group" data-pptx-frame="46.24 507.33 934.12 67.76" data-pptx-source-ref="slide:36">
+<g id="shape-34" data-pptx-object="shape" data-pptx-frame="46.24 507.33 519.21 67.76" data-pptx-prst="rect" data-pptx-source-ref="slide:34" data-pptx-semantic-object="shape">
+<path d="M 46.24 507.33 L 565.45 507.33 L 565.45 575.09 L 46.24 575.09 Z" fill="none" stroke="none" data-pptx-part="geometry" />
+
+
+<text x="46.24" y="550" text-anchor="start" xml:space="preserve" font-size="44" fill="#CF2444" font-weight="bold" data-pptx-text-baseline="metrics-v1">BPM = 60 / median(IBI)</text>
+</g>
+<g id="shape-35" data-pptx-object="shape" data-pptx-frame="771.04 522 209.32 36.96" data-pptx-prst="rect" data-pptx-source-ref="slide:35" data-pptx-semantic-object="shape">
+<path d="M 771.04 522 L 980.36 522 L 980.36 558.96 L 771.04 558.96 Z" fill="none" stroke="none" data-pptx-part="geometry" />
+
+
+<text x="771.04" y="546" text-anchor="start" xml:space="preserve" font-size="24" fill="#65727E" data-pptx-text-baseline="metrics-v1">IBI tính bằng giây.</text>
+</g>
+</g>
+<g id="shape-38" data-pptx-object="group" data-pptx-frame="47.04 611 749.5 36.96" data-pptx-source-ref="slide:38">
+<g id="shape-37" data-pptx-object="shape" data-pptx-frame="47.04 611 749.5 36.96" data-pptx-prst="rect" data-pptx-source-ref="slide:37" data-pptx-semantic-object="shape">
+<path d="M 47.04 611 L 796.54 611 L 796.54 647.96 L 47.04 647.96 Z" fill="none" stroke="none" data-pptx-part="geometry" />
+
+
+<text x="47.04" y="635" text-anchor="start" xml:space="preserve" font-size="24" fill="#263444" data-pptx-text-baseline="metrics-v1">Đã kiểm tra với sóng tổng hợp; chưa có đánh giá sai số trên người.</text>
+</g>
+</g>
+<g id="shape-42" data-pptx-object="group" data-pptx-frame="47.36 676 1185.28 30.64" data-pptx-source-ref="slide:42">
+<g id="shape-39" data-pptx-object="shape" data-pptx-frame="48 676 1184 1" data-pptx-geometry-kind="custom" data-pptx-source-ref="slide:39" data-pptx-semantic-object="shape">
+<path d="M 48 676 L 1232 676" data-pptx-part="geometry" fill="none" stroke-width="1" stroke="#EAD8DE" />
+</g>
+<g id="shape-40" data-pptx-object="shape" data-pptx-frame="47.36 682 297.61 24.64" data-pptx-prst="rect" data-pptx-source-ref="slide:40" data-pptx-semantic-object="shape">
+<path d="M 47.36 682 L 344.97 682 L 344.97 706.64 L 47.36 706.64 Z" fill="none" stroke="none" data-pptx-part="geometry" />
+
+
+<text x="47.36" y="698" text-anchor="start" xml:space="preserve" font-size="16" fill="#65727E" data-pptx-text-baseline="metrics-v1">SIGNAL LAB • IoT PPG &amp; NHIỆT ĐỘ</text>
+</g>
+<g id="shape-41" data-pptx-object="shape" data-pptx-frame="1179.49 682 53.15 24.64" data-pptx-prst="rect" data-pptx-source-ref="slide:41" data-pptx-semantic-object="shape">
+<path d="M 1179.49 682 L 1232.64 682 L 1232.64 706.64 L 1179.49 706.64 Z" fill="none" stroke="none" data-pptx-part="geometry" />
+
+
+<text x="1232.64" y="698" text-anchor="end" xml:space="preserve" font-size="16" fill="#65727E" data-pptx-text-baseline="metrics-v1">17 / 22</text>
+</g>
+</g></svg>

@@ -1,0 +1,72 @@
+{
+  "source": "C:\\Users\\Admin\\Desktop\\BTL-IoT-11.docx",
+  "source_sha256": "dbbb911bc045f90b1a2c0a13fb359be08f7ebb4c59bb4825f7a9df7b9a5aae0f",
+  "output": "D:\\Project\\IOT\\BTL-IoT-11-da-bo-sung-trich-dan.docx",
+  "citations_inserted": 9,
+  "source_numbers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "changes": [
+    {
+      "paragraph": 147,
+      "old": "Analog Devices",
+      "new": "Analog Devices [1]"
+    },
+    {
+      "paragraph": 155,
+      "old": "MAX30102_by_RF sử dụng đa thức",
+      "new": "MAX30102_by_RF [7] sử dụng đa thức"
+    },
+    {
+      "paragraph": 159,
+      "old": "Theo tài liệu Melexis",
+      "new": "Theo tài liệu Melexis [2]"
+    },
+    {
+      "paragraph": 175,
+      "old": "Đặc tả MQTT 3.1.1",
+      "new": "Đặc tả MQTT 3.1.1 [4]"
+    },
+    {
+      "paragraph": 179,
+      "old": "Theo tài liệu MongoDB",
+      "new": "Theo tài liệu MongoDB [5]"
+    },
+    {
+      "paragraph": 184,
+      "old": "theo tài liệu Espressif",
+      "new": "theo tài liệu Preferences của Espressif [3]"
+    },
+    {
+      "paragraph": 194,
+      "old": "Streamlit hỗ trợ",
+      "new": "Streamlit [6] hỗ trợ"
+    },
+    {
+      "paragraph": 252,
+      "old": "Arduino-ESP32,",
+      "new": "Arduino-ESP32 [3],"
+    },
+    {
+      "paragraph": 268,
+      "old": "Theo tài liệu MongoDB",
+      "new": "Theo tài liệu MongoDB [5]"
+    },
+    {
+      "paragraph": 355,
+      "old": "Time Series Collections - MongoDB Manual.",
+      "new": "MongoDB Manual: Time Series Collections và Write Concern."
+    }
+  ],
+  "all_other_parts_preserved": true,
+  "pages_reviewed": 32,
+  "fields_updated_and_saved": true,
+  "source_unchanged": true,
+  "final_zip_valid": true
+}

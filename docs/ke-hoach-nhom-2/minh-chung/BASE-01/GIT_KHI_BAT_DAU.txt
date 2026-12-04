@@ -1,0 +1,83 @@
+BASE-01 snapshot - 2026-11-29 Asia/Saigon
+HEAD: 25787c08e7a31d6e296beb55bd17a2042a29cca0
+Initial branch: main
+Development branch: codex/home-assessment
+
+Tracked files (baseline 67):
+.gitignore
+HUONG_DAN_CAI_DAT_VA_NAP_CODE.md
+README.md
+README_SO_SANH_VOI_MAIN.md
+docs/KET_QUA_KIEM_THU_WEB.md
+docs/LICH_DO_VA_THONG_BAO.md
+docs/RESEARCH_PPG_MAX30102_MLX90614.md
+docs/THUAT_TOAN_BPM_SPO2_VA_NGUONG_THAM_KHAO.md
+firmware/HealthRawDirect/AlertJournal.h
+firmware/HealthRawDirect/FallDetector.h
+firmware/HealthRawDirect/FirmwareTypes.h
+firmware/HealthRawDirect/HUONG_DAN_THU.md
+firmware/HealthRawDirect/HealthRawDirect.ino
+firmware/HealthRawDirect/MpuProfile.h
+firmware/HealthRawDirect/README.md
+firmware/HealthRawDirect/Reminder.h
+firmware/HealthRawDirect/Wearable.h
+firmware/HealthRawDirect/WearableConfig.h
+iot_lab/.env.example
+iot_lab/.gitignore
+iot_lab/.streamlit/config.toml
+iot_lab/ANALYSIS.md
+iot_lab/MQTT_INTERNET.md
+iot_lab/README.md
+iot_lab/alerts.py
+iot_lab/check_connection.bat
+iot_lab/check_connection.py
+iot_lab/check_mqtt.py
+iot_lab/collector.py
+iot_lab/config.py
+iot_lab/configure_mqtt_cloud.py
+iot_lab/dashboard.css
+iot_lab/dashboard_ui.py
+iot_lab/demo.py
+iot_lab/frames.py
+iot_lab/model.py
+iot_lab/monitoring.py
+iot_lab/overview_state.py
+iot_lab/physiology.py
+iot_lab/preprocess.py
+iot_lab/requirements-dev.txt
+iot_lab/requirements-mqtt-test.txt
+iot_lab/requirements.lock.txt
+iot_lab/requirements.txt
+iot_lab/run.bat
+iot_lab/run_collector.bat
+iot_lab/simulate.py
+iot_lab/storage.py
+iot_lab/tests/cpp/fall_detector_test.cpp
+iot_lab/tests/cpp/reminder_test.cpp
+iot_lab/tests/run_system_test.py
+iot_lab/tests/run_ui_extended.py
+iot_lab/tests/test_alert_ui.py
+iot_lab/tests/test_cloud_config.py
+iot_lab/tests/test_combined_collector.py
+iot_lab/tests/test_connection_config.py
+iot_lab/tests/test_firmware_contract.py
+iot_lab/tests/test_monitoring.py
+iot_lab/tests/test_overview_state.py
+iot_lab/tests/test_physiology.py
+iot_lab/tests/test_pipeline.py
+iot_lab/tests/test_reminder_firmware.py
+iot_lab/tests/test_ui.py
+iot_lab/tests/test_ui_connection.py
+iot_lab/tests/test_ui_mongo.py
+iot_lab/tests/test_wearable.py
+iot_lab/web.py
+
+Git status after documentation inventory:
+?? BTL-IoT-11.docx
+?? DE_XUAT_NHOM_1_CANH_BAO_VA_DINH_VI.md
+?? DE_XUAT_NHOM_2_TRO_LY_SUC_KHOE_TAI_NHA.md
+?? GIAI_THICH_DU_AN_CHO_NGUOI_MOI.md
+?? TONG_QUAN_DU_AN.md
+?? docs/ke-hoach-nhom-2/
+?? presentation-output/
+?? report-work/

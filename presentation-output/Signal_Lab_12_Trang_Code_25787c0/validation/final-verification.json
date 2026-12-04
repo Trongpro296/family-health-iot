@@ -1,0 +1,36 @@
+{
+  "commit": "25787c08e7a31d6e296beb55bd17a2042a29cca0",
+  "previous_commit": "1fde7f0922181ff1e33b64a37bf2461ed1f48242",
+  "slide_count": 12,
+  "notes_count": 12,
+  "source_unchanged": true,
+  "backup": "D:\\Project\\IOT\\presentation-output\\backups\\Signal_Lab_12_Trang_TruocCode_25787c0.pptx",
+  "native_unchanged_pages": [
+    1,
+    6,
+    7
+  ],
+  "edited_pages": [
+    2,
+    3,
+    4,
+    5,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "themes_masters_layouts_unchanged": true,
+  "font_advisory_accepted": "User font Roboto Condensed preserved; no substitution. Native render checked.",
+  "checks": {
+    "unit": 52,
+    "mqtt_integration": 13,
+    "ui_scripts": 3,
+    "all_pass": true,
+    "hardware_verified": false
+  },
+  "visual_review": "All 12 PowerPoint-rendered pages checked at 1280x720. Last wording correction only changed page 9 and was re-inspected.",
+  "web": "http://127.0.0.1:8523",
+  "output_sha256": "6d871a50cead5bfc131a5e89b784024746cf59912a6ab5282d46e1dd35c9d379"
+}

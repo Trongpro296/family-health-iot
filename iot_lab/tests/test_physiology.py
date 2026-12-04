@@ -20,6 +20,35 @@ def waveform(bpm=80, ratio=.5, fs=100, seconds=15, invert=False):
 
 
 class PhysiologyTests(unittest.TestCase):
+    def test_web_relaxation_accepts_moderate_red_ir_correlation_without_raw_changes(self):
+        raw,info=waveform()
+        # Correlation lies between .70 and .75: only the newly approved
+        # experimental threshold accepts this synthetic RED waveform.
+        raw['red']=70000+525*np.sin(2*np.pi*80/60*raw['t']+.75)
+        before=raw.copy(deep=True)
+        strict=estimate_ppg(raw,info)
+        relaxed=estimate_ppg(raw,info,'experimental')
+        self.assertFalse(strict['spo2_valid'])
+        self.assertTrue(relaxed['spo2_valid'],relaxed['reasons'])
+        self.assertGreaterEqual(relaxed['quality']['red_ir_correlation'],.70)
+        self.assertLess(relaxed['quality']['red_ir_correlation'],.75)
+        self.assertTrue(relaxed['used_relaxed_quality'])
+        self.assertIsNone(relaxed['reference_level'])
+        self.assertTrue(raw.equals(before))
+
+    def test_relaxation_keeps_missing_clipped_flat_and_noise_rejected(self):
+        raw,info=waveform()
+        cases=[(raw,{**info,'complete':False})]
+        flat=raw.copy();flat['red']=70000;cases.append((flat,info))
+        clipped=raw.copy();clipped.loc[10,'ir']=262143;cases.append((clipped,info))
+        noise=raw.copy();rng=np.random.default_rng(100)
+        noise['ir']=80000+rng.normal(0,1000,len(raw));noise['red']=70000+rng.normal(0,1000,len(raw))
+        cases.append((noise,info))
+        for samples,meta in cases:
+            result=estimate_ppg(samples,meta,'experimental')
+            self.assertFalse(result['bpm_valid'])
+            self.assertFalse(result['spo2_valid'])
+
     def test_known_rate_across_sample_rates_and_polarities(self):
         for fs, bpm, inverse in ((100, 80, False), (50, 120, True), (100, 45, False), (100, 150, False)):
             with self.subTest(fs=fs, bpm=bpm):

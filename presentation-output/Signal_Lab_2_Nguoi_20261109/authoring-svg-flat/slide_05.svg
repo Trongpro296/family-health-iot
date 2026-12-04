@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="1280" height="720" viewBox="0 0 1280 720" font-family="&quot;Roboto Condensed&quot;, sans-serif"><rect x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
+<g id="shape-6" data-pptx-object="group" data-pptx-frame="47.04 41.33 428.31 90.75" data-pptx-source-ref="slide:6">
+<g id="shape-2" data-pptx-object="shape" data-pptx-frame="48 42 50 50" data-pptx-prst="ellipse" data-pptx-source-ref="slide:2" data-pptx-semantic-object="shape">
+<path d="M 48 67 A 25 25 0 0 1 73 42 A 25 25 0 0 1 98 67 A 25 25 0 0 1 73 92 A 25 25 0 0 1 48 67 Z" fill="#FFF4F5" stroke-width="1" stroke="#EAD8DE" data-pptx-part="geometry"/>
+
+</g>
+<g id="shape-3" data-pptx-object="shape" data-pptx-frame="61.05 51 23.9 29.08" data-pptx-prst="rect" data-pptx-source-ref="slide:3" data-pptx-semantic-object="shape">
+<path d="M 61.05 51 L 84.95 51 L 84.95 80.08 L 61.05 80.08 Z" fill="none" stroke="none" data-pptx-part="geometry"/>
+
+
+<text x="73" y="73.66666667" text-anchor="middle" xml:space="preserve" font-size="24" fill="#CF2444" data-pptx-text-baseline="metrics-v1">04</text>
+</g>
+<g id="shape-4" data-pptx-object="shape" data-pptx-frame="111.24 41.33 310.17 53.32" data-pptx-prst="rect" data-pptx-source-ref="slide:4" data-pptx-semantic-object="shape">
+<path d="M 111.24 41.33 L 421.41 41.33 L 421.41 94.65 L 111.24 94.65 Z" fill="none" stroke="none" data-pptx-part="geometry"/>
+
+
+<text x="111.24" y="84" text-anchor="start" xml:space="preserve" font-size="44" fill="#CF2444" font-weight="bold" data-pptx-text-baseline="metrics-v1">Một phiên dữ liệu</text>
+</g>
+<g id="shape-5" data-pptx-object="shape" data-pptx-frame="47.04 103 428.31 29.08" data-pptx-prst="rect" data-pptx-source-ref="slide:5" data-pptx-semantic-object="shape">
+<path d="M 47.04 103 L 475.35 103 L 475.35 132.08 L 47.04 132.08 Z" fill="none" stroke="none" data-pptx-part="geometry"/>
+
+
+<text x="47.04" y="125.66666667" text-anchor="start" xml:space="preserve" font-size="24" fill="#65727E" data-pptx-text-baseline="metrics-v1">Phiên là đơn vị bảo toàn; gói là đơn vị truyền.</text>
+</g>
+</g>
+<g id="shape-13" data-pptx-object="group" data-pptx-frame="46 196.33 1044.21 120.93" data-pptx-source-ref="slide:13">
+<g id="shape-7" data-pptx-object="shape" data-pptx-frame="46 196.33 149.45 77.55" data-pptx-prst="rect" data-pptx-source-ref="slide:7" data-pptx-semantic-object="shape">
+<path d="M 46 196.33 L 195.45 196.33 L 195.45 273.88 L 46 273.88 Z" fill="none" stroke="none" data-pptx-part="geometry"/>
+
+
+<text x="46" y="257.66666667" text-anchor="start" xml:space="preserve" font-size="64" fill="#CF2444" font-weight="bold" data-pptx-text-baseline="metrics-v1">1.500</text>
+</g>
+<g id="shape-8" data-pptx-object="shape" data-pptx-frame="46.88 283.33 138 33.93" data-pptx-prst="rect" data-pptx-source-ref="slide:8" data-pptx-semantic-object="shape">
+<path d="M 46.88 283.33 L 184.88 283.33 L 184.88 317.26 L 46.88 317.26 Z" fill="none" stroke="none" data-pptx-part="geometry"/>
+
+
+<text x="46.88" y="310" text-anchor="start" xml:space="preserve" font-size="28" fill="#263444" data-pptx-text-baseline="metrics-v1">cặp RED / IR</text>
+</g>
+<g id="shape-9" data-pptx-object="shape" data-pptx-frame="465 196.33 181.93 77.55" data-pptx-prst="rect" data-pptx-source-ref="slide:9" data-pptx-semantic-object="shape">
+<path d="M 465 196.33 L 646.93 196.33 L 646.93 273.88 L 465 273.88 Z" fill="none" stroke="none" data-pptx-part="geometry"/>
+
+
+<text x="465" y="257.66666667" text-anchor="start" xml:space="preserve" font-size="64" fill="#CF2444" font-weight="bold" data-pptx-text-baseline="metrics-v1">100 Hz</text>
+</g>
+<g id="shape-10" data-pptx-object="shape" data-pptx-frame="465.88 283.33 187.31 33.93" data-pptx-prst="rect" data-pptx-source-ref="slide:10" data-pptx-semantic-object="shape">
+<path d="M 465.88 283.33 L 653.19 283.33 L 653.19 317.26 L 465.88 317.26 Z" fill="none" stroke="none" data-pptx-part="geometry"/>
+
+
+<text x="465.88" y="310" text-anchor="start" xml:space="preserve" font-size="28" fill="#263444" data-pptx-text-baseline="metrics-v1">đầu ra danh định</text>
+</g>
+<g id="shape-11" data-pptx-object="shape" data-pptx-frame="948 196.33 142.21 77.55" data-pptx-prst="rect" data-pptx-source-ref="slide:11" data-pptx-semantic-object="shape">
+<path d="M 948 196.33 L 1090.21 196.33 L 1090.21 273.88 L 948 273.88 Z" fill="none" stroke="none" data-pptx-part="geometry"/>
+
+
+<text x="948" y="257.66666667" text-anchor="start" xml:space="preserve" font-size="64" fill="#CF2444" font-weight="bold" data-pptx-text-baseline="metrics-v1">≈15 s</text>
+</g>
+<g id="shape-12" data-pptx-object="shape" data-pptx-frame="948.88 283.33 109.56 33.93" data-pptx-prst="rect" data-pptx-source-ref="slide:12" data-pptx-semantic-object="shape">
+<path d="M 948.88 283.33 L 1058.44 283.33 L 1058.44 317.26 L 948.88 317.26 Z" fill="none" stroke="none" data-pptx-part="geometry"/>
+
+
+<text x="948.88" y="310" text-anchor="start" xml:space="preserve" font-size="28" fill="#263444" data-pptx-text-baseline="metrics-v1">mỗi phiên</text>
+</g>
+</g>
+<g id="shape-25" data-pptx-object="group" data-pptx-frame="48 374 1184 155" data-pptx-source-ref="slide:25">
+<g id="shape-14" data-pptx-object="shape" data-pptx-frame="48 374 1184 155" data-pptx-prst="roundRect" data-pptx-av-adj="val 7742" data-pptx-source-ref="slide:14" data-pptx-semantic-object="shape">
+<path d="M 48 386 A 12 12 0 0 1 60 374 L 1220 374 A 12 12 0 0 1 1232 386 L 1232 517 A 12 12 0 0 1 1220 529 L 60 529 A 12 12 0 0 1 48 517 Z" fill="#F8F9FB" stroke="none" data-pptx-part="geometry"/>
+
+</g>
+<g id="shape-15" data-pptx-object="shape" data-pptx-frame="68 395 220 74" data-pptx-prst="rect" data-pptx-source-ref="slide:15" data-pptx-semantic-object="shape">
+<path d="M 68 395 L 288 395 L 288 469 L 68 469 Z" fill="#FFF4F5" stroke-width="1" stroke="#EAD8DE" data-pptx-part="geometry"/>
+
+</g>
+<g id="shape-16" data-pptx-object="shape" data-pptx-frame="308 395 220 74" data-pptx-prst="rect" data-pptx-source-ref="slide:16" data-pptx-semantic-object="shape">
+<path d="M 308 395 L 528 395 L 528 469 L 308 469 Z" fill="#FFF4F5" stroke-width="1" stroke="#EAD8DE" data-pptx-part="geometry"/>
+
+</g>
+<g id="shape-17" data-pptx-object="shape" data-pptx-frame="548 395 220 74" data-pptx-prst="rect" data-pptx-source-ref="slide:17" data-pptx-semantic-object="shape">
+<path d="M 548 395 L 768 395 L 768 469 L 548 469 Z" fill="#FFF4F5" stroke-width="1" stroke="#EAD8DE" data-pptx-part="geometry"/>
+
+</g>
+<g id="shape-18" data-pptx-object="shape" data-pptx-frame="992 395 220 74" data-pptx-prst="rect" data-pptx-source-ref="slide:18" data-pptx-semantic-object="shape">
+<path d="M 992 395 L 1212 395 L 1212 469 L 992 469 Z" fill="#FFF4F5" stroke-width="1" stroke="#EAD8DE" data-pptx-part="geometry"/>
+
+</g>
+<g id="shape-19" data-pptx-object="shape" data-pptx-frame="149.05 415.33 57.89 33.93" data-pptx-prst="rect" data-pptx-source-ref="slide:19" data-pptx-semantic-object="shape">
+<path d="M 149.05 415.33 L 206.95 415.33 L 206.95 449.26 L 149.05 449.26 Z" fill="none" stroke="none" data-pptx-part="geometry"/>
+
+
+<text x="178" y="442" text-anchor="middle" xml:space="preserve" font-size="28" fill="#263444" data-pptx-text-baseline="metrics-v1">Gói 1</text>
+</g>
+<g id="shape-20" data-pptx-object="shape" data-pptx-frame="389.05 415.33 57.89 33.93" data-pptx-prst="rect" data-pptx-source-ref="slide:20" data-pptx-semantic-object="shape">
+<path d="M 389.05 415.33 L 446.95 415.33 L 446.95 449.26 L 389.05 449.26 Z" fill="none" stroke="none" data-pptx-part="geometry"/>
+
+
+<text x="418" y="442" text-anchor="middle" xml:space="preserve" font-size="28" fill="#263444" data-pptx-text-baseline="metrics-v1">Gói 2</text>
+</g>
+<g id="shape-21" data-pptx-object="shape" data-pptx-frame="629.05 415.33 57.89 33.93" data-pptx-prst="rect" data-pptx-source-ref="slide:21" data-pptx-semantic-object="shape">
+<path d="M 629.05 415.33 L 686.95 415.33 L 686.95 449.26 L 629.05 449.26 Z" fill="none" stroke="none" data-pptx-part="geometry"/>
+
+
+<text x="658" y="442" text-anchor="middle" xml:space="preserve" font-size="28" fill="#263444" data-pptx-text-baseline="metrics-v1">Gói 3</text>
+</g>
+<g id="shape-22" data-pptx-object="shape" data-pptx-frame="871.67 415.33 16.66 33.93" data-pptx-prst="rect" data-pptx-source-ref="slide:22" data-pptx-semantic-object="shape">
+<path d="M 871.67 415.33 L 888.33 415.33 L 888.33 449.26 L 871.67 449.26 Z" fill="none" stroke="none" data-pptx-part="geometry"/>
+
+
+<text x="880" y="442" text-anchor="middle" xml:space="preserve" font-size="28" fill="#65727E" data-pptx-text-baseline="metrics-v1">…</text>
+</g>
+<g id="shape-23" data-pptx-object="shape" data-pptx-frame="1066.07 415.33 71.86 33.93" data-pptx-prst="rect" data-pptx-source-ref="slide:23" data-pptx-semantic-object="shape">
+<path d="M 1066.07 415.33 L 1137.93 415.33 L 1137.93 449.26 L 1066.07 449.26 Z" fill="none" stroke="none" data-pptx-part="geometry"/>
+
+
+<text x="1102" y="442" text-anchor="middle" xml:space="preserve" font-size="28" fill="#263444" data-pptx-text-baseline="metrics-v1">Gói 30</text>
+</g>
+<g id="shape-24" data-pptx-object="shape" data-pptx-frame="417.94 486 444.13 29.08" data-pptx-prst="rect" data-pptx-source-ref="slide:24" data-pptx-semantic-object="shape">
+<path d="M 417.94 486 L 862.06 486 L 862.06 515.08 L 417.94 515.08 Z" fill="none" stroke="none" data-pptx-part="geometry"/>
+
+
+<text x="640" y="508.66666667" text-anchor="middle" xml:space="preserve" font-size="24" fill="#263444" data-pptx-text-baseline="metrics-v1">30 gói × 50 cặp • Cùng device_id và session_id</text>
+</g>
+</g>
+<g id="shape-28" data-pptx-object="group" data-pptx-frame="47.04 566 725.85 70.08" data-pptx-source-ref="slide:28">
+<g id="shape-26" data-pptx-object="shape" data-pptx-frame="47.04 566 531.98 29.08" data-pptx-prst="rect" data-pptx-source-ref="slide:26" data-pptx-semantic-object="shape">
+<path d="M 47.04 566 L 579.02 566 L 579.02 595.08 L 47.04 595.08 Z" fill="none" stroke="none" data-pptx-part="geometry"/>
+
+
+<text x="47.04" y="588.66666667" text-anchor="start" xml:space="preserve" font-size="24" fill="#65727E" data-pptx-text-baseline="metrics-v1">Cấu hình: 400 chuyển đổi/giây ÷ averaging 4 → 100 Hz.</text>
+</g>
+<g id="shape-27" data-pptx-object="shape" data-pptx-frame="47.04 607 725.85 29.08" data-pptx-prst="rect" data-pptx-source-ref="slide:27" data-pptx-semantic-object="shape">
+<path d="M 47.04 607 L 772.89 607 L 772.89 636.08 L 47.04 636.08 Z" fill="none" stroke="none" data-pptx-part="geometry"/>
+
+
+<text x="47.04" y="629.66666667" text-anchor="start" xml:space="preserve" font-size="24" fill="#65727E" data-pptx-text-baseline="metrics-v1">Nhiệt độ đọc khoảng 1 Hz • Các thời lượng là danh định, chưa đo trên mạch.</text>
+</g>
+</g>
+<g id="shape-32" data-pptx-object="group" data-pptx-frame="47.36 676 1185.28 25.39" data-pptx-source-ref="slide:32">
+<g id="shape-29" data-pptx-object="shape" data-pptx-frame="48 676 1184 1" data-pptx-geometry-kind="custom" data-pptx-source-ref="slide:29" data-pptx-semantic-object="shape">
+<path d="M 48 676 L 1232 676" data-pptx-part="geometry" fill="none" stroke-width="1" stroke="#EAD8DE"/>
+</g>
+<g id="shape-30" data-pptx-object="shape" data-pptx-frame="47.36 682 222.49 19.39" data-pptx-prst="rect" data-pptx-source-ref="slide:30" data-pptx-semantic-object="shape">
+<path d="M 47.36 682 L 269.85 682 L 269.85 701.39 L 47.36 701.39 Z" fill="none" stroke="none" data-pptx-part="geometry"/>
+
+
+<text x="47.36" y="698" text-anchor="start" xml:space="preserve" font-size="16" fill="#65727E" data-pptx-text-baseline="metrics-v1">SIGNAL LAB • IoT PPG &amp; NHIỆT ĐỘ</text>
+</g>
+<g id="shape-31" data-pptx-object="shape" data-pptx-frame="1187.54 682 45.1 19.39" data-pptx-prst="rect" data-pptx-source-ref="slide:31" data-pptx-semantic-object="shape">
+<path d="M 1187.54 682 L 1232.64 682 L 1232.64 701.39 L 1187.54 701.39 Z" fill="none" stroke="none" data-pptx-part="geometry"/>
+
+
+<text x="1232.64" y="698" text-anchor="end" xml:space="preserve" font-size="16" fill="#65727E" data-pptx-text-baseline="metrics-v1">04 / 21</text>
+</g>
+</g></svg>

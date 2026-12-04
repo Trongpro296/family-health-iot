@@ -1,0 +1,120 @@
+/* An Tam React v2 — Tailwind v4 Design Tokens Specification (R02)
+ * Target location in R04: health_portal/frontend/src/styles/theme.css
+ * No external font CDNs; CSP-compatible (style-src 'self').
+ */
+@import "tailwindcss";
+
+@theme {
+  /* Typography */
+  --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Consolas, "Liberation Mono", Menlo, monospace;
+
+  /* Surfaces & Neutrals */
+  --color-canvas: #F5F6F8;
+  --color-surface: #FFFFFF;
+  --color-surface-subtle: #F8FAFD;
+  --color-surface-selected: #EDF4FC;
+  --color-surface-hero: #EDF5F2;
+
+  /* Text Hierarchy (all >= 4.5:1 against light surfaces) */
+  --color-ink: #22252C;
+  --color-muted: #596579;
+
+  /* Borders */
+  --color-border: #E3E8EF;          /* Decorative card & section dividers */
+  --color-border-control: #7B899D;  /* Interactive input/select/button borders (>= 3.29:1 on canvas, 3.55:1 on white) */
+  --color-border-selected: #8AB3EF;
+
+  /* Brand & Interactive */
+  --color-brand-heart: #D73759;
+  --color-primary: #1768CE;         /* 5.37:1 on white; 5.37:1 for white text on primary */
+  --color-primary-hover: #125BB8;   /* 6.53:1 */
+
+  /* Metric Grouping (never implies clinical diagnosis) */
+  --color-pulse: #CE3155;
+  --color-pulse-text: #B32446;      /* 6.45:1 on white; 5.84:1 on pulse-surface */
+  --color-pulse-surface: #FFF0F3;
+
+  --color-oxygen: #7961BE;
+  --color-oxygen-text: #5D46A3;     /* 7.32:1 on white; 6.30:1 on oxygen-surface */
+  --color-oxygen-surface: #F0ECFB;
+
+  --color-temperature: #A86528;
+  --color-temperature-text: #8F521A; /* 6.20:1 on white; 5.64:1 on temperature-surface */
+  --color-temperature-surface: #FFF2E8;
+
+  /* Semantic Status (always paired with explicit text/icon; tech-ok never means healthy) */
+  --color-warning: #92580B;         /* 5.80:1 on white; 5.44:1 on warning-surface */
+  --color-warning-surface: #FFF7E8;
+  --color-warning-border: #ECD8B6;
+
+  --color-error: #B4233C;           /* 6.47:1 on white; 5.93:1 on error-surface */
+  --color-error-surface: #FFF2F4;
+  --color-error-border: #F0CBD3;
+
+  --color-tech-ok: #1B6842;         /* 6.76:1 on white; 6.26:1 on tech-ok-surface */
+  --color-tech-ok-surface: #EDF9F2;
+  --color-tech-ok-border: #CDEBD9;
+
+  /* Radii */
+  --radius-control: 10px;
+  --radius-card: 16px;
+  --radius-card-lg: 20px;
+  --radius-pill: 9999px;
+
+  /* Elevation (subtle, Apple Health-inspired) */
+  --shadow-card: 0 1px 3px rgba(34, 37, 44, 0.05);
+  --shadow-elevated: 0 12px 32px rgba(24, 43, 67, 0.12);
+
+  /* Layout Dimensions */
+  --spacing-sidebar: 240px;
+  --spacing-topbar: 64px;
+  --container-app: 1440px;
+}
+
+@layer base {
+  html,
+  body {
+    font-family: var(--font-sans);
+    font-size: 16px;
+    line-height: 1.6;
+    color: var(--color-ink);
+    background-color: var(--color-canvas);
+    margin: 0;
+  }
+
+  /* Keep scrollbars visible and operable (reject Infinity hidden scrollbar) */
+  :focus-visible {
+    outline: 3px solid var(--color-primary);
+    outline-offset: 3px;
+  }
+
+  button,
+  [role="button"],
+  input:not([type="checkbox"]):not([type="radio"]),
+  select {
+    min-height: 44px;
+  }
+
+  button,
+  [role="button"] {
+    min-width: 44px;
+  }
+
+  input[type="checkbox"],
+  input[type="radio"] {
+    width: 20px;
+    height: 20px;
+    accent-color: var(--color-primary);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      transition-duration: 0.01ms !important;
+      animation-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}

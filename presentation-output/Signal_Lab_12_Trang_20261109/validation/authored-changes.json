@@ -1,0 +1,170 @@
+[
+  {
+    "page": 2,
+    "source": 2,
+    "old": "Ứng dụng thật • Nguồn Minh họa, không phải phép đo người",
+    "new": "Web hiện tại, nguồn Minh họa; không phải phép đo người"
+  },
+  {
+    "page": 5,
+    "source": 6,
+    "old": "Vòng đời thiết bị hiện tại",
+    "new": "Vòng đời và dữ liệu phiên"
+  },
+  {
+    "page": 5,
+    "source": 6,
+    "old": "RESET yêu cầu một lượt PPG / nhiệt độ; giám sát MPU / SOS tiếp tục sau lượt đo.",
+    "new": "Mỗi RESET: 1.500 cặp RED/IR, 100 Hz danh định, 30 gói × 50 cặp; nhiệt độ khoảng 1 Hz."
+  },
+  {
+    "page": 5,
+    "source": 6,
+    "old": "Cảm biến hợp lệ",
+    "new": "≈15 giây / phiên"
+  },
+  {
+    "page": 5,
+    "source": 6,
+    "old": "Ưu tiên báo động: SOS / nghi ngã hoặc MPU lỗi, trễ → hủy phiên RAM dở.",
+    "new": "Ưu tiên báo động: SOS / nghi ngã hoặc MPU lỗi → hủy phiên RAM dở."
+  },
+  {
+    "page": 5,
+    "source": 6,
+    "old": "Bản mới không tắt Wi-Fi khi thu; I2C và MQTT được bảo vệ bằng mutex.",
+    "new": "Đỏ: báo động; lá: gửi; lam: đo. Giám sát và mạng chạy trên hai task."
+  },
+  {
+    "page": 7,
+    "source": 13,
+    "old": "Gửi lại an toàn nhờ lưu trước ACK",
+    "new": "Lưu phiên và gửi lại có ACK"
+  },
+  {
+    "page": 7,
+    "source": 13,
+    "old": "Raw: retry 2 giây • Chờ ACK 120 giây sau lần gửi đầu thành công • Ngân sách 300 giây.",
+    "new": "LittleFS: RAM → .tmp → CRC → .ready. MQTT/TLS xác minh CA và hostname."
+  },
+  {
+    "page": 7,
+    "source": 13,
+    "old": "raw / retry",
+    "new": "raw / QoS 0"
+  },
+  {
+    "page": 7,
+    "source": 13,
+    "old": "2. Phát ACK",
+    "new": "2. ACK, QoS 1"
+  },
+  {
+    "page": 8,
+    "source": 10,
+    "old": "Yêu cầu tắt báo động từ web",
+    "new": "Cảnh báo và tắt từ web"
+  },
+  {
+    "page": 8,
+    "source": 10,
+    "old": "Panel cảnh báo xuất hiện cả khi chưa có phiên đo PPG • Luồng thể hiện theo code.",
+    "new": "NVS giữ sự kiện đến event_ack. active=1, cleared=2; revision cũ không mở lại."
+  },
+  {
+    "page": 8,
+    "source": 10,
+    "old": "Lệnh không retain; cần Collector, đồng hồ hợp lệ và quyền ghi DB của web.",
+    "new": "event_ack xác nhận lưu; lệnh tắt không retain và cần đồng hồ hợp lệ."
+  },
+  {
+    "page": 9,
+    "source": 15,
+    "old": "Giữ dữ liệu gốc để phân tích và đối chiếu",
+    "new": "Dữ liệu gốc và phân tích"
+  },
+  {
+    "page": 9,
+    "source": 15,
+    "old": "Hai nhánh dùng chung raw; kết quả xử lý được tách khỏi nguồn.",
+    "new": "Tái dựng, loại trùng, kiểm tra gap; thiếu mẫu PPG thì không nội suy."
+  },
+  {
+    "page": 9,
+    "source": 15,
+    "old": "Đánh dấu ngoại lệ, làm trơn và chuẩn hóa.",
+    "new": "IQR, rolling mean, sai phân, Min–Max."
+  },
+  {
+    "page": 9,
+    "source": 15,
+    "old": "Lưu processed riêng, có phiên bản và hash đầu vào.",
+    "new": "Lưu processed riêng, giữ raw để đối chiếu."
+  },
+  {
+    "page": 9,
+    "source": 15,
+    "old": "Ước tính từ raw khi xem",
+    "new": "Ước tính khi đạt chất lượng"
+  },
+  {
+    "page": 9,
+    "source": 15,
+    "old": "BPM, SpO₂ thử nghiệm, nhiệt độ bề mặt.",
+    "new": "BPM: đỉnh + tự tương quan. SpO₂: tỷ số AC/DC."
+  },
+  {
+    "page": 9,
+    "source": 15,
+    "old": "Không tự ghi ước tính vào MongoDB.",
+    "new": "Nhiệt độ: trung vị mẫu phân biệt, hợp lệ."
+  },
+  {
+    "page": 9,
+    "source": 15,
+    "old": "Min–Max dùng khảo sát; không đưa vào phép tính AC/DC.",
+    "new": "SpO₂ chưa hiệu chuẩn; nhiệt độ bề mặt không phải thân nhiệt."
+  },
+  {
+    "page": 10,
+    "source": 19,
+    "old": "Dashboard và trải nghiệm sử dụng",
+    "new": "Dashboard từ code hiện tại"
+  },
+  {
+    "page": 10,
+    "source": 19,
+    "old": "Chọn một phiên, xem chỉ số và lý do chất lượng, rồi xuất dữ liệu.",
+    "new": "Web vừa chạy lại: chọn phiên, xem ước tính và lý do chất lượng, xuất dữ liệu."
+  },
+  {
+    "page": 10,
+    "source": 19,
+    "old": "Panel hiện cả khi chưa có phiên.",
+    "new": "Panel có cả khi chưa có PPG."
+  },
+  {
+    "page": 11,
+    "source": 20,
+    "old": "Quy trình kiểm chứng toàn tuyến",
+    "new": "Kiểm thử và kiểm chứng"
+  },
+  {
+    "page": 11,
+    "source": 20,
+    "old": "Đối chiếu session_id cho PPG; event_id + revision và command_id cho cảnh báo.",
+    "new": "Phần mềm đã kiểm tra; phần cứng cần log cùng phiên và cùng sự kiện."
+  },
+  {
+    "page": 11,
+    "source": 20,
+    "old": "Quy trình dự kiến — chưa xác minh phần cứng",
+    "new": "33 kiểm thử tự động đạt; UI chạy riêng đạt"
+  },
+  {
+    "page": 11,
+    "source": 20,
+    "old": "Cần bổ sung ảnh mạch, Serial, Collector và dữ liệu cùng một phiên thật.",
+    "new": "Chưa có bằng chứng toàn tuyến phần cứng hoặc đánh giá sai số trên người."
+  }
+]

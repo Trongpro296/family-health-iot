@@ -1,0 +1,23 @@
+{
+  "output": "D:\\Project\\IOT\\bao-cao-IoT-hoan-thien-cac-chuong.docx",
+  "source_sha256": "31ab96625a38f4a21334ea4ce0f862377064327d56b2080d9b2db2dd47c02853",
+  "changed_parts": [
+    "word/document.xml",
+    "word/settings.xml"
+  ],
+  "chapter_count": 6,
+  "chapters": [
+    "GIỚI THIỆU ĐỀ TÀI",
+    "CƠ SỞ LÝ THUYẾT",
+    "PHÂN TÍCH VÀ THIẾT KẾ HỆ THỐNG",
+    "HIỆN THỰC HỆ THỐNG",
+    "KIỂM THỬ VÀ ĐÁNH GIÁ",
+    "KẾT LUẬN VÀ HƯỚNG PHÁT TRIỂN"
+  ],
+  "inserted_paragraphs": 140,
+  "qa_renderer": "Microsoft Word hidden COM export, bundled pypdfium2 PNG",
+  "pages": 23,
+  "visual_review": "All 23 pages inspected; chapters clean; original front-matter placeholders remain outside scope",
+  "tests": "7 selected existing PipelineTests passed",
+  "source_unchanged": true
+}

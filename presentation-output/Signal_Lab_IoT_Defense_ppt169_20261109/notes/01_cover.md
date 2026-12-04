@@ -1,0 +1,1 @@
+Kính chào hội đồng. Nhóm xin trình bày Signal Lab, hệ thống IoT thu thập, lưu trữ và phân tích tín hiệu theo phiên. Bản hiện tại còn bổ sung giám sát chuyển động, nút SOS và luồng cảnh báo. Nội dung trình bày tập trung vào kiến trúc, bảo toàn dữ liệu, phân tích và các bằng chứng kiểm thử thực sự có trong dự án.

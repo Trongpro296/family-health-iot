@@ -1,0 +1,305 @@
+{
+  "format": "provider_neutral_permission_matrix",
+  "app": {
+    "sites": [
+      "find"
+    ],
+    "devices": [
+      "find"
+    ],
+    "device_observations": [
+      "find"
+    ],
+    "raw_inbox": [
+      "find"
+    ],
+    "deleted_sessions": [
+      "find"
+    ],
+    "deleted_requests": [
+      "find"
+    ],
+    "users": [
+      "find",
+      "insert",
+      "update"
+    ],
+    "patients": [
+      "find",
+      "insert",
+      "update"
+    ],
+    "assessments": [
+      "find",
+      "insert",
+      "update"
+    ],
+    "measurement_requests": [
+      "find",
+      "insert",
+      "update"
+    ],
+    "device_leases": [
+      "find",
+      "insert",
+      "update"
+    ],
+    "measurement_outbox": [
+      "find",
+      "insert",
+      "update"
+    ],
+    "session_assignments": [
+      "find",
+      "insert",
+      "update"
+    ],
+    "assessment_results": [
+      "find",
+      "insert",
+      "update"
+    ],
+    "analysis_jobs": [
+      "find",
+      "insert",
+      "update"
+    ],
+    "assignment_corrections": [
+      "find",
+      "insert",
+      "update"
+    ],
+    "data_deletion_jobs": [
+      "find",
+      "insert",
+      "update"
+    ],
+    "auth_sessions": [
+      "find",
+      "insert",
+      "update"
+    ],
+    "app_operations": [
+      "find",
+      "insert",
+      "update"
+    ],
+    "assessment_audit": [
+      "insert"
+    ],
+    "auth_attempts": [
+      "find",
+      "insert",
+      "update",
+      "remove"
+    ]
+  },
+  "service": {
+    "sites": [
+      "find"
+    ],
+    "users": [
+      "find"
+    ],
+    "devices": [
+      "find",
+      "update"
+    ],
+    "patients": [
+      "find",
+      "insert",
+      "update",
+      "remove"
+    ],
+    "assessments": [
+      "find",
+      "insert",
+      "update",
+      "remove"
+    ],
+    "measurement_requests": [
+      "find",
+      "insert",
+      "update",
+      "remove"
+    ],
+    "device_leases": [
+      "find",
+      "insert",
+      "update",
+      "remove"
+    ],
+    "measurement_outbox": [
+      "find",
+      "insert",
+      "update",
+      "remove"
+    ],
+    "measurement_status_inbox": [
+      "find",
+      "insert",
+      "update",
+      "remove"
+    ],
+    "measurement_metadata_acks": [
+      "find",
+      "insert",
+      "update",
+      "remove"
+    ],
+    "device_observations": [
+      "find",
+      "insert",
+      "update",
+      "remove"
+    ],
+    "session_assignments": [
+      "find",
+      "insert",
+      "update",
+      "remove"
+    ],
+    "unassigned_sessions": [
+      "find",
+      "insert",
+      "update",
+      "remove"
+    ],
+    "assessment_results": [
+      "find",
+      "insert",
+      "update",
+      "remove"
+    ],
+    "analysis_jobs": [
+      "find",
+      "insert",
+      "update",
+      "remove"
+    ],
+    "data_deletion_jobs": [
+      "find",
+      "insert",
+      "update",
+      "remove"
+    ],
+    "purge_sessions": [
+      "find",
+      "insert",
+      "update",
+      "remove"
+    ],
+    "deleted_sessions": [
+      "find",
+      "insert",
+      "update",
+      "remove"
+    ],
+    "deleted_requests": [
+      "find",
+      "insert",
+      "update",
+      "remove"
+    ],
+    "raw_inbox": [
+      "find",
+      "insert",
+      "update",
+      "remove"
+    ],
+    "raw_timeseries": [
+      "find",
+      "insert",
+      "update",
+      "remove"
+    ],
+    "processed_timeseries": [
+      "find",
+      "insert",
+      "update",
+      "remove"
+    ],
+    "processed_registry": [
+      "find",
+      "insert",
+      "update",
+      "remove"
+    ],
+    "session_summaries": [
+      "find",
+      "insert",
+      "update",
+      "remove"
+    ],
+    "notifications": [
+      "find",
+      "insert",
+      "update",
+      "remove"
+    ],
+    "occurrences": [
+      "find",
+      "insert",
+      "update",
+      "remove"
+    ],
+    "schedules": [
+      "find",
+      "insert",
+      "update",
+      "remove"
+    ],
+    "monitor_settings": [
+      "find",
+      "insert",
+      "update",
+      "remove"
+    ],
+    "alert_events": [
+      "find",
+      "insert",
+      "update",
+      "remove"
+    ],
+    "alert_states": [
+      "find",
+      "insert",
+      "update",
+      "remove"
+    ],
+    "alert_commands": [
+      "find",
+      "insert",
+      "update",
+      "remove"
+    ],
+    "quarantine": [
+      "find",
+      "insert",
+      "update",
+      "remove"
+    ],
+    "app_operations": [
+      "find",
+      "insert",
+      "update",
+      "remove"
+    ],
+    "assessment_audit": [
+      "insert"
+    ]
+  },
+  "schema_provisioner": {
+    "database_actions": [
+      "createCollection",
+      "createIndex",
+      "collMod",
+      "listCollections"
+    ],
+    "runtime_use": false
+  },
+  "account_provisioner": {
+    "atlas_administrator_required": true,
+    "runtime_use": false
+  }
+}

@@ -1,0 +1,1 @@
+Hệ thống đã có mã nguồn cho thu và giữ dữ liệu theo phiên, giám sát SOS/nghi ngã, truyền có ACK và phân tích qua dashboard. Các bước tiếp theo là thử phục hồi mạng/nguồn trên mạch, đánh giá ngưỡng chuyển động và sai số chỉ số với nguồn tham chiếu, sau đó đo hiệu năng cùng mức tiêu thụ điện khi giám sát liên tục.

@@ -2,6 +2,8 @@
 
 [Hướng dẫn nạp, chạy và thử bằng tiếng Việt](HUONG_DAN_THU.md).
 
+**PPG acquisition update (30/11/2026):** [Adaptive acquisition and upload instructions](../../docs/PPG_CHE_DO_DO_THICH_NGHI.md). Keep `PpgAcquisition.h` beside the sketch. It tunes LEDs before acquisition and searches sliding 15-second windows for up to 60 seconds; the computer applies Elgendi consistency checks to explicitly tagged new sessions. The 1,500-pair flash/ACK layout and legacy replay remain compatible.
+
 ESP32 WROOM / Dev Module + MAX30102 + MLX90614 + MPU6050 GY-521 + three LEDs + momentary SOS button + active buzzer. This firmware replaces the previous capture/upload/deep-sleep workflow. No new Arduino library is required: MPU6050 registers are read over Wire directly.
 
 ## Wiring
@@ -28,7 +30,9 @@ Each ordinary indicator LED needs its own series resistor, e.g. GPIO -> 330 ohms
 
 ## Dependencies and upload
 
-Arduino-ESP32 3.3.12; SparkFun MAX3010x, Adafruit MLX90614 + BusIO, PubSubClient, ArduinoJson 7.x. Keep `FirmwareTypes.h`, `FallDetector.h`, `WearableConfig.h`, `Wearable.h`, `MpuProfile.h`, `AlertJournal.h`, private `WiFiConfig.h` and private `MqttCloud.h` beside `HealthRawDirect.ino`.
+Arduino-ESP32 3.3.12; SparkFun MAX3010x, Adafruit MLX90614 + BusIO, PubSubClient, ArduinoJson 7.x. Keep `BuildMode.h`, `HomeSha256.h`, `HomeMeasurement.h`, `HomeRuntime.h`, `FirmwareTypes.h`, `FallDetector.h`, `WearableConfig.h`, `Wearable.h`, `MpuProfile.h`, `AlertJournal.h`, `Reminder.h`, private `WiFiConfig.h` and private `MqttCloud.h` beside `HealthRawDirect.ino`.
+
+`BuildMode.h` selects `FIRMWARE_MODE_WEARABLE_EMERGENCY` (`1`, default — preserves continuous MPU/SOS monitoring and auto-capture on RESET) vs `FIRMWARE_MODE_HOME_ASSESSMENT` (`2` — An Tam remote request workflow over `measurement_control` / `measurement_status` / `measurement_status_ack` without MPU dependency). To compile `HOME_ASSESSMENT` via `arduino-cli`, pass `--build-property "compiler.cpp.extra_flags=-DFIRMWARE_MODE=2" --build-property "compiler.c.extra_flags=-DFIRMWARE_MODE=2"` (do not override `build.extra_flags`). See [FW-01](../../docs/ke-hoach-nhom-2/minh-chung/FW-01/TACH_HOME_ASSESSMENT_V1.md).
 
 MQTT and Wi-Fi configuration stays unchanged. `iot_lab/configure_mqtt_cloud.py` generates MqttCloud.h. Upload speed 115200 if 921600 is unreliable. Keep the existing flash partition and **Erase All Flash = Disabled**. Serial Monitor **9600 baud**. Do NOT erase NVS or FORMAT to fix network errors: raw sessions live in LittleFS and alert state/outbox lives in NVS.
 

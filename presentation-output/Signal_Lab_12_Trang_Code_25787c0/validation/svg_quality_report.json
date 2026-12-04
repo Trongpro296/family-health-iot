@@ -1,0 +1,376 @@
+{
+  "schema": "ppt-master.svg-quality-report.v1",
+  "stage": "final",
+  "target": "D:\\Project\\IOT\\presentation-output\\Signal_Lab_12_Trang_Code_25787c0",
+  "source_fingerprint": {
+    "algorithm": "sha256",
+    "digest": "8242fa1f45ac930aaa5d5538a3b3dd8aa9a3b09e476ae2fbfa9d5fb3cf0f1c6e",
+    "file_count": 12,
+    "files": [
+      {
+        "file": "authoring-svg-flat/slide_01.svg",
+        "sha256": "1d03e01c40b6ae57138bbf7bd89492dd32ee2e355ae4713efae7c11eaa6afd13"
+      },
+      {
+        "file": "authoring-svg-flat/slide_02.svg",
+        "sha256": "855318669d918442d1199739121ff1fa952a790256aa8c6fa0ef46440970244e"
+      },
+      {
+        "file": "authoring-svg-flat/slide_03.svg",
+        "sha256": "7af3fc2320c97659a3cf81248ee6f842ff56ebaae98682b2381d68fafe6ac38f"
+      },
+      {
+        "file": "authoring-svg-flat/slide_04.svg",
+        "sha256": "e505f65781da78a5453722bfbe59db4464ae3651f188f868da275e9e1af39082"
+      },
+      {
+        "file": "authoring-svg-flat/slide_05.svg",
+        "sha256": "011ba4e4b48e40a70be190a178e37eb77d22de839e8db57b3b435a842a0c7abe"
+      },
+      {
+        "file": "authoring-svg-flat/slide_06.svg",
+        "sha256": "b050b8b7a7505d65faa7ab03220755a7d24ed80468dd6d7548bd71863246d8c3"
+      },
+      {
+        "file": "authoring-svg-flat/slide_07.svg",
+        "sha256": "559c9601f668b1581ae9bcc5112321a71cc9318e3d1104ed5177cf108c5e5854"
+      },
+      {
+        "file": "authoring-svg-flat/slide_08.svg",
+        "sha256": "6140c65483f01d553493230ac84c02df8cd8878123c2a539b51cf93705cbb728"
+      },
+      {
+        "file": "authoring-svg-flat/slide_09.svg",
+        "sha256": "a773268c4e2462c99fd1861c9d8a825f6d9fe81af6952f13d1023204115703dc"
+      },
+      {
+        "file": "authoring-svg-flat/slide_10.svg",
+        "sha256": "e7f4c2c8462c3f9a8c67532ca23acfce639efdb0469fff205fb6a93303cc557e"
+      },
+      {
+        "file": "authoring-svg-flat/slide_11.svg",
+        "sha256": "f0bebf2f207953aa066f00a7623892f040504b9fe352bec281e8079627a72fc4"
+      },
+      {
+        "file": "authoring-svg-flat/slide_12.svg",
+        "sha256": "3ea0fd51d86b7a3fc321aa75cd9740ab7a6cdd46db4a8cf0a693155d44e5e48a"
+      }
+    ]
+  },
+  "summary": {
+    "total": 12,
+    "passed": 12,
+    "warnings": 0,
+    "errors": 0
+  },
+  "issue_types": {},
+  "categories": {
+    "blocking": {
+      "count": 0,
+      "issues": []
+    },
+    "introduced": {
+      "count": 0,
+      "issues": []
+    },
+    "inherited": {
+      "count": 0,
+      "issues": []
+    },
+    "source-import": {
+      "count": 0,
+      "summary": {
+        "warning_count": 0,
+        "by_code": {}
+      }
+    }
+  },
+  "drift": {
+    "colors": {},
+    "fonts": {},
+    "sizes": {}
+  },
+  "carrier_receipt": {
+    "scope": "informational-not-a-quota",
+    "pages": 0,
+    "totals": {
+      "text_elements": 0,
+      "image_placements": 0,
+      "icons": 0,
+      "svg_geometry_elements": 0,
+      "preset_shapes": 0,
+      "page_frame_elements": 0,
+      "marker_uses": 0,
+      "inline_emphasis_runs": 0,
+      "gradient_uses": 0,
+      "filter_uses": 0,
+      "text_effects": 0
+    },
+    "pages_with": {
+      "images": 0,
+      "icons": 0,
+      "presets": 0,
+      "charts": 0,
+      "tables": 0,
+      "formulas": 0,
+      "inline_emphasis_runs": 0,
+      "gradient_uses": 0,
+      "filter_uses": 0,
+      "text_effects": 0
+    },
+    "relationship_pages": null,
+    "geometry_elements": {},
+    "preset_names": {},
+    "native_objects": {},
+    "image_page_max_frame_share_range": []
+  },
+  "project_issues": {
+    "template": [],
+    "animation": [],
+    "illustration": [],
+    "communication_trace": [],
+    "pptx_structure": []
+  },
+  "files": [
+    {
+      "file": "slide_01.svg",
+      "path": "D:\\Project\\IOT\\presentation-output\\Signal_Lab_12_Trang_Code_25787c0\\authoring-svg-flat\\slide_01.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "output_page": 1,
+        "source_slide": 1,
+        "viewbox": "0 0 1280 720",
+        "edited_text_elements": 0,
+        "roundtrip_text_calibration": {
+          "factor": 0.0,
+          "measured_unchanged": 11,
+          "positive_unchanged": 0
+        }
+      },
+      "passed": true,
+      "source_sha256": "1d03e01c40b6ae57138bbf7bd89492dd32ee2e355ae4713efae7c11eaa6afd13"
+    },
+    {
+      "file": "slide_02.svg",
+      "path": "D:\\Project\\IOT\\presentation-output\\Signal_Lab_12_Trang_Code_25787c0\\authoring-svg-flat\\slide_02.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "output_page": 2,
+        "source_slide": 2,
+        "viewbox": "0 0 1280 720",
+        "edited_text_elements": 1,
+        "roundtrip_text_calibration": {
+          "factor": 0.1,
+          "measured_unchanged": 10,
+          "positive_unchanged": 9
+        }
+      },
+      "passed": true,
+      "source_sha256": "855318669d918442d1199739121ff1fa952a790256aa8c6fa0ef46440970244e"
+    },
+    {
+      "file": "slide_03.svg",
+      "path": "D:\\Project\\IOT\\presentation-output\\Signal_Lab_12_Trang_Code_25787c0\\authoring-svg-flat\\slide_03.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "output_page": 3,
+        "source_slide": 3,
+        "viewbox": "0 0 1280 720",
+        "edited_text_elements": 4,
+        "roundtrip_text_calibration": {
+          "factor": 0.1,
+          "measured_unchanged": 16,
+          "positive_unchanged": 16
+        }
+      },
+      "passed": true,
+      "source_sha256": "7af3fc2320c97659a3cf81248ee6f842ff56ebaae98682b2381d68fafe6ac38f"
+    },
+    {
+      "file": "slide_04.svg",
+      "path": "D:\\Project\\IOT\\presentation-output\\Signal_Lab_12_Trang_Code_25787c0\\authoring-svg-flat\\slide_04.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "output_page": 4,
+        "source_slide": 4,
+        "viewbox": "0 0 1280 720",
+        "edited_text_elements": 1,
+        "roundtrip_text_calibration": {
+          "factor": 0.1,
+          "measured_unchanged": 22,
+          "positive_unchanged": 22
+        }
+      },
+      "passed": true,
+      "source_sha256": "e505f65781da78a5453722bfbe59db4464ae3651f188f868da275e9e1af39082"
+    },
+    {
+      "file": "slide_05.svg",
+      "path": "D:\\Project\\IOT\\presentation-output\\Signal_Lab_12_Trang_Code_25787c0\\authoring-svg-flat\\slide_05.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "output_page": 5,
+        "source_slide": 5,
+        "viewbox": "0 0 1280 720",
+        "edited_text_elements": 1,
+        "roundtrip_text_calibration": {
+          "factor": 0.1,
+          "measured_unchanged": 16,
+          "positive_unchanged": 12
+        }
+      },
+      "passed": true,
+      "source_sha256": "011ba4e4b48e40a70be190a178e37eb77d22de839e8db57b3b435a842a0c7abe"
+    },
+    {
+      "file": "slide_06.svg",
+      "path": "D:\\Project\\IOT\\presentation-output\\Signal_Lab_12_Trang_Code_25787c0\\authoring-svg-flat\\slide_06.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "output_page": 6,
+        "source_slide": 6,
+        "viewbox": "0 0 1280 720",
+        "edited_text_elements": 0,
+        "roundtrip_text_calibration": {
+          "factor": 0.1,
+          "measured_unchanged": 18,
+          "positive_unchanged": 18
+        }
+      },
+      "passed": true,
+      "source_sha256": "b050b8b7a7505d65faa7ab03220755a7d24ed80468dd6d7548bd71863246d8c3"
+    },
+    {
+      "file": "slide_07.svg",
+      "path": "D:\\Project\\IOT\\presentation-output\\Signal_Lab_12_Trang_Code_25787c0\\authoring-svg-flat\\slide_07.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "output_page": 7,
+        "source_slide": 7,
+        "viewbox": "0 0 1280 720",
+        "edited_text_elements": 0,
+        "roundtrip_text_calibration": {
+          "factor": 0.1,
+          "measured_unchanged": 17,
+          "positive_unchanged": 13
+        }
+      },
+      "passed": true,
+      "source_sha256": "559c9601f668b1581ae9bcc5112321a71cc9318e3d1104ed5177cf108c5e5854"
+    },
+    {
+      "file": "slide_08.svg",
+      "path": "D:\\Project\\IOT\\presentation-output\\Signal_Lab_12_Trang_Code_25787c0\\authoring-svg-flat\\slide_08.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "output_page": 8,
+        "source_slide": 8,
+        "viewbox": "0 0 1280 720",
+        "edited_text_elements": 11,
+        "roundtrip_text_calibration": {
+          "factor": 0.1,
+          "measured_unchanged": 5,
+          "positive_unchanged": 5
+        }
+      },
+      "passed": true,
+      "source_sha256": "6140c65483f01d553493230ac84c02df8cd8878123c2a539b51cf93705cbb728"
+    },
+    {
+      "file": "slide_09.svg",
+      "path": "D:\\Project\\IOT\\presentation-output\\Signal_Lab_12_Trang_Code_25787c0\\authoring-svg-flat\\slide_09.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "output_page": 9,
+        "source_slide": 9,
+        "viewbox": "0 0 1280 720",
+        "edited_text_elements": 2,
+        "roundtrip_text_calibration": {
+          "factor": 0.1,
+          "measured_unchanged": 12,
+          "positive_unchanged": 6
+        }
+      },
+      "passed": true,
+      "source_sha256": "a773268c4e2462c99fd1861c9d8a825f6d9fe81af6952f13d1023204115703dc"
+    },
+    {
+      "file": "slide_10.svg",
+      "path": "D:\\Project\\IOT\\presentation-output\\Signal_Lab_12_Trang_Code_25787c0\\authoring-svg-flat\\slide_10.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "output_page": 10,
+        "source_slide": 10,
+        "viewbox": "0 0 1280 720",
+        "edited_text_elements": 8,
+        "roundtrip_text_calibration": {
+          "factor": 0.1,
+          "measured_unchanged": 5,
+          "positive_unchanged": 5
+        }
+      },
+      "passed": true,
+      "source_sha256": "e7f4c2c8462c3f9a8c67532ca23acfce639efdb0469fff205fb6a93303cc557e"
+    },
+    {
+      "file": "slide_11.svg",
+      "path": "D:\\Project\\IOT\\presentation-output\\Signal_Lab_12_Trang_Code_25787c0\\authoring-svg-flat\\slide_11.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "output_page": 11,
+        "source_slide": 11,
+        "viewbox": "0 0 1280 720",
+        "edited_text_elements": 3,
+        "roundtrip_text_calibration": {
+          "factor": 0.1,
+          "measured_unchanged": 21,
+          "positive_unchanged": 20
+        }
+      },
+      "passed": true,
+      "source_sha256": "f0bebf2f207953aa066f00a7623892f040504b9fe352bec281e8079627a72fc4"
+    },
+    {
+      "file": "slide_12.svg",
+      "path": "D:\\Project\\IOT\\presentation-output\\Signal_Lab_12_Trang_Code_25787c0\\authoring-svg-flat\\slide_12.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "output_page": 12,
+        "source_slide": 12,
+        "viewbox": "0 0 1280 720",
+        "edited_text_elements": 2,
+        "roundtrip_text_calibration": {
+          "factor": 0.1,
+          "measured_unchanged": 11,
+          "positive_unchanged": 11
+        }
+      },
+      "passed": true,
+      "source_sha256": "3ea0fd51d86b7a3fc321aa75cd9740ab7a6cdd46db4a8cf0a693155d44e5e48a"
+    }
+  ]
+}

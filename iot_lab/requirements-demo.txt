@@ -1,0 +1,3 @@
+-r requirements.txt
+# Optional isolated UI preview, never used as a real MongoDB replacement.
+mongomock>=4.3,<5

@@ -1,0 +1,28 @@
+{
+  "schema": "ppt-master.source_to_md.profile.v1",
+  "converter": "ppt_to_md.py",
+  "conversion_type": "pptx",
+  "source": {
+    "path": "C:/Users/Admin/Downloads/Slide_QuanLyThuVien.pptx",
+    "name": "Slide_QuanLyThuVien.pptx",
+    "suffix": ".pptx",
+    "kind": "file",
+    "exists": true,
+    "size_bytes": 607571
+  },
+  "outputs": {
+    "markdown": "Slide_QuanLyThuVien.md",
+    "asset_dir": "Slide_QuanLyThuVien_files",
+    "image_manifest": "Slide_QuanLyThuVien_files/image_manifest.json",
+    "image_count": 5
+  },
+  "markdown": {
+    "line_count": 1252,
+    "char_count": 15161,
+    "heading_count": 32,
+    "table_count": 0,
+    "image_ref_count": 35,
+    "link_count": 0
+  },
+  "warnings": []
+}

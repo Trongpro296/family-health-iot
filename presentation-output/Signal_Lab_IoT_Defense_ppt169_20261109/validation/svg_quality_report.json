@@ -1,0 +1,1747 @@
+{
+  "schema": "ppt-master.svg-quality-report.v1",
+  "stage": "final",
+  "target": "D:\\Project\\IOT\\presentation-output\\Signal_Lab_IoT_Defense_ppt169_20261109",
+  "source_fingerprint": {
+    "algorithm": "sha256",
+    "digest": "721328961f69d95b7bfb7c41b1b74df72b8fe23c395cb4a145970eab1d6deac4",
+    "file_count": 22,
+    "files": [
+      {
+        "file": "01_cover.svg",
+        "sha256": "52c06a6897862a9aee596685db6d21495f29ad1c3e5e1c86e81b8c0e797de200"
+      },
+      {
+        "file": "02_problem.svg",
+        "sha256": "3e1e037757c6a30f6e1f6047bb6f243b791bf2b66dee79c8ef9e43b32d09bcff"
+      },
+      {
+        "file": "03_architecture.svg",
+        "sha256": "e78687d64852a3c2a8e2f7e3e4ab793a0f9dddd1288fabe586c30e57585803a2"
+      },
+      {
+        "file": "04_hardware.svg",
+        "sha256": "786196be7f60a363de177e08bbb3eb1841f17b2f558b7e25f391359bee855f3a"
+      },
+      {
+        "file": "05_session.svg",
+        "sha256": "0cb948786293c85df0d5b2181b26f11493df3b66c9fb768cce55bb818f904e1e"
+      },
+      {
+        "file": "06_lifecycle.svg",
+        "sha256": "2f25c91331cb0c91574e047ee71db5d349a21241936ad5f52eeb298a98d1eaa6"
+      },
+      {
+        "file": "07_parallel_monitoring.svg",
+        "sha256": "28ddce7ec7a56c4c6aa08bb92a1f2a639688da50328d9ee7dcf1177d9efe19ce"
+      },
+      {
+        "file": "08_fall_sos.svg",
+        "sha256": "e8b4d781ad7cbedf711e3db646774e94bae1c766455de3b499cff73d488090aa"
+      },
+      {
+        "file": "09_event_journal.svg",
+        "sha256": "66cf58a9deb26ffcd50e5eb1b85ffdce3dc7fe1a8bf04ed92d8bf0a7e7a72691"
+      },
+      {
+        "file": "10_remote_clear.svg",
+        "sha256": "556ee1a67bad35c0cafa65b3b40a1b6ad2d7798700cbded8f8eeb60b5cb79f2d"
+      },
+      {
+        "file": "11_recovery.svg",
+        "sha256": "9543714d2bffa2625ae6e1051f7a834bdfe486eb9c09ce1cb9dd32f3233b2f5f"
+      },
+      {
+        "file": "12_protocol.svg",
+        "sha256": "7b8149bdd17f15baf3e9f5def647558ddcba50d826c9882cbc351b3a2a1e5d3d"
+      },
+      {
+        "file": "13_ack.svg",
+        "sha256": "08041b86ec4c6ed9181ce5224c25b33431261e65fc58ea37fcd088205ca15fcc"
+      },
+      {
+        "file": "14_database.svg",
+        "sha256": "49e692482f4daf474c4d077d51c394fe1f70fe73f90eed76776aa0cc02d98d35"
+      },
+      {
+        "file": "15_raw_branches.svg",
+        "sha256": "adc8f5dda4d4c0155b4eec8e7994ffa4b1ab78944423c283dac4ce49d0ed4aa6"
+      },
+      {
+        "file": "16_quality.svg",
+        "sha256": "80c0e3a8a2df3fbf53699746617f4b95c8ed0a71ff749ca8072c30e144aa93f5"
+      },
+      {
+        "file": "17_bpm.svg",
+        "sha256": "27540cc54b659901826973d3bee98ea1baaeee3c37bbbfe6c6e82a47376493b7"
+      },
+      {
+        "file": "18_oxygen_temperature.svg",
+        "sha256": "7076eb9a305cf28eae536b4927b93dbf79a0b37fe5723caea02a40396be91c36"
+      },
+      {
+        "file": "19_dashboard.svg",
+        "sha256": "a5a5fba37759454488d8de9cb6f44a42fe6822af02de7a776a5280262d0e1941"
+      },
+      {
+        "file": "20_verification.svg",
+        "sha256": "4a0342a1cc005e8939db06810f6505cb813a699a934f209bed7d763400cc200f"
+      },
+      {
+        "file": "21_tests.svg",
+        "sha256": "25ae8ff39b0936d308d69f3ab3a40fdac34583d5e118b11a7c7f80fcb725617b"
+      },
+      {
+        "file": "22_conclusion.svg",
+        "sha256": "58997a594b41bbdf772a07d2fb46c48b3b55ad69c3ad72c0cb282f8ca30b604c"
+      }
+    ]
+  },
+  "summary": {
+    "total": 22,
+    "passed": 0,
+    "warnings": 22,
+    "errors": 0
+  },
+  "issue_types": {},
+  "categories": {
+    "blocking": {
+      "count": 0,
+      "issues": []
+    },
+    "introduced": {
+      "count": 24,
+      "issues": [
+        {
+          "file": "01_cover.svg",
+          "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Arial Narrow): Arial Narrow, Arial, sans-serif"
+        },
+        {
+          "file": "02_problem.svg",
+          "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Arial Narrow): Arial Narrow, Arial, sans-serif"
+        },
+        {
+          "file": "03_architecture.svg",
+          "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Arial Narrow): Arial Narrow, Arial, sans-serif"
+        },
+        {
+          "file": "04_hardware.svg",
+          "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Arial Narrow): Arial Narrow, Arial, sans-serif"
+        },
+        {
+          "file": "05_session.svg",
+          "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Arial Narrow): Arial Narrow, Arial, sans-serif"
+        },
+        {
+          "file": "06_lifecycle.svg",
+          "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Arial Narrow): Arial Narrow, Arial, sans-serif"
+        },
+        {
+          "file": "07_parallel_monitoring.svg",
+          "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Arial Narrow): Arial Narrow, Arial, sans-serif"
+        },
+        {
+          "file": "08_fall_sos.svg",
+          "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Arial Narrow): Arial Narrow, Arial, sans-serif"
+        },
+        {
+          "file": "09_event_journal.svg",
+          "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Arial Narrow): Arial Narrow, Arial, sans-serif"
+        },
+        {
+          "file": "09_event_journal.svg",
+          "message": "Detected 1 paragraph-like line run(s) split across sibling <text> elements (<g id=\"event-path\"> x=844.0, y=278.0..320.0, 2 lines). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy=\"0\". Keep semantically independent text frames separate."
+        },
+        {
+          "file": "10_remote_clear.svg",
+          "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Arial Narrow): Arial Narrow, Arial, sans-serif"
+        },
+        {
+          "file": "11_recovery.svg",
+          "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Arial Narrow): Arial Narrow, Arial, sans-serif"
+        },
+        {
+          "file": "12_protocol.svg",
+          "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Arial Narrow): Arial Narrow, Arial, sans-serif"
+        },
+        {
+          "file": "12_protocol.svg",
+          "message": "Detected 1 paragraph-like line run(s) split across sibling <text> elements (<g id=\"packet-fields\"> x=48.0, y=515.0..595.0, 3 lines). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy=\"0\". Keep semantically independent text frames separate."
+        },
+        {
+          "file": "13_ack.svg",
+          "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Arial Narrow): Arial Narrow, Arial, sans-serif"
+        },
+        {
+          "file": "14_database.svg",
+          "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Arial Narrow): Arial Narrow, Arial, sans-serif"
+        },
+        {
+          "file": "15_raw_branches.svg",
+          "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Arial Narrow): Arial Narrow, Arial, sans-serif"
+        },
+        {
+          "file": "16_quality.svg",
+          "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Arial Narrow): Arial Narrow, Arial, sans-serif"
+        },
+        {
+          "file": "17_bpm.svg",
+          "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Arial Narrow): Arial Narrow, Arial, sans-serif"
+        },
+        {
+          "file": "18_oxygen_temperature.svg",
+          "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Arial Narrow): Arial Narrow, Arial, sans-serif"
+        },
+        {
+          "file": "19_dashboard.svg",
+          "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Arial Narrow): Arial Narrow, Arial, sans-serif"
+        },
+        {
+          "file": "20_verification.svg",
+          "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Arial Narrow): Arial Narrow, Arial, sans-serif"
+        },
+        {
+          "file": "21_tests.svg",
+          "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Arial Narrow): Arial Narrow, Arial, sans-serif"
+        },
+        {
+          "file": "22_conclusion.svg",
+          "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Arial Narrow): Arial Narrow, Arial, sans-serif"
+        }
+      ]
+    },
+    "inherited": {
+      "count": 0,
+      "issues": []
+    },
+    "source-import": {
+      "count": 0,
+      "summary": {
+        "warning_count": 0,
+        "by_code": {}
+      }
+    }
+  },
+  "drift": {
+    "colors": {
+      "#F8F9FB": [
+        "02_problem.svg",
+        "03_architecture.svg",
+        "04_hardware.svg",
+        "05_session.svg",
+        "06_lifecycle.svg",
+        "07_parallel_monitoring.svg",
+        "08_fall_sos.svg",
+        "09_event_journal.svg",
+        "10_remote_clear.svg",
+        "11_recovery.svg",
+        "12_protocol.svg",
+        "14_database.svg",
+        "15_raw_branches.svg",
+        "16_quality.svg",
+        "17_bpm.svg",
+        "18_oxygen_temperature.svg",
+        "19_dashboard.svg"
+      ]
+    },
+    "fonts": {},
+    "sizes": {}
+  },
+  "carrier_receipt": {
+    "scope": "informational-not-a-quota",
+    "pages": 22,
+    "totals": {
+      "text_elements": 377,
+      "image_placements": 2,
+      "icons": 4,
+      "svg_geometry_elements": 206,
+      "preset_shapes": 1,
+      "page_frame_elements": 0,
+      "marker_uses": 37,
+      "inline_emphasis_runs": 3,
+      "gradient_uses": 0,
+      "filter_uses": 0,
+      "text_effects": 0
+    },
+    "pages_with": {
+      "images": 2,
+      "icons": 4,
+      "presets": 1,
+      "charts": 0,
+      "tables": 0,
+      "formulas": 0,
+      "inline_emphasis_runs": 3,
+      "gradient_uses": 0,
+      "filter_uses": 0,
+      "text_effects": 0
+    },
+    "relationship_pages": 21,
+    "geometry_elements": {
+      "circle": 25,
+      "ellipse": 0,
+      "line": 93,
+      "path": 0,
+      "polygon": 0,
+      "polyline": 0,
+      "rect": 88
+    },
+    "preset_names": {
+      "chevron": 1
+    },
+    "native_objects": {
+      "chart": 0,
+      "formula_block": 0,
+      "formula_inline": 0,
+      "other": 0,
+      "table": 0
+    },
+    "image_page_max_frame_share_range": [
+      0.2959,
+      0.3753
+    ]
+  },
+  "project_issues": {
+    "template": [],
+    "animation": [],
+    "illustration": [],
+    "communication_trace": [],
+    "pptx_structure": []
+  },
+  "files": [
+    {
+      "file": "01_cover.svg",
+      "path": "D:\\Project\\IOT\\presentation-output\\Signal_Lab_IoT_Defense_ppt169_20261109\\svg_output\\01_cover.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Arial Narrow): Arial Narrow, Arial, sans-serif"
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 11,
+          "images": {
+            "placements": 0,
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 2,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 2,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 0,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Arial Narrow, Arial, sans-serif",
+          "Arial, sans-serif"
+        ],
+        "text_elements": 11,
+        "tspan_elements": 2
+      },
+      "passed": true,
+      "source_sha256": "52c06a6897862a9aee596685db6d21495f29ad1c3e5e1c86e81b8c0e797de200"
+    },
+    {
+      "file": "02_problem.svg",
+      "path": "D:\\Project\\IOT\\presentation-output\\Signal_Lab_IoT_Defense_ppt169_20261109\\svg_output\\02_problem.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Arial Narrow): Arial Narrow, Arial, sans-serif"
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 11,
+          "images": {
+            "placements": 1,
+            "files": [
+              "dashboard-demo.png"
+            ],
+            "max_frame_share": 0.2959
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 3,
+              "circle": 1,
+              "ellipse": 0,
+              "line": 1,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 0,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Arial Narrow, Arial, sans-serif",
+          "Arial, sans-serif"
+        ],
+        "text_elements": 11,
+        "tspan_elements": 3,
+        "contextual_values": {
+          "colors": [
+            "#F8F9FB"
+          ]
+        }
+      },
+      "passed": true,
+      "source_sha256": "3e1e037757c6a30f6e1f6047bb6f243b791bf2b66dee79c8ef9e43b32d09bcff"
+    },
+    {
+      "file": "03_architecture.svg",
+      "path": "D:\\Project\\IOT\\presentation-output\\Signal_Lab_IoT_Defense_ppt169_20261109\\svg_output\\03_architecture.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Arial Narrow): Arial Narrow, Arial, sans-serif"
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 20,
+          "images": {
+            "placements": 0,
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 1,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 7,
+              "circle": 1,
+              "ellipse": 0,
+              "line": 9,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 0,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 5
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Arial Narrow, Arial, sans-serif",
+          "Arial, sans-serif"
+        ],
+        "text_elements": 20,
+        "tspan_elements": 0,
+        "contextual_values": {
+          "colors": [
+            "#F8F9FB"
+          ]
+        }
+      },
+      "passed": true,
+      "source_sha256": "e78687d64852a3c2a8e2f7e3e4ab793a0f9dddd1288fabe586c30e57585803a2"
+    },
+    {
+      "file": "04_hardware.svg",
+      "path": "D:\\Project\\IOT\\presentation-output\\Signal_Lab_IoT_Defense_ppt169_20261109\\svg_output\\04_hardware.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Arial Narrow): Arial Narrow, Arial, sans-serif"
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 23,
+          "images": {
+            "placements": 0,
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 1,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 6,
+              "circle": 1,
+              "ellipse": 0,
+              "line": 8,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 0,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Arial Narrow, Arial, sans-serif",
+          "Arial, sans-serif"
+        ],
+        "text_elements": 23,
+        "tspan_elements": 0,
+        "contextual_values": {
+          "colors": [
+            "#F8F9FB"
+          ]
+        }
+      },
+      "passed": true,
+      "source_sha256": "786196be7f60a363de177e08bbb3eb1841f17b2f558b7e25f391359bee855f3a"
+    },
+    {
+      "file": "05_session.svg",
+      "path": "D:\\Project\\IOT\\presentation-output\\Signal_Lab_IoT_Defense_ppt169_20261109\\svg_output\\05_session.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Arial Narrow): Arial Narrow, Arial, sans-serif"
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 19,
+          "images": {
+            "placements": 0,
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 6,
+              "circle": 1,
+              "ellipse": 0,
+              "line": 1,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 0,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Arial Narrow, Arial, sans-serif",
+          "Arial, sans-serif"
+        ],
+        "text_elements": 19,
+        "tspan_elements": 0,
+        "contextual_values": {
+          "colors": [
+            "#F8F9FB"
+          ]
+        }
+      },
+      "passed": true,
+      "source_sha256": "0cb948786293c85df0d5b2181b26f11493df3b66c9fb768cce55bb818f904e1e"
+    },
+    {
+      "file": "06_lifecycle.svg",
+      "path": "D:\\Project\\IOT\\presentation-output\\Signal_Lab_IoT_Defense_ppt169_20261109\\svg_output\\06_lifecycle.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Arial Narrow): Arial Narrow, Arial, sans-serif"
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 17,
+          "images": {
+            "placements": 0,
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 1,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 6,
+              "circle": 1,
+              "ellipse": 0,
+              "line": 7,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 0,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 4
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Arial Narrow, Arial, sans-serif",
+          "Arial, sans-serif"
+        ],
+        "text_elements": 17,
+        "tspan_elements": 1,
+        "contextual_values": {
+          "colors": [
+            "#F8F9FB"
+          ]
+        }
+      },
+      "passed": true,
+      "source_sha256": "2f25c91331cb0c91574e047ee71db5d349a21241936ad5f52eeb298a98d1eaa6"
+    },
+    {
+      "file": "07_parallel_monitoring.svg",
+      "path": "D:\\Project\\IOT\\presentation-output\\Signal_Lab_IoT_Defense_ppt169_20261109\\svg_output\\07_parallel_monitoring.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Arial Narrow): Arial Narrow, Arial, sans-serif"
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 21,
+          "images": {
+            "placements": 0,
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 5,
+              "circle": 1,
+              "ellipse": 0,
+              "line": 1,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 0,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Arial Narrow, Arial, sans-serif",
+          "Arial, sans-serif"
+        ],
+        "text_elements": 21,
+        "tspan_elements": 0,
+        "contextual_values": {
+          "colors": [
+            "#F8F9FB"
+          ]
+        }
+      },
+      "passed": true,
+      "source_sha256": "28ddce7ec7a56c4c6aa08bb92a1f2a639688da50328d9ee7dcf1177d9efe19ce"
+    },
+    {
+      "file": "08_fall_sos.svg",
+      "path": "D:\\Project\\IOT\\presentation-output\\Signal_Lab_IoT_Defense_ppt169_20261109\\svg_output\\08_fall_sos.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Arial Narrow): Arial Narrow, Arial, sans-serif"
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 18,
+          "images": {
+            "placements": 0,
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 6,
+              "circle": 1,
+              "ellipse": 0,
+              "line": 4,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 0,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 3
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Arial Narrow, Arial, sans-serif",
+          "Arial, sans-serif"
+        ],
+        "text_elements": 18,
+        "tspan_elements": 0,
+        "contextual_values": {
+          "colors": [
+            "#F8F9FB"
+          ]
+        }
+      },
+      "passed": true,
+      "source_sha256": "e8b4d781ad7cbedf711e3db646774e94bae1c766455de3b499cff73d488090aa"
+    },
+    {
+      "file": "09_event_journal.svg",
+      "path": "D:\\Project\\IOT\\presentation-output\\Signal_Lab_IoT_Defense_ppt169_20261109\\svg_output\\09_event_journal.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Arial Narrow): Arial Narrow, Arial, sans-serif",
+        "Detected 1 paragraph-like line run(s) split across sibling <text> elements (<g id=\"event-path\"> x=844.0, y=278.0..320.0, 2 lines). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy=\"0\". Keep semantically independent text frames separate."
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 19,
+          "images": {
+            "placements": 0,
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 4,
+              "circle": 1,
+              "ellipse": 0,
+              "line": 5,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 0,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 3
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Arial Narrow, Arial, sans-serif",
+          "Arial, sans-serif"
+        ],
+        "text_elements": 19,
+        "tspan_elements": 0,
+        "contextual_values": {
+          "colors": [
+            "#F8F9FB"
+          ]
+        }
+      },
+      "passed": true,
+      "source_sha256": "66cf58a9deb26ffcd50e5eb1b85ffdce3dc7fe1a8bf04ed92d8bf0a7e7a72691"
+    },
+    {
+      "file": "10_remote_clear.svg",
+      "path": "D:\\Project\\IOT\\presentation-output\\Signal_Lab_IoT_Defense_ppt169_20261109\\svg_output\\10_remote_clear.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Arial Narrow): Arial Narrow, Arial, sans-serif"
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 16,
+          "images": {
+            "placements": 0,
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 5,
+              "circle": 1,
+              "ellipse": 0,
+              "line": 5,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 0,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 3
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Arial Narrow, Arial, sans-serif",
+          "Arial, sans-serif"
+        ],
+        "text_elements": 16,
+        "tspan_elements": 0,
+        "contextual_values": {
+          "colors": [
+            "#F8F9FB"
+          ]
+        }
+      },
+      "passed": true,
+      "source_sha256": "556ee1a67bad35c0cafa65b3b40a1b6ad2d7798700cbded8f8eeb60b5cb79f2d"
+    },
+    {
+      "file": "11_recovery.svg",
+      "path": "D:\\Project\\IOT\\presentation-output\\Signal_Lab_IoT_Defense_ppt169_20261109\\svg_output\\11_recovery.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Arial Narrow): Arial Narrow, Arial, sans-serif"
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 17,
+          "images": {
+            "placements": 0,
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 4,
+              "circle": 1,
+              "ellipse": 0,
+              "line": 3,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 1,
+            "preset_names": {
+              "chevron": 1
+            },
+            "page_frame_elements": 0,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 1
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Arial Narrow, Arial, sans-serif",
+          "Arial, sans-serif"
+        ],
+        "text_elements": 17,
+        "tspan_elements": 2,
+        "contextual_values": {
+          "colors": [
+            "#F8F9FB"
+          ]
+        }
+      },
+      "passed": true,
+      "source_sha256": "9543714d2bffa2625ae6e1051f7a834bdfe486eb9c09ce1cb9dd32f3233b2f5f"
+    },
+    {
+      "file": "12_protocol.svg",
+      "path": "D:\\Project\\IOT\\presentation-output\\Signal_Lab_IoT_Defense_ppt169_20261109\\svg_output\\12_protocol.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Arial Narrow): Arial Narrow, Arial, sans-serif",
+        "Detected 1 paragraph-like line run(s) split across sibling <text> elements (<g id=\"packet-fields\"> x=48.0, y=515.0..595.0, 3 lines). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy=\"0\". Keep semantically independent text frames separate."
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 18,
+          "images": {
+            "placements": 0,
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 2,
+              "circle": 1,
+              "ellipse": 0,
+              "line": 3,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 0,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 2
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Arial Narrow, Arial, sans-serif",
+          "Arial, sans-serif"
+        ],
+        "text_elements": 18,
+        "tspan_elements": 0,
+        "contextual_values": {
+          "colors": [
+            "#F8F9FB"
+          ]
+        }
+      },
+      "passed": true,
+      "source_sha256": "7b8149bdd17f15baf3e9f5def647558ddcba50d826c9882cbc351b3a2a1e5d3d"
+    },
+    {
+      "file": "13_ack.svg",
+      "path": "D:\\Project\\IOT\\presentation-output\\Signal_Lab_IoT_Defense_ppt169_20261109\\svg_output\\13_ack.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Arial Narrow): Arial Narrow, Arial, sans-serif"
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 17,
+          "images": {
+            "placements": 0,
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 2,
+              "circle": 1,
+              "ellipse": 0,
+              "line": 12,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 0,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 7
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Arial Narrow, Arial, sans-serif",
+          "Arial, sans-serif"
+        ],
+        "text_elements": 17,
+        "tspan_elements": 0
+      },
+      "passed": true,
+      "source_sha256": "08041b86ec4c6ed9181ce5224c25b33431261e65fc58ea37fcd088205ca15fcc"
+    },
+    {
+      "file": "14_database.svg",
+      "path": "D:\\Project\\IOT\\presentation-output\\Signal_Lab_IoT_Defense_ppt169_20261109\\svg_output\\14_database.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Arial Narrow): Arial Narrow, Arial, sans-serif"
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 19,
+          "images": {
+            "placements": 0,
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 1,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 6,
+              "circle": 1,
+              "ellipse": 0,
+              "line": 4,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 0,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 2
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Arial Narrow, Arial, sans-serif",
+          "Arial, sans-serif"
+        ],
+        "text_elements": 19,
+        "tspan_elements": 0,
+        "contextual_values": {
+          "colors": [
+            "#F8F9FB"
+          ]
+        }
+      },
+      "passed": true,
+      "source_sha256": "49e692482f4daf474c4d077d51c394fe1f70fe73f90eed76776aa0cc02d98d35"
+    },
+    {
+      "file": "15_raw_branches.svg",
+      "path": "D:\\Project\\IOT\\presentation-output\\Signal_Lab_IoT_Defense_ppt169_20261109\\svg_output\\15_raw_branches.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Arial Narrow): Arial Narrow, Arial, sans-serif"
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 14,
+          "images": {
+            "placements": 0,
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 1,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 4,
+              "circle": 1,
+              "ellipse": 0,
+              "line": 5,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 0,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 2
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Arial Narrow, Arial, sans-serif",
+          "Arial, sans-serif"
+        ],
+        "text_elements": 14,
+        "tspan_elements": 1,
+        "contextual_values": {
+          "colors": [
+            "#F8F9FB"
+          ]
+        }
+      },
+      "passed": true,
+      "source_sha256": "adc8f5dda4d4c0155b4eec8e7994ffa4b1ab78944423c283dac4ce49d0ed4aa6"
+    },
+    {
+      "file": "16_quality.svg",
+      "path": "D:\\Project\\IOT\\presentation-output\\Signal_Lab_IoT_Defense_ppt169_20261109\\svg_output\\16_quality.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Arial Narrow): Arial Narrow, Arial, sans-serif"
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 17,
+          "images": {
+            "placements": 0,
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 1,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 3,
+              "circle": 1,
+              "ellipse": 0,
+              "line": 3,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 0,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 2
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Arial Narrow, Arial, sans-serif",
+          "Arial, sans-serif"
+        ],
+        "text_elements": 17,
+        "tspan_elements": 1,
+        "contextual_values": {
+          "colors": [
+            "#F8F9FB"
+          ]
+        }
+      },
+      "passed": true,
+      "source_sha256": "80c0e3a8a2df3fbf53699746617f4b95c8ed0a71ff749ca8072c30e144aa93f5"
+    },
+    {
+      "file": "17_bpm.svg",
+      "path": "D:\\Project\\IOT\\presentation-output\\Signal_Lab_IoT_Defense_ppt169_20261109\\svg_output\\17_bpm.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Arial Narrow): Arial Narrow, Arial, sans-serif"
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 17,
+          "images": {
+            "placements": 0,
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 5,
+              "circle": 1,
+              "ellipse": 0,
+              "line": 9,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 0,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 3
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Arial Narrow, Arial, sans-serif",
+          "Arial, sans-serif"
+        ],
+        "text_elements": 17,
+        "tspan_elements": 0,
+        "contextual_values": {
+          "colors": [
+            "#F8F9FB"
+          ]
+        }
+      },
+      "passed": true,
+      "source_sha256": "27540cc54b659901826973d3bee98ea1baaeee3c37bbbfe6c6e82a47376493b7"
+    },
+    {
+      "file": "18_oxygen_temperature.svg",
+      "path": "D:\\Project\\IOT\\presentation-output\\Signal_Lab_IoT_Defense_ppt169_20261109\\svg_output\\18_oxygen_temperature.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Arial Narrow): Arial Narrow, Arial, sans-serif"
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 17,
+          "images": {
+            "placements": 0,
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 3,
+              "circle": 1,
+              "ellipse": 0,
+              "line": 3,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 0,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Arial Narrow, Arial, sans-serif",
+          "Arial, sans-serif"
+        ],
+        "text_elements": 17,
+        "tspan_elements": 1,
+        "contextual_values": {
+          "colors": [
+            "#F8F9FB"
+          ]
+        }
+      },
+      "passed": true,
+      "source_sha256": "7076eb9a305cf28eae536b4927b93dbf79a0b37fe5723caea02a40396be91c36"
+    },
+    {
+      "file": "19_dashboard.svg",
+      "path": "D:\\Project\\IOT\\presentation-output\\Signal_Lab_IoT_Defense_ppt169_20261109\\svg_output\\19_dashboard.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Arial Narrow): Arial Narrow, Arial, sans-serif"
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 13,
+          "images": {
+            "placements": 1,
+            "files": [
+              "dashboard-demo.png"
+            ],
+            "max_frame_share": 0.3753
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 3,
+              "circle": 1,
+              "ellipse": 0,
+              "line": 1,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 0,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Arial Narrow, Arial, sans-serif",
+          "Arial, sans-serif"
+        ],
+        "text_elements": 13,
+        "tspan_elements": 0,
+        "contextual_values": {
+          "colors": [
+            "#F8F9FB"
+          ]
+        }
+      },
+      "passed": true,
+      "source_sha256": "a5a5fba37759454488d8de9cb6f44a42fe6822af02de7a776a5280262d0e1941"
+    },
+    {
+      "file": "20_verification.svg",
+      "path": "D:\\Project\\IOT\\presentation-output\\Signal_Lab_IoT_Defense_ppt169_20261109\\svg_output\\20_verification.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Arial Narrow): Arial Narrow, Arial, sans-serif"
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 24,
+          "images": {
+            "placements": 0,
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 2,
+              "circle": 5,
+              "ellipse": 0,
+              "line": 2,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 0,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Arial Narrow, Arial, sans-serif",
+          "Arial, sans-serif"
+        ],
+        "text_elements": 24,
+        "tspan_elements": 0
+      },
+      "passed": true,
+      "source_sha256": "4a0342a1cc005e8939db06810f6505cb813a699a934f209bed7d763400cc200f"
+    },
+    {
+      "file": "21_tests.svg",
+      "path": "D:\\Project\\IOT\\presentation-output\\Signal_Lab_IoT_Defense_ppt169_20261109\\svg_output\\21_tests.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Arial Narrow): Arial Narrow, Arial, sans-serif"
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 16,
+          "images": {
+            "placements": 0,
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 1,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 2,
+              "circle": 1,
+              "ellipse": 0,
+              "line": 4,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 0,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Arial Narrow, Arial, sans-serif",
+          "Arial, sans-serif"
+        ],
+        "text_elements": 16,
+        "tspan_elements": 2
+      },
+      "passed": true,
+      "source_sha256": "25ae8ff39b0936d308d69f3ab3a40fdac34583d5e118b11a7c7f80fcb725617b"
+    },
+    {
+      "file": "22_conclusion.svg",
+      "path": "D:\\Project\\IOT\\presentation-output\\Signal_Lab_IoT_Defense_ppt169_20261109\\svg_output\\22_conclusion.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Arial Narrow): Arial Narrow, Arial, sans-serif"
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 13,
+          "images": {
+            "placements": 0,
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 2,
+              "circle": 1,
+              "ellipse": 0,
+              "line": 1,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 0,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Arial Narrow, Arial, sans-serif",
+          "Arial, sans-serif"
+        ],
+        "text_elements": 13,
+        "tspan_elements": 0
+      },
+      "passed": true,
+      "source_sha256": "58997a594b41bbdf772a07d2fb46c48b3b55ad69c3ad72c0cb282f8ca30b604c"
+    }
+  ]
+}

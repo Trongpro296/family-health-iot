@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><title>R16 · Công cụ RAM</title></head>
+<body><h1>R16 — Chỉ dữ liệu RAM</h1>
+<p>Chỉ dành cho 5180→8602, không dùng trên môi trường thật. Lỗi 403/409 áp dụng một lần PATCH; ngắt kết nối giữ đến khi bấm khôi phục. Chỉ ảnh hưởng phiên RAM hiện hành.</p>
+<label>ID thành viên tổng hợp <input id="patient" autocomplete="off"></label>
+<button data-action="seed_history">Tạo 6 phiên RAM đủ chỉ số</button>
+<button data-action="forbid_next">Lỗi 403 cho PATCH tiếp theo</button>
+<button data-action="conflict_next">Lỗi 409 cho PATCH tiếp theo</button>
+<button data-action="offline_next">Ngắt kết nối PATCH đến khi khôi phục</button>
+<button data-action="online">Khôi phục kết nối PATCH</button>
+<button data-action="hold_uploading">Dừng mô phỏng ở uploading</button>
+<button data-action="admin">Vai trò admin trong RAM</button>
+<button data-action="operator">Vai trò operator trong RAM</button>
+<button data-action="revoke">Thu hồi phiên RAM</button>
+<p role="status" id="status">Chưa thao tác</p>
+<script type="module" src="./controls.js"></script></body></html>

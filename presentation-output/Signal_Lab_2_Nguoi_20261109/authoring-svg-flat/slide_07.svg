@@ -1,0 +1,164 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="1280" height="720" viewBox="0 0 1280 720" font-family="&quot;Roboto Condensed&quot;, sans-serif"><rect x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
+<g id="shape-6" data-pptx-object="group" data-pptx-frame="47.04 41.33 776.08 90.75" data-pptx-source-ref="slide:6">
+<g id="shape-2" data-pptx-object="shape" data-pptx-frame="48 42 50 50" data-pptx-prst="ellipse" data-pptx-source-ref="slide:2" data-pptx-semantic-object="shape">
+<path d="M 48 67 A 25 25 0 0 1 73 42 A 25 25 0 0 1 98 67 A 25 25 0 0 1 73 92 A 25 25 0 0 1 48 67 Z" fill="#FFF4F5" stroke-width="1" stroke="#EAD8DE" data-pptx-part="geometry"/>
+
+</g>
+<g id="shape-3" data-pptx-object="shape" data-pptx-frame="61.05 51 23.9 29.08" data-pptx-prst="rect" data-pptx-source-ref="slide:3" data-pptx-semantic-object="shape">
+<path d="M 61.05 51 L 84.95 51 L 84.95 80.08 L 61.05 80.08 Z" fill="none" stroke="none" data-pptx-part="geometry"/>
+
+
+<text x="73" y="73.66666667" text-anchor="middle" xml:space="preserve" font-size="24" fill="#CF2444" data-pptx-text-baseline="metrics-v1">12</text>
+</g>
+<g id="shape-4" data-pptx-object="shape" data-pptx-frame="111.24 41.33 711.88 53.32" data-pptx-prst="rect" data-pptx-source-ref="slide:4" data-pptx-semantic-object="shape">
+<path d="M 111.24 41.33 L 823.12 41.33 L 823.12 94.65 L 111.24 94.65 Z" fill="none" stroke="none" data-pptx-part="geometry"/>
+
+
+<text x="111.24" y="84" text-anchor="start" xml:space="preserve" font-size="44" fill="#CF2444" font-weight="bold" data-pptx-text-baseline="metrics-v1">Giám sát song song và ưu tiên báo động</text>
+</g>
+<g id="shape-5" data-pptx-object="shape" data-pptx-frame="47.04 103 744.2 29.08" data-pptx-prst="rect" data-pptx-source-ref="slide:5" data-pptx-semantic-object="shape">
+<path d="M 47.04 103 L 791.24 103 L 791.24 132.08 L 47.04 132.08 Z" fill="none" stroke="none" data-pptx-part="geometry"/>
+
+
+<text x="47.04" y="125.66666667" text-anchor="start" xml:space="preserve" font-size="24" fill="#65727E" data-pptx-text-baseline="metrics-v1">Tác vụ độc lập giữ nút SOS và giám sát chuyển động hoạt động khi mạng chờ.</text>
+</g>
+</g>
+<g id="shape-26" data-pptx-object="group" data-pptx-frame="48 184 1184 286.08" data-pptx-source-ref="slide:26">
+<g id="shape-12" data-pptx-object="group" data-pptx-frame="48 184 390 248" data-pptx-source-ref="slide:12">
+<g id="shape-7" data-pptx-object="shape" data-pptx-frame="48 184 390 248" data-pptx-prst="roundRect" data-pptx-av-adj="val 4839" data-pptx-source-ref="slide:7" data-pptx-semantic-object="shape">
+<path d="M 48 196 A 12 12 0 0 1 60 184 L 426 184 A 12 12 0 0 1 438 196 L 438 420 A 12 12 0 0 1 426 432 L 60 432 A 12 12 0 0 1 48 420 Z" fill="#FFF4F5" stroke="none" data-pptx-part="geometry"/>
+
+</g>
+<g id="shape-8" data-pptx-object="shape" data-pptx-frame="70.72 198.33 193.2 38.78" data-pptx-prst="rect" data-pptx-source-ref="slide:8" data-pptx-semantic-object="shape">
+<path d="M 70.72 198.33 L 263.92 198.33 L 263.92 237.11 L 70.72 237.11 Z" fill="none" stroke="none" data-pptx-part="geometry"/>
+
+
+<text x="70.72" y="229" text-anchor="start" xml:space="preserve" font-size="32" fill="#263444" font-weight="bold" data-pptx-text-baseline="metrics-v1">Giám sát / SOS</text>
+</g>
+<g id="shape-9" data-pptx-object="shape" data-pptx-frame="71.04 252 284.42 29.08" data-pptx-prst="rect" data-pptx-source-ref="slide:9" data-pptx-semantic-object="shape">
+<path d="M 71.04 252 L 355.46 252 L 355.46 281.08 L 71.04 281.08 Z" fill="none" stroke="none" data-pptx-part="geometry"/>
+
+
+<text x="71.04" y="274.66666667" text-anchor="start" xml:space="preserve" font-size="24" fill="#263444" data-pptx-text-baseline="metrics-v1">Core 1 • ưu tiên 2 • tick 10 ms</text>
+</g>
+<g id="shape-10" data-pptx-object="shape" data-pptx-frame="71.04 305 173.34 29.08" data-pptx-prst="rect" data-pptx-source-ref="slide:10" data-pptx-semantic-object="shape">
+<path d="M 71.04 305 L 244.38 305 L 244.38 334.08 L 71.04 334.08 Z" fill="none" stroke="none" data-pptx-part="geometry"/>
+
+
+<text x="71.04" y="327.66666667" text-anchor="start" xml:space="preserve" font-size="24" fill="#263444" data-pptx-text-baseline="metrics-v1">MPU, nút, LED, còi</text>
+</g>
+<g id="shape-11" data-pptx-object="shape" data-pptx-frame="71.04 358 278.53 29.08" data-pptx-prst="rect" data-pptx-source-ref="slide:11" data-pptx-semantic-object="shape">
+<path d="M 71.04 358 L 349.57 358 L 349.57 387.08 L 71.04 387.08 Z" fill="none" stroke="none" data-pptx-part="geometry"/>
+
+
+<text x="71.04" y="380.66666667" text-anchor="start" xml:space="preserve" font-size="24" fill="#CF2444" data-pptx-text-baseline="metrics-v1">Báo động có thể ngắt lượt đo</text>
+</g>
+</g>
+<g id="shape-18" data-pptx-object="group" data-pptx-frame="474 184 358 248" data-pptx-source-ref="slide:18">
+<g id="shape-13" data-pptx-object="shape" data-pptx-frame="474 184 358 248" data-pptx-prst="roundRect" data-pptx-av-adj="val 4839" data-pptx-source-ref="slide:13" data-pptx-semantic-object="shape">
+<path d="M 474 196 A 12 12 0 0 1 486 184 L 820 184 A 12 12 0 0 1 832 196 L 832 420 A 12 12 0 0 1 820 432 L 486 432 A 12 12 0 0 1 474 420 Z" fill="#F8F9FB" stroke-width="1" stroke="#EAD8DE" data-pptx-part="geometry"/>
+
+</g>
+<g id="shape-14" data-pptx-object="shape" data-pptx-frame="496.72 198.33 233.09 38.78" data-pptx-prst="rect" data-pptx-source-ref="slide:14" data-pptx-semantic-object="shape">
+<path d="M 496.72 198.33 L 729.81 198.33 L 729.81 237.11 L 496.72 237.11 Z" fill="none" stroke="none" data-pptx-part="geometry"/>
+
+
+<text x="496.72" y="229" text-anchor="start" xml:space="preserve" font-size="32" fill="#263444" font-weight="bold" data-pptx-text-baseline="metrics-v1">Kết nối / cảnh báo</text>
+</g>
+<g id="shape-15" data-pptx-object="shape" data-pptx-frame="497.04 252 165.77 29.08" data-pptx-prst="rect" data-pptx-source-ref="slide:15" data-pptx-semantic-object="shape">
+<path d="M 497.04 252 L 662.81 252 L 662.81 281.08 L 497.04 281.08 Z" fill="none" stroke="none" data-pptx-part="geometry"/>
+
+
+<text x="497.04" y="274.66666667" text-anchor="start" xml:space="preserve" font-size="24" fill="#263444" data-pptx-text-baseline="metrics-v1">Core 0 • ưu tiên 1</text>
+</g>
+<g id="shape-16" data-pptx-object="shape" data-pptx-frame="497.04 305 167.12 29.08" data-pptx-prst="rect" data-pptx-source-ref="slide:16" data-pptx-semantic-object="shape">
+<path d="M 497.04 305 L 664.16 305 L 664.16 334.08 L 497.04 334.08 Z" fill="none" stroke="none" data-pptx-part="geometry"/>
+
+
+<text x="497.04" y="327.66666667" text-anchor="start" xml:space="preserve" font-size="24" fill="#263444" data-pptx-text-baseline="metrics-v1">Wi-Fi, NTP, MQTT</text>
+</g>
+<g id="shape-17" data-pptx-object="shape" data-pptx-frame="497.04 358 224 29.08" data-pptx-prst="rect" data-pptx-source-ref="slide:17" data-pptx-semantic-object="shape">
+<path d="M 497.04 358 L 721.04 358 L 721.04 387.08 L 497.04 387.08 Z" fill="none" stroke="none" data-pptx-part="geometry"/>
+
+
+<text x="497.04" y="380.66666667" text-anchor="start" xml:space="preserve" font-size="24" fill="#587A89" data-pptx-text-baseline="metrics-v1">Gửi lại sự kiện chờ ACK</text>
+</g>
+</g>
+<g id="shape-24" data-pptx-object="group" data-pptx-frame="868 184 364 248" data-pptx-source-ref="slide:24">
+<g id="shape-19" data-pptx-object="shape" data-pptx-frame="868 184 364 248" data-pptx-prst="roundRect" data-pptx-av-adj="val 4839" data-pptx-source-ref="slide:19" data-pptx-semantic-object="shape">
+<path d="M 868 196 A 12 12 0 0 1 880 184 L 1220 184 A 12 12 0 0 1 1232 196 L 1232 420 A 12 12 0 0 1 1220 432 L 880 432 A 12 12 0 0 1 868 420 Z" fill="#F8F9FB" stroke-width="1" stroke="#EAD8DE" data-pptx-part="geometry"/>
+
+</g>
+<g id="shape-20" data-pptx-object="shape" data-pptx-frame="890.72 198.33 184.45 38.78" data-pptx-prst="rect" data-pptx-source-ref="slide:20" data-pptx-semantic-object="shape">
+<path d="M 890.72 198.33 L 1075.17 198.33 L 1075.17 237.11 L 890.72 237.11 Z" fill="none" stroke="none" data-pptx-part="geometry"/>
+
+
+<text x="890.72" y="229" text-anchor="start" xml:space="preserve" font-size="32" fill="#263444" font-weight="bold" data-pptx-text-baseline="metrics-v1">Luồng đo PPG</text>
+</g>
+<g id="shape-21" data-pptx-object="shape" data-pptx-frame="891.04 252 238.64 29.08" data-pptx-prst="rect" data-pptx-source-ref="slide:21" data-pptx-semantic-object="shape">
+<path d="M 891.04 252 L 1129.68 252 L 1129.68 281.08 L 891.04 281.08 Z" fill="none" stroke="none" data-pptx-part="geometry"/>
+
+
+<text x="891.04" y="274.66666667" text-anchor="start" xml:space="preserve" font-size="24" fill="#263444" data-pptx-text-baseline="metrics-v1">Chờ yêu cầu / dữ liệu tồn</text>
+</g>
+<g id="shape-22" data-pptx-object="shape" data-pptx-frame="891.04 305 250.76 29.08" data-pptx-prst="rect" data-pptx-source-ref="slide:22" data-pptx-semantic-object="shape">
+<path d="M 891.04 305 L 1141.8 305 L 1141.8 334.08 L 891.04 334.08 Z" fill="none" stroke="none" data-pptx-part="geometry"/>
+
+
+<text x="891.04" y="327.66666667" text-anchor="start" xml:space="preserve" font-size="24" fill="#263444" data-pptx-text-baseline="metrics-v1">Thu → LittleFS → gửi raw</text>
+</g>
+<g id="shape-23" data-pptx-object="shape" data-pptx-frame="891.04 358 226.36 29.08" data-pptx-prst="rect" data-pptx-source-ref="slide:23" data-pptx-semantic-object="shape">
+<path d="M 891.04 358 L 1117.4 358 L 1117.4 387.08 L 891.04 387.08 Z" fill="none" stroke="none" data-pptx-part="geometry"/>
+
+
+<text x="891.04" y="380.66666667" text-anchor="start" xml:space="preserve" font-size="24" fill="#587A89" data-pptx-text-baseline="metrics-v1">Không lưu phiên bị ngắt</text>
+</g>
+</g>
+<g id="shape-25" data-pptx-object="shape" data-pptx-frame="371.4 441 537.2 29.08" data-pptx-prst="rect" data-pptx-source-ref="slide:25" data-pptx-semantic-object="shape">
+<path d="M 371.4 441 L 908.6 441 L 908.6 470.08 L 371.4 470.08 Z" fill="none" stroke="none" data-pptx-part="geometry"/>
+
+
+<text x="640" y="463.66666667" text-anchor="middle" xml:space="preserve" font-size="24" fill="#65727E" data-pptx-text-baseline="metrics-v1">sensorMutex chia sẻ bus I2C • mqttMutex chia sẻ MQTT</text>
+</g>
+</g>
+<g id="shape-31" data-pptx-object="group" data-pptx-frame="48 502 1184 149" data-pptx-source-ref="slide:31">
+<g id="shape-27" data-pptx-object="shape" data-pptx-frame="48 502 1184 149" data-pptx-prst="roundRect" data-pptx-av-adj="val 8054" data-pptx-source-ref="slide:27" data-pptx-semantic-object="shape">
+<path d="M 48 514 A 12 12 0 0 1 60 502 L 1220 502 A 12 12 0 0 1 1232 514 L 1232 639 A 12 12 0 0 1 1220 651 L 60 651 A 12 12 0 0 1 48 639 Z" fill="#263444" stroke="none" data-pptx-part="geometry"/>
+
+</g>
+<g id="shape-28" data-pptx-object="shape" data-pptx-frame="70.72 516.33 468.87 38.78" data-pptx-prst="rect" data-pptx-source-ref="slide:28" data-pptx-semantic-object="shape">
+<path d="M 70.72 516.33 L 539.59 516.33 L 539.59 555.11 L 70.72 555.11 Z" fill="none" stroke="none" data-pptx-part="geometry"/>
+
+
+<text x="70.72" y="547" text-anchor="start" xml:space="preserve" font-size="32" fill="#FFFFFF" font-weight="bold" data-pptx-text-baseline="metrics-v1">Báo động → Gửi dữ liệu → Chờ / đo</text>
+</g>
+<g id="shape-29" data-pptx-object="shape" data-pptx-frame="71.04 570 580.28 29.08" data-pptx-prst="rect" data-pptx-source-ref="slide:29" data-pptx-semantic-object="shape">
+<path d="M 71.04 570 L 651.32 570 L 651.32 599.08 L 71.04 599.08 Z" fill="none" stroke="none" data-pptx-part="geometry"/>
+
+
+<text x="71.04" y="592.66666667" text-anchor="start" xml:space="preserve" font-size="24" fill="#FFFFFF" data-pptx-text-baseline="metrics-v1">Đỏ: chờ hủy / báo động • Xanh lá: gửi • Xanh dương: chờ / đo</text>
+</g>
+<g id="shape-30" data-pptx-object="shape" data-pptx-frame="71.12 608.67 695.22 26.66" data-pptx-prst="rect" data-pptx-source-ref="slide:30" data-pptx-semantic-object="shape">
+<path d="M 71.12 608.67 L 766.34 608.67 L 766.34 635.32 L 71.12 635.32 Z" fill="none" stroke="none" data-pptx-part="geometry"/>
+
+
+<text x="71.12" y="630" text-anchor="start" xml:space="preserve" font-size="22" fill="#FFFFFF" data-pptx-text-baseline="metrics-v1">LED là trạng thái vận hành; không phải chỉ báo sức khỏe hay bằng chứng online.</text>
+</g>
+</g>
+<g id="shape-35" data-pptx-object="group" data-pptx-frame="47.36 676 1185.28 25.39" data-pptx-source-ref="slide:35">
+<g id="shape-32" data-pptx-object="shape" data-pptx-frame="48 676 1184 1" data-pptx-geometry-kind="custom" data-pptx-source-ref="slide:32" data-pptx-semantic-object="shape">
+<path d="M 48 676 L 1232 676" data-pptx-part="geometry" fill="none" stroke-width="1" stroke="#EAD8DE"/>
+</g>
+<g id="shape-33" data-pptx-object="shape" data-pptx-frame="47.36 682 222.49 19.39" data-pptx-prst="rect" data-pptx-source-ref="slide:33" data-pptx-semantic-object="shape">
+<path d="M 47.36 682 L 269.85 682 L 269.85 701.39 L 47.36 701.39 Z" fill="none" stroke="none" data-pptx-part="geometry"/>
+
+
+<text x="47.36" y="698" text-anchor="start" xml:space="preserve" font-size="16" fill="#65727E" data-pptx-text-baseline="metrics-v1">SIGNAL LAB • IoT PPG &amp; NHIỆT ĐỘ</text>
+</g>
+<g id="shape-34" data-pptx-object="shape" data-pptx-frame="1187.54 682 45.1 19.39" data-pptx-prst="rect" data-pptx-source-ref="slide:34" data-pptx-semantic-object="shape">
+<path d="M 1187.54 682 L 1232.64 682 L 1232.64 701.39 L 1187.54 701.39 Z" fill="none" stroke="none" data-pptx-part="geometry"/>
+
+
+<text x="1232.64" y="698" text-anchor="end" xml:space="preserve" font-size="16" fill="#65727E" data-pptx-text-baseline="metrics-v1">12 / 21</text>
+</g>
+</g></svg>

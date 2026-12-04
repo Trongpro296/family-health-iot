@@ -1,0 +1,104 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:signal-lab:measurement:v1",
+  "oneOf": [
+    {"$ref": "#/$defs/command"},
+    {"$ref": "#/$defs/status"},
+    {"$ref": "#/$defs/status_ack"},
+    {"$ref": "#/$defs/device_status"}
+  ],
+  "$defs": {
+    "device": {"type": "string", "pattern": "^[a-zA-Z0-9_-]{1,31}$"},
+    "command_id": {"type": "string", "pattern": "^cmd_[0-9a-f]{32}$"},
+    "request_id": {"type": "string", "pattern": "^req_[0-9a-f]{32}$"},
+    "boot_id": {"type": "string", "pattern": "^boot_[0-9a-f]{32}$"},
+    "session_id": {"type": "string", "pattern": "^[a-zA-Z0-9_.:-]{1,79}$"},
+    "token": {"type": "string", "pattern": "^[0-9a-f]{32}$"},
+    "digest": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "counter": {"type": "integer", "minimum": 1, "maximum": 2147483647},
+    "epoch": {"type": "integer", "minimum": 0, "maximum": 4102444800},
+    "reason": {"enum": ["none", "busy", "expired", "clock_untrusted", "boot_mismatch", "stale_fence", "identity_conflict", "storage_error", "sensor_error", "contact_timeout", "confirmation_timeout", "interrupted", "cancelled_by_operator", "cancelled_on_device", "unknown_request", "not_ready", "bad_payload"]},
+    "command": {
+      "type": "object", "additionalProperties": false,
+      "required": ["schema_version", "type", "device_id", "command_id", "request_id", "lease_token", "fence", "expected_boot_id", "issued_at_s", "expires_at_s"],
+      "properties": {
+        "schema_version": {"const": 1},
+        "type": {"enum": ["start", "cancel", "query"]},
+        "device_id": {"$ref": "#/$defs/device"},
+        "command_id": {"$ref": "#/$defs/command_id"},
+        "request_id": {"anyOf": [{"$ref": "#/$defs/request_id"}, {"type": "null"}]},
+        "lease_token": {"anyOf": [{"$ref": "#/$defs/token"}, {"type": "null"}]},
+        "fence": {"anyOf": [{"$ref": "#/$defs/counter"}, {"type": "null"}]},
+        "expected_boot_id": {"anyOf": [{"$ref": "#/$defs/boot_id"}, {"type": "null"}]},
+        "issued_at_s": {"$ref": "#/$defs/epoch"},
+        "expires_at_s": {"$ref": "#/$defs/epoch"}
+      },
+      "allOf": [{
+        "if": {"properties": {"type": {"enum": ["start", "cancel"]}}},
+        "then": {"properties": {
+          "request_id": {"$ref": "#/$defs/request_id"},
+          "lease_token": {"$ref": "#/$defs/token"},
+          "fence": {"$ref": "#/$defs/counter"},
+          "expected_boot_id": {"$ref": "#/$defs/boot_id"}
+        }}
+      }]
+    },
+    "status": {
+      "type": "object", "additionalProperties": false,
+      "required": ["schema_version", "type", "device_id", "request_id", "lease_token", "fence", "boot_id", "revision", "session_id", "state", "reason", "sample_count", "samples_sha256", "clock_synced", "reported_at_s", "uptime_ms", "digest"],
+      "properties": {
+        "schema_version": {"const": 1}, "type": {"const": "measurement_status"},
+        "device_id": {"$ref": "#/$defs/device"}, "request_id": {"$ref": "#/$defs/request_id"},
+        "lease_token": {"$ref": "#/$defs/token"}, "fence": {"$ref": "#/$defs/counter"},
+        "boot_id": {"$ref": "#/$defs/boot_id"}, "revision": {"$ref": "#/$defs/counter"},
+        "session_id": {"anyOf": [{"$ref": "#/$defs/session_id"}, {"type": "null"}]},
+        "state": {"enum": ["accepted", "waiting_confirmation", "waiting_contact", "acquiring", "uploading", "complete", "failed", "cancelled", "rejected"]},
+        "reason": {"$ref": "#/$defs/reason"}, "sample_count": {"enum": [0, 1500]},
+        "samples_sha256": {"anyOf": [{"$ref": "#/$defs/digest"}, {"type": "null"}]},
+        "clock_synced": {"type": "boolean"}, "reported_at_s": {"anyOf": [{"$ref": "#/$defs/epoch"}, {"type": "null"}]},
+        "uptime_ms": {"type": "integer", "minimum": 0, "maximum": 4294967295},
+        "digest": {"$ref": "#/$defs/digest"}
+      },
+      "allOf": [{
+        "if": {"properties": {"state": {"enum": ["accepted", "waiting_confirmation", "waiting_contact", "acquiring", "uploading", "complete"]}}},
+        "then": {"properties": {"session_id": {"$ref": "#/$defs/session_id"}, "reason": {"const": "none"}}}
+      }, {
+        "if": {"properties": {"state": {"enum": ["uploading", "complete"]}}},
+        "then": {"properties": {"sample_count": {"const": 1500}, "samples_sha256": {"$ref": "#/$defs/digest"}}}
+      }, {
+        "if": {"properties": {"sample_count": {"const": 1500}}},
+        "then": {"properties": {"session_id": {"$ref": "#/$defs/session_id"}}}
+      }, {
+        "if": {"properties": {"state": {"const": "rejected"}}},
+        "then": {"properties": {"session_id": {"type": "null"}, "sample_count": {"const": 0}, "samples_sha256": {"type": "null"}}}
+      }]
+    },
+    "status_ack": {
+      "type": "object", "additionalProperties": false,
+      "required": ["schema_version", "type", "device_id", "request_id", "revision", "digest", "saved", "finalized"],
+      "properties": {
+        "schema_version": {"const": 1}, "type": {"const": "measurement_status_ack"},
+        "device_id": {"$ref": "#/$defs/device"}, "request_id": {"$ref": "#/$defs/request_id"},
+        "revision": {"$ref": "#/$defs/counter"}, "digest": {"$ref": "#/$defs/digest"}, "saved": {"const": true},
+        "finalized": {"type": "boolean"}
+      }
+    },
+    "device_status": {
+      "type": "object", "additionalProperties": false,
+      "required": ["schema_version", "type", "device_id", "command_id", "boot_id", "active_request_id", "active_fence", "last_fence", "phase", "raw_pending", "metadata_pending", "clock_synced", "uptime_ms"],
+      "properties": {
+        "schema_version": {"const": 1}, "type": {"const": "device_status"},
+        "device_id": {"$ref": "#/$defs/device"}, "command_id": {"$ref": "#/$defs/command_id"},
+        "boot_id": {"$ref": "#/$defs/boot_id"},
+        "active_request_id": {"anyOf": [{"$ref": "#/$defs/request_id"}, {"type": "null"}]},
+        "active_fence": {"anyOf": [{"$ref": "#/$defs/counter"}, {"type": "null"}]},
+        "last_fence": {"type": "integer", "minimum": 0, "maximum": 2147483647},
+        "phase": {"enum": ["idle", "busy", "recovering", "fault"]},
+        "raw_pending": {"type": "integer", "minimum": 0, "maximum": 8},
+        "metadata_pending": {"type": "integer", "minimum": 0, "maximum": 64},
+        "clock_synced": {"type": "boolean"},
+        "uptime_ms": {"type": "integer", "minimum": 0, "maximum": 4294967295}
+      }
+    }
+  }
+}

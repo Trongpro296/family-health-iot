@@ -8,6 +8,7 @@ from uuid import uuid4
 
 from frames import frames
 from physiology import analyze
+from data_tombstones import session_deleted
 
 # Bangkok has no daylight saving time; fixed offset also works on Windows without tzdata.
 LOCAL = timezone(timedelta(hours=7), "Asia/Bangkok")
@@ -106,6 +107,7 @@ class Monitor:
         limits = self.limits()
         for group in groups:
             device, session = group["_id"]["device"], group["_id"]["session"]
+            if session_deleted(self.db,device,session):continue
             key = identity(device, session)
             old = self.db.session_summaries.find_one({"_id": key})
             if old and old.get("packet_count") == group["count"] and old.get("last_received") == group["last"]:
@@ -113,6 +115,7 @@ class Monitor:
             packets = list(self.db.raw_inbox.find({"meta.device_id": device, "session_id": session}))
             samples, temps, info = frames(packets)
             result = analyze(samples, temps, info)
+            if session_deleted(self.db,device,session):continue
             self.db.session_summaries.replace_one({"_id": key}, {
                 "_id": key, "device_id": device, "session_id": session,
                 "first_received": group["first"], "last_received": group["last"],
@@ -123,6 +126,9 @@ class Monitor:
                     label = {"bpm": "BPM", "spo2": "SpO₂", "object_temp": "Nhiệt độ bề mặt"}[channel]
                     self.notify(identity(device, session, channel), "threshold", device,
                                 f"{label}: {value:.1f}; ngoài ngưỡng {rule['low']:g}–{rule['high']:g}. Phiên {session}.", now)
+            if session_deleted(self.db,device,session):
+                self.db.session_summaries.delete_one({'_id':key})
+                self.db.notifications.delete_many({'_id':{'$in':[identity(device,session,c) for c in ('bpm','spo2','object_temp')]}})
 
     def schedule_tick(self, now):
         today = now.astimezone(LOCAL).date()

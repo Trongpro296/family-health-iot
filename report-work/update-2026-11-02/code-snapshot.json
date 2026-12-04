@@ -1,0 +1,17 @@
+{
+  "README.md": "db7f2010322747db7c15dc6cc99ca553dfc7837c0b1c9eeb6a752fe4c63218c6",
+  "iot_lab/physiology.py": "68a5de555ef499fc1c00f4afe2afcce90f952d83f330f759f25104daedef9c0d",
+  "iot_lab/web.py": "1ef0884767a0cbfe37bf3ffd8643b9e416322429d68e8ba051ac9839320127c7",
+  "iot_lab/tests/test_physiology.py": "45d96307ead8b26eed498d1d13b88307897509ca15373de25a365d5c9cbce086",
+  "iot_lab/tests/test_pipeline.py": "09a595b5b9f221c5ff479e9011cf30b9efccfcb20a67f91c60cbffeb0c1022f8",
+  "iot_lab/tests/test_firmware_contract.py": "2fc178124f89508feb8493e31e222cb4005cbfb0254059262ba136f8419f6939",
+  "iot_lab/tests/test_ui.py": "eec0a6d7f543103d1e6193026004d1621fc5f1f4f11b7f865b436394854c7fc1",
+  "iot_lab/collector.py": "b8afd7179e7e0e6413527d98ab132cd6d58c30674bc91e8a6ccdfb7cfdee175c",
+  "iot_lab/storage.py": "0ba0bc424ba92997f2d4473194995b225b5bb425386b9d30c475cd5e99e34f29",
+  "iot_lab/frames.py": "2b56df0e46a839bed836aa1839f73c7f5d1bc2b84699bace40e169a418574428",
+  "iot_lab/model.py": "f83822182ea1c899da517df4807cbef1fe14c4d607db3936b9d01fd6688fb820",
+  "iot_lab/preprocess.py": "426d578ba6fbdef5680712cbe91d18f5a08d00821de90db3f2d66ab5fd0c791a",
+  "iot_lab/demo.py": "9fb232ccf1136ad250c91ca780f1e849de3a29bb57457cd9a153595883c1791a",
+  "firmware/HealthRawDirect/HealthRawDirect.ino": "f8ad402680d7042c443f352b3dbd930111849ce265cdb670262256a9cae4d9f7",
+  "firmware/HealthRawDirect/FirmwareTypes.h": "8ff25ce25fbb4ffc4fa819d95d1ab2eb64970eab1b1dad609a8df49e4f48348b"
+}

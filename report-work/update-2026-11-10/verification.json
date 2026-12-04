@@ -1,0 +1,21 @@
+﻿{
+    "source":  "D:\\Project\\IOT\\bao-cao-IoT-cap-nhat-code-09-11-2026.docx",
+    "output":  "D:\\Project\\IOT\\bao-cao-IoT-cap-nhat-code-va-thuc-nghiem-10-11-2026.docx",
+    "source_sha256":  "edba29abeab70fcb5643caef18cbe8e51cb42824df730962da3adb4ebe59bc4a",
+    "commit":  "25787c08e7a31d6e296beb55bd17a2042a29cca0",
+    "date":  "2026-11-10",
+    "styles_numbering_sections_preserved":  true,
+    "front_matter_and_references_preserved":  true,
+    "chapters":  6,
+    "figures_in_chapters":  10,
+    "tables_in_chapters":  5,
+    "software_checks":  {
+                            "unit":  52,
+                            "integration":  13,
+                            "ui_scripts":  3,
+                            "run_date":  "2026-11-09"
+                        },
+    "physical_testing":  "User confirmed all functional groups tested on real hardware, including human testing; no sample size, rates, error, latency or battery figures invented.",
+    "final_visual_review":  "29 pages reviewed; final Word field update leaves all rendered page images unchanged",
+    "fields_saved":  true
+}

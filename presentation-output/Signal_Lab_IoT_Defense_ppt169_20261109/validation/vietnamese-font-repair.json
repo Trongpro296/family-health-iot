@@ -1,0 +1,36 @@
+{
+  "input": "D:\\Project\\IOT\\presentation-output\\Signal_Lab_IoT_Defense_ppt169_20261109\\exports\\Signal_Lab_IoT_Defense_20261109_215450.pptx",
+  "output": "D:\\Project\\IOT\\presentation-output\\Signal_Lab_IoT_Defense_ppt169_20261109\\Signal_Lab_IoT_Defense.pptx",
+  "sha256": "84330528b7ca960bb260b1d08a21c0af4287313bfd8a5ce963bd67214da708e9",
+  "changes": [
+    {
+      "part": "ppt/theme/theme1.xml",
+      "slot": "majorFont",
+      "before": "Times New Roman",
+      "after": "Arial Narrow"
+    },
+    {
+      "part": "ppt/theme/theme1.xml",
+      "slot": "minorFont",
+      "before": "Arial",
+      "after": "Arial"
+    },
+    {
+      "part": "ppt/theme/theme2.xml",
+      "slot": "majorFont",
+      "before": "Times New Roman",
+      "after": "Arial Narrow"
+    },
+    {
+      "part": "ppt/theme/theme2.xml",
+      "slot": "minorFont",
+      "before": "Arial",
+      "after": "Arial"
+    }
+  ],
+  "changed_parts": [
+    "ppt/theme/theme1.xml",
+    "ppt/theme/theme2.xml"
+  ],
+  "all_slide_content_preserved": true
+}

@@ -1,0 +1,1 @@
+Đề tài Signal Lab xây dựng hệ thống IoT thu thập, lưu trữ và phân tích tín hiệu theo phiên, đồng thời thử nghiệm nhánh cảnh báo SOS và nghi ngã. Phần trình bày đi từ mô hình thiết bị đến dữ liệu, giao diện và phạm vi đã kiểm chứng.

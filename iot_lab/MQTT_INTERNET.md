@@ -12,7 +12,9 @@ Theo [EMQX Cloud Serverless](https://docs.emqx.com/en/cloud/latest/create/server
 4. Đặt tên, ví dụ `signal-lab`, và tạo deployment. Đợi trạng thái Running.
 5. Trong Overview → Connection Information: sao chép **Address/hostname**, **MQTT TLS port** (thường 8883), và tải **CA Certificate**. Hostname không có `https://`, `mqtts://`, đường dẫn hay `:8883`.
 6. Vào **Access Control → Authentication → Add**. Tạo MQTT username/password riêng. Đây là tài khoản kết nối MQTT, không phải tài khoản đăng nhập trang web.
-7. Nếu tự cấu hình Authorization/ACL, tài khoản cần publish và subscribe `iot/+/raw`, `iot/+/ack` cho bài lab này. Không dùng broker thử nghiệm công khai để gửi dữ liệu người đo thật.
+7. Nếu tự cấu hình Authorization/ACL:
+   - Bài wearable / lab cơ bản: cho thiết bị publish `iot/<device>/raw`, `iot/<device>/event`, `iot/<device>/control_ack` và subscribe `iot/<device>/ack`, `iot/<device>/event_ack`, `iot/<device>/command`, `iot/<device>/control`; collector dùng wildcard `iot/+/<topic>` tương ứng.
+   - Khi triển khai **HOME_ASSESSMENT** (An Tâm): cấp thêm quyền `retain=False`, QoS 1 cho thiết bị publish `iot/<device>/measurement_status`, subscribe `iot/<device>/measurement_control` và `iot/<device>/measurement_status_ack` (tài khoản collector/worker có chiều ngược lại). Kiểm tra bằng `.\.venv\Scripts\python.exe check_mqtt.py --home`. Không dùng broker thử nghiệm công khai để gửi dữ liệu người đo thật.
 
 ## 2. Cấu hình một lần cho cả Python và ESP32
 

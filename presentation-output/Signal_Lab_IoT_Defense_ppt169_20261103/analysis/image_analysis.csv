@@ -1,0 +1,7 @@
+No,Filename,Width,Height,AspectRatio,PixelAspectRatio,SourceDisplayRatio,RatioSource,Format,HasTransparentPixels,UsageCount,DisplayRatioVariants,AssetKind,SvgRenderable,PptxNativeSupported,SizeKB,Category
+1,dashboard-demo.png,1440,900,1.60,1.60,,native,PNG,False,1,,bitmap,True,True,116.2,Wide landscape
+2,image1.png,228,260,0.88,0.88,0.88,native,PNG,False,31,0.88;0.88;0.88,bitmap,True,True,19.0,Near square
+3,image2.png,1751,1120,1.56,1.56,1.56,native,PNG,False,1,1.56,bitmap,True,True,301.3,Wide landscape
+4,image3.png,1600,980,1.63,1.63,1.63,native,PNG,False,1,1.63,bitmap,True,True,52.5,Wide landscape
+5,image4.png,1600,980,1.63,1.63,1.63,native,PNG,False,1,1.63,bitmap,True,True,53.5,Wide landscape
+6,image5.png,1600,980,1.63,1.63,1.63,native,PNG,False,1,1.63,bitmap,True,True,54.3,Wide landscape

@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="1280" height="720" viewBox="0 0 1280 720" font-family="&quot;Roboto Condensed&quot;, sans-serif"><rect x="0" y="0" width="1280" height="720" fill="#FFFFFF" />
+<g id="shape-2" data-pptx-object="shape" data-pptx-frame="0 0 1279.97 720" data-pptx-prst="rect" data-pptx-source-ref="slide:2" data-pptx-semantic-object="shape">
+<path d="M 0 0 L 1279.97 0 L 1279.97 720 L 0 720 Z" fill="#CF2444" stroke-width="1" stroke-linecap="butt" stroke="none" data-pptx-part="geometry" />
+
+
+</g>
+<g id="shape-3" data-pptx-object="shape" data-pptx-frame="0 0 1279.97 101.76" data-pptx-prst="rect" data-pptx-source-ref="slide:3" data-pptx-semantic-object="shape">
+<path d="M 0 0 L 1279.97 0 L 1279.97 101.76 L 0 101.76 Z" fill="#FFFFFF" stroke-width="1" stroke-linecap="butt" stroke="none" data-pptx-part="geometry" />
+
+
+</g>
+<g id="shape-4" data-pptx-object="picture" data-pptx-frame="67.2 11.52 65.66 74.88" data-pptx-source-ref="slide:4">
+<image data-pptx-object="picture" data-pptx-frame="67.2 11.52 65.66 74.88" href="../images/image1.png" x="67.2" y="11.52" width="65.66" height="74.88" preserveAspectRatio="none" />
+</g>
+<g id="shape-5" data-pptx-object="shape" data-pptx-frame="151.68 21.77 772.8 31.34" data-pptx-prst="rect" data-pptx-source-ref="slide:5" data-pptx-semantic-object="shape">
+<path d="M 151.68 21.77 L 924.48 21.77 L 924.48 53.11 L 151.68 53.11 Z" fill="none" data-pptx-part="geometry" />
+
+
+<text x="154.56" y="45.17338583" text-anchor="start" xml:space="preserve" font-size="22.67" fill="#263444" font-weight="bold" data-pptx-text-baseline="metrics-v1">HỌC VIỆN CÔNG NGHỆ BƯU CHÍNH VIỄN THÔNG</text>
+</g>
+<g id="shape-6" data-pptx-object="shape" data-pptx-frame="940.8 28.84 268.8 24.88" data-pptx-prst="rect" data-pptx-source-ref="slide:6" data-pptx-semantic-object="shape">
+<path d="M 940.8 28.84 L 1209.6 28.84 L 1209.6 53.72 L 940.8 53.72 Z" fill="none" data-pptx-part="geometry" />
+
+
+<text x="1206.72" y="46.88" text-anchor="end" xml:space="preserve" font-size="17.33" fill="#65727E" data-pptx-text-baseline="metrics-v1">KHOA CÔNG NGHỆ THÔNG TIN 1</text>
+</g>
+<g id="shape-7" data-pptx-object="shape" data-pptx-frame="102.72 169.26 1027.2 37.81" data-pptx-prst="rect" data-pptx-source-ref="slide:7" data-pptx-semantic-object="shape">
+<path d="M 102.72 169.26 L 1129.92 169.26 L 1129.92 207.06 L 102.72 207.06 Z" fill="none" data-pptx-part="geometry" />
+
+
+<text x="105.6" y="198.02661417" text-anchor="start" xml:space="preserve" font-size="28" fill="#FFDFE4" font-weight="bold" data-pptx-text-baseline="metrics-v1"><tspan>BÁO CÁO BÀI TẬP LỚN • INT1</tspan><tspan>4149</tspan></text>
+</g>
+<g id="shape-8" data-pptx-object="shape" data-pptx-frame="100.8 229.44 1084.8 149.28" data-pptx-prst="rect" data-pptx-source-ref="slide:8" data-pptx-semantic-object="shape">
+<path d="M 100.8 229.44 L 1185.6 229.44 L 1185.6 378.72 L 100.8 378.72 Z" fill="none" data-pptx-part="geometry" />
+
+
+<text x="103.68" y="288.69333333" text-anchor="start" xml:space="preserve" font-size="60" fill="#FFFFFF" font-weight="bold" data-pptx-text-baseline="metrics-v1" data-pptx-text-model="lines" data-paragraph-line-height="72"><tspan><tspan>HỆ THỐNG IoT THU THẬP</tspan></tspan><tspan data-paragraph-line-break="1">VÀ PHÂN TÍCH TÍN HIỆU</tspan></text>
+</g>
+<g id="shape-9" data-pptx-object="shape" data-pptx-frame="105.6 422.32 777.6 49.11" data-pptx-prst="rect" data-pptx-source-ref="slide:9" data-pptx-semantic-object="shape">
+<path d="M 105.6 422.32 L 883.2 422.32 L 883.2 471.44 L 105.6 471.44 Z" fill="none" data-pptx-part="geometry" />
+
+
+<text x="108.48" y="460.48" text-anchor="start" xml:space="preserve" font-size="37.33" fill="#FFFFFF" font-weight="bold" data-pptx-text-baseline="metrics-v1">SIGNAL LAB — PPG &amp; NHIỆT ĐỘ</text>
+</g>
+<g id="shape-10" data-pptx-object="shape" data-pptx-frame="106.26 547.38 566.4 3.36" data-pptx-prst="rect" data-pptx-source-ref="slide:10" data-pptx-semantic-object="shape">
+<path d="M 106.26 547.38 L 672.66 547.38 L 672.66 550.74 L 106.26 550.74 Z" fill="#F7B1BF" stroke-width="1" stroke-linecap="butt" stroke="none" data-pptx-part="geometry" />
+
+
+</g>
+<g id="shape-11" data-pptx-object="shape" data-pptx-frame="105.6 472.74 883.2 32.96" data-pptx-prst="rect" data-pptx-source-ref="slide:11" data-pptx-semantic-object="shape">
+<path d="M 105.6 472.74 L 988.8 472.74 L 988.8 505.7 L 105.6 505.7 Z" fill="none" data-pptx-part="geometry" />
+
+
+<text x="108.48" y="497.48850394" text-anchor="start" xml:space="preserve" font-size="24" fill="#FFFFFF" font-weight="bold" data-pptx-text-baseline="metrics-v1">THU THẬP, LƯU TRỮ VÀ PHÂN TÍCH THEO PHIÊN</text>
+</g>
+<g id="shape-12" data-pptx-object="shape" data-pptx-frame="100.03 617.37 854.4 29.73" data-pptx-prst="rect" data-pptx-source-ref="slide:12" data-pptx-semantic-object="shape">
+<path d="M 100.03 617.37 L 954.43 617.37 L 954.43 647.1 L 100.03 647.1 Z" fill="none" data-pptx-part="geometry" />
+
+
+<text x="102.91" y="639.43433071" text-anchor="start" xml:space="preserve" font-size="21.33" fill="#FFFFFF" data-pptx-text-baseline="metrics-v1"><tspan>Giảng viên hướng dẫn: </tspan><tspan>TS. Nguyễn Tài </tspan><tspan>Tuyên</tspan></text>
+</g>
+<g id="shape-13" data-pptx-object="shape" data-pptx-frame="1011.97 618.99 168 26.5" data-pptx-prst="rect" data-pptx-source-ref="slide:13" data-pptx-semantic-object="shape">
+<path d="M 1011.97 618.99 L 1179.97 618.99 L 1179.97 645.48 L 1011.97 645.48 Z" fill="none" data-pptx-part="geometry" />
+
+
+<text x="1177.09" y="638.36761155" text-anchor="end" xml:space="preserve" font-size="18.67" fill="#FFFFFF" data-pptx-text-baseline="metrics-v1"><tspan>Hà Nội • 1</tspan><tspan>1</tspan><tspan>/2026</tspan></text>
+</g>
+<g id="shape-14" data-pptx-object="shape" data-pptx-frame="895.68 370.49 316.8 146.05" data-pptx-prst="rect" data-pptx-source-ref="slide:14" data-pptx-semantic-object="shape">
+<path d="M 895.68 370.49 L 1212.48 370.49 L 1212.48 516.55 L 895.68 516.55 Z" fill="none" data-pptx-part="geometry" />
+
+
+<text x="1054.08" y="485.12" text-anchor="middle" xml:space="preserve" font-size="117.33" fill="#E35972" font-weight="bold" data-pptx-text-baseline="metrics-v1">PTIT</text>
+</g>
+<g id="shape-15" data-pptx-object="shape" data-pptx-frame="102.72 562.16 883.2 32.96" data-pptx-prst="rect" data-pptx-source-ref="slide:15" data-pptx-semantic-object="shape">
+<path d="M 102.72 562.16 L 985.92 562.16 L 985.92 595.12 L 102.72 595.12 Z" fill="none" data-pptx-part="geometry" />
+
+
+<text x="105.6" y="586.91013123" text-anchor="start" xml:space="preserve" font-size="24" fill="#FFFFFF" data-pptx-text-baseline="metrics-v1"><tspan>IOT </tspan><tspan>và</tspan><tspan> </tspan><tspan>ứng</tspan><tspan> </tspan><tspan>dụng</tspan></text>
+</g>
+<g id="shape-16" data-pptx-object="shape" data-pptx-frame="106.32 506.58 883.2 32.96" data-pptx-prst="rect" data-pptx-source-ref="slide:16" data-pptx-semantic-object="shape">
+<path d="M 106.32 506.58 L 989.52 506.58 L 989.52 539.54 L 106.32 539.54 Z" fill="none" data-pptx-part="geometry" />
+
+
+<text x="109.2" y="531.32629921" text-anchor="start" xml:space="preserve" font-size="24" fill="#FFFFFF" data-pptx-text-baseline="metrics-v1">ESP32 / MQTT–TLS / MongoDB / Streamlit</text>
+</g></svg>

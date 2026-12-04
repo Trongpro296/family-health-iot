@@ -1,0 +1,154 @@
+{
+  "notice": "Synthetic fixtures. Timestamps are fixed for tests, not commands to publish.",
+  "command": {
+    "schema_version": 1,
+    "type": "start",
+    "device_id": "TEST-HOME-01",
+    "command_id": "cmd_11111111111141118111111111111111",
+    "request_id": "req_22222222222242228222222222222222",
+    "lease_token": "33333333333343338333333333333333",
+    "fence": 1,
+    "expected_boot_id": "boot_44444444444444448444444444444444",
+    "issued_at_s": 1795996800,
+    "expires_at_s": 1795996830
+  },
+  "device_status": {
+    "schema_version": 1,
+    "type": "device_status",
+    "device_id": "TEST-HOME-01",
+    "command_id": "cmd_55555555555545558555555555555555",
+    "boot_id": "boot_44444444444444448444444444444444",
+    "active_request_id": null,
+    "active_fence": null,
+    "last_fence": 1,
+    "phase": "idle",
+    "raw_pending": 0,
+    "metadata_pending": 0,
+    "clock_synced": true,
+    "uptime_ms": 95000
+  },
+  "invalid_command_cases": [
+    {
+      "name": "wrong_device_topic",
+      "topic": "iot/OTHER-DEVICE/measurement_control",
+      "expected": "device_topic_mismatch"
+    },
+    {
+      "name": "missing_request",
+      "patch": {
+        "request_id": null
+      },
+      "expected": "bad_payload"
+    },
+    {
+      "name": "milliseconds_instead_of_seconds",
+      "patch": {
+        "expires_at_s": 1795996830000
+      },
+      "expected": "bad_payload"
+    },
+    {
+      "name": "boolean_fence",
+      "patch": {
+        "fence": true
+      },
+      "expected": "bad_payload"
+    },
+    {
+      "name": "patient_data_on_wire",
+      "patch": {
+        "patient_name": "DEMO PERSON"
+      },
+      "expected": "bad_payload"
+    },
+    {
+      "name": "too_long_lifetime",
+      "patch": {
+        "expires_at_s": 1795996831
+      },
+      "expected": "invalid_command_lifetime"
+    }
+  ],
+  "status": {
+    "schema_version": 1,
+    "type": "measurement_status",
+    "device_id": "TEST-HOME-01",
+    "request_id": "req_22222222222242228222222222222222",
+    "lease_token": "33333333333343338333333333333333",
+    "fence": 1,
+    "boot_id": "boot_44444444444444448444444444444444",
+    "revision": 1,
+    "session_id": "TEST-HOME-01-aabbccdd11223344-1",
+    "state": "accepted",
+    "reason": "none",
+    "sample_count": 0,
+    "samples_sha256": null,
+    "clock_synced": true,
+    "reported_at_s": 1795996801,
+    "uptime_ms": 1000,
+    "digest": "522b1553f79157604591052ac8aa30f523737a41845a457591773a7820e312f1"
+  },
+  "status_ack": {
+    "schema_version": 1,
+    "type": "measurement_status_ack",
+    "device_id": "TEST-HOME-01",
+    "request_id": "req_22222222222242228222222222222222",
+    "revision": 1,
+    "digest": "522b1553f79157604591052ac8aa30f523737a41845a457591773a7820e312f1",
+    "saved": true,
+    "finalized": false
+  },
+  "cancel_command": {
+    "schema_version": 1,
+    "type": "cancel",
+    "device_id": "TEST-HOME-01",
+    "command_id": "cmd_66666666666666666666666666666666",
+    "request_id": "req_22222222222242228222222222222222",
+    "lease_token": "33333333333343338333333333333333",
+    "fence": 1,
+    "expected_boot_id": "boot_44444444444444448444444444444444",
+    "issued_at_s": 1795996800,
+    "expires_at_s": 1795996830
+  },
+  "query_command": {
+    "schema_version": 1,
+    "type": "query",
+    "device_id": "TEST-HOME-01",
+    "command_id": "cmd_55555555555545558555555555555555",
+    "request_id": null,
+    "lease_token": null,
+    "fence": null,
+    "expected_boot_id": null,
+    "issued_at_s": 1795996800,
+    "expires_at_s": 1795996830
+  },
+  "complete_status": {
+    "schema_version": 1,
+    "type": "measurement_status",
+    "device_id": "TEST-HOME-01",
+    "request_id": "req_22222222222242228222222222222222",
+    "lease_token": "33333333333343338333333333333333",
+    "fence": 1,
+    "boot_id": "boot_44444444444444448444444444444444",
+    "revision": 5,
+    "session_id": "TEST-HOME-01-aabbccdd11223344-1",
+    "state": "complete",
+    "reason": "none",
+    "sample_count": 1500,
+    "samples_sha256": "8a14850d12022215c833a8f267d3ba4f1b05effb7513cf85ff2b7843f5a17e68",
+    "clock_synced": true,
+    "reported_at_s": 1795996801,
+    "uptime_ms": 1000,
+    "digest": "c5c6574f814f03b6fe84d07827e9b20e99b4932ad3ed482b475af1ecfb94db1b"
+  },
+  "finalized_ack": {
+    "schema_version": 1,
+    "type": "measurement_status_ack",
+    "device_id": "TEST-HOME-01",
+    "request_id": "req_22222222222242228222222222222222",
+    "revision": 5,
+    "digest": "c5c6574f814f03b6fe84d07827e9b20e99b4932ad3ed482b475af1ecfb94db1b",
+    "saved": true,
+    "finalized": true
+  }
+}

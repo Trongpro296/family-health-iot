@@ -1,0 +1,16 @@
+#pragma once
+
+// Firmware build configuration selector (FW-01).
+// Default keeps the existing WEARABLE_EMERGENCY continuous monitor build intact.
+// To build HOME_ASSESSMENT in Arduino IDE, change FIRMWARE_MODE below to
+// FIRMWARE_MODE_HOME_ASSESSMENT (or pass -DFIRMWARE_MODE=2 to arduino-cli).
+#define FIRMWARE_MODE_WEARABLE_EMERGENCY 1
+#define FIRMWARE_MODE_HOME_ASSESSMENT 2
+
+#ifndef FIRMWARE_MODE
+#define FIRMWARE_MODE FIRMWARE_MODE_WEARABLE_EMERGENCY
+#endif
+
+#if FIRMWARE_MODE != FIRMWARE_MODE_WEARABLE_EMERGENCY && FIRMWARE_MODE != FIRMWARE_MODE_HOME_ASSESSMENT
+#error "FIRMWARE_MODE must be FIRMWARE_MODE_WEARABLE_EMERGENCY (1) or FIRMWARE_MODE_HOME_ASSESSMENT (2)"
+#endif

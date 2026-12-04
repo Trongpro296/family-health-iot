@@ -1,11 +1,18 @@
 """Check broker authentication, TLS and actual subscription permission; no sensor payloads."""
+import sys
 import threading
 import uuid
 import paho.mqtt.client as mqtt
 import config
 
 
-def main():
+def main(argv=None):
+    args = argv if argv is not None else sys.argv[1:]
+    check_home = '--home' in args or config.MEASUREMENT_CONTROL_ENABLED
+    topics = [config.MQTT_TOPIC, 'iot/+/control_ack', 'iot/+/event']
+    if check_home:
+        topics.append('iot/+/measurement_status')
+
     done = threading.Event()
     outcome = {'ok': False}
     client = mqtt.Client(mqtt.CallbackAPIVersion.VERSION2,
@@ -20,10 +27,10 @@ def main():
             print('MQTT rejected:', reason)
             done.set()
         else:
-            c.subscribe(config.MQTT_TOPIC, qos=1)
+            c.subscribe([(topic, 1) for topic in topics])
 
     def subscribed(c, u, mid, reasons, props):
-        outcome['ok'] = bool(reasons) and all(not code.is_failure for code in reasons)
+        outcome['ok'] = len(reasons) == len(topics) and all(not code.is_failure for code in reasons)
         print('OK: MQTT connected and subscribed' if outcome['ok'] else 'ERROR: subscription denied')
         done.set()
 

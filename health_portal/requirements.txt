@@ -1,0 +1,13 @@
+# Website runtime and shared health backend; no Streamlit frontend dependency.
+pymongo>=4.10,<5
+paho-mqtt>=2.1,<3
+python-dotenv>=1,<2
+jsonschema>=4.23,<5
+numpy>=2,<3
+pandas>=2.2,<4
+scipy>=1.13,<2
+scikit-learn>=1.6,<2
+neurokit2==0.3.0
+# Optional in production; required for isolated preview/tests.
+mongomock>=4.3,<5
+qrcode==8.2

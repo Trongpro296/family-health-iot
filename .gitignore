@@ -4,6 +4,8 @@ backups/
 __pycache__/
 *.py[cod]
 .venv/
+.venv-home/
+docs/ke-hoach-nhom-2/minh-chung/BASE-03/PHIEN_DO_DAU_TIEN.json
 .env
 firmware/.build-check/
 firmware/HealthRawDirect/MqttCloud.h
@@ -14,6 +16,9 @@ firmware/HealthRawDirect/WiFiConfig.h
 firmware/HealthRawDirect/*Config.h.tmp
 firmware/HealthRawDirect/MqttCloud.h.tmp
 *.log
+health_portal/.telegram-links.sqlite3*
+health_portal/.telegram-link-worker.lock
+health_portal/.telegram-reminders.lock
 *.bin
 *.elf
 *.map
@@ -22,3 +27,26 @@ firmware/HealthRawDirect/MqttCloud.h.tmp
 .DS_Store
 Thumbs.db
 Desktop.ini
+report-work/report-test-env/
+report-work/final-render/
+report-work/final-v2-render/
+report-work/reference-render/
+presentation-output/ppt-deps/
+
+# Local runtime, personal data and generated browser evidence
+*.sqlite
+*.sqlite3
+*.sqlite3-*
+*.db
+*.db-*
+*.lock.tmp
+health_portal/frontend/docs/evidence/**/screenshots/
+health_portal/frontend/docs/evidence/**/*.png
+health_portal/frontend/docs/evidence/**/*.jpg
+health_portal/frontend/docs/evidence/**/*.jpeg
+health_portal/frontend/docs/evidence/**/*.webp
+health_portal/frontend/docs/evidence/**/*.json
+health_portal/frontend/docs/evidence/**/*.zip
+health_portal/frontend/docs/evidence/**/*.har
+health_portal/frontend/docs/evidence/**/*.pdf
+health_portal/frontend/docs/evidence/**/*.html

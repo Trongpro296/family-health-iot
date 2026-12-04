@@ -10,6 +10,7 @@ from pymongo.errors import PyMongoError
 from storage import MongoStore
 from frames import frames
 from physiology import analyze
+from window_ppg import analyze_windows
 from monitoring import Monitor, LOCAL, DAYS, local_time, DEFAULT_LIMITS
 from overview_state import next_appointment, main_action
 import demo
@@ -17,7 +18,7 @@ import config
 from alerts import render_alert_panel
 from dashboard_ui import styles, icon, badge, section, empty_state, chart_heading, page_header, panel_empty
 
-st.set_page_config(page_title="Signal Lab", layout="wide")
+st.set_page_config(page_title="Sức khỏe · Signal Lab", layout="wide", initial_sidebar_state="collapsed")
 styles()
 
 @st.cache_resource
@@ -37,7 +38,7 @@ def load_limits():
         return {}
 
 
-def plot(df, key, color="#3974d5", height=220):
+def plot(df, key, color="#3974d5", height=220, peaks=None):
     if df.empty or key not in df or df[key].dropna().empty:
         st.caption("Chưa có dữ liệu")
         return
@@ -48,6 +49,9 @@ def plot(df, key, color="#3974d5", height=220):
         x=alt.X("t:Q", title="Thời gian (giây)"),
         y=alt.Y(f"{key}:Q", title=None, scale=alt.Scale(zero=False)),
         detail="segment:N", order="t:Q", tooltip=[alt.Tooltip("t:Q", title="Thời gian (s)", format=".2f"), alt.Tooltip(f"{key}:Q", title=key, format=".2f")])
+    if peaks:
+        marked=frame[frame['t'].round(6).isin([round(t,6) for t in peaks])]
+        chart += alt.Chart(marked).mark_point(color="#d26438",filled=True,size=40).encode(x="t:Q",y=alt.Y(f"{key}:Q"))
     rule = load_limits().get(key, {})
     if rule.get("enabled"):
         values = [float(rule[k]) for k in ("min", "max") if rule.get(k, "") != ""]
@@ -62,8 +66,13 @@ def plot(df, key, color="#3974d5", height=220):
 
 
 with st.sidebar:
-    st.markdown(f'<div class="sl-brand"><span class="sl-brand-mark">{icon("pulse", 25)}</span><div><strong>Signal Lab</strong><small>Hệ thống theo dõi chỉ số</small></div></div><div class="sl-eyebrow">NGUỒN & PHIÊN ĐO</div>', unsafe_allow_html=True)
+    st.markdown(f'<div class="sl-brand"><span class="sl-brand-mark">{icon("heart", 25)}</span><div><strong>Signal Lab</strong><small>Hồ sơ & chỉ số sức khỏe</small></div></div><div class="sl-eyebrow">NGUỒN & PHIÊN ĐO</div>', unsafe_allow_html=True)
     mode = st.radio("Nguồn dữ liệu", ["Minh họa", "MongoDB"])
+    with st.expander("Tùy chọn phân tích"):
+        window_ppg = st.checkbox("Dò đỉnh và đối chiếu cửa sổ", value=True,
+            help="Theo dõi cùng cực tính qua các cửa sổ 10 giây; tín hiệu chỉ đạt ngưỡng nới lỏng cần ít nhất 3 cửa sổ liên tiếp. Tắt để đối chiếu thuật toán cũ.")
+        relaxed_ppg = st.checkbox("Nới tiêu chuẩn tín hiệu (thử nghiệm)", value=True,
+            help="Dễ chấp nhận tín hiệu hơn; giữ nguyên RED/IR và cách tính của bản cũ. Chỉ áp dụng trên web.")
     hours = st.selectbox("Khoảng thời gian", [1, 6, 24, 168], index=2, format_func=lambda x: f"{x} giờ", disabled=mode == "Minh họa")
     if mode == "Minh họa":
         st.caption("Không áp dụng cho phiên minh họa cố định.")
@@ -109,7 +118,8 @@ overview, schedules_tab, notifications_tab, data_tab = st.tabs(["Tổng quan", "
 def read_session():
     packets = demo.packets() if mode == "Minh họa" else database().packets(device, session) if session and not connection_error else []
     samples, temps, info = frames(packets)
-    result = analyze(samples, temps, info) if not samples.empty else None
+    analyzer = analyze_windows if window_ppg else analyze
+    result = analyzer(samples, temps, info, quality_profile="experimental" if relaxed_ppg else "strict") if not samples.empty else None
     return packets, samples, temps, info, result
 
 
@@ -181,6 +191,8 @@ def show_overview():
         return
     context = load_overview_context()
     tone, title, description = main_action(result, info, context)
+    if result and result.get("used_relaxed_quality"):
+        tone, title, description = "attention", "Kết quả ước tính thử nghiệm", "Tín hiệu chỉ đạt tiêu chuẩn nới lỏng; cần đo lại để kiểm chứng."
     if mode == "Minh họa":
         title = "Bạn đang xem dữ liệu minh họa"
         description = "Các chỉ số bên dưới là mô phỏng. Chọn MongoDB để theo dõi thiết bị và lịch đo thật."
@@ -196,7 +208,7 @@ def show_overview():
             st.caption("Chưa tải được ngưỡng cảnh báo đã cấu hình.")
             limits = {}
     with st.container(key="overview_results"):
-        columns = st.columns(3)
+        columns = st.columns(2,gap="medium")
         for col, channel, label, unit in [(columns[0], "bpm", "Nhịp mạch ước tính", "bpm"), (columns[1], "spo2", "SpO₂ ước tính", "%")]:
             valid = result is not None and result[channel + "_valid"]
             with col:
@@ -205,7 +217,7 @@ def show_overview():
                     st.markdown(f'<div class="sl-reading-top"><span class="sl-reading-icon {symbol}">{icon(symbol, 23)}</span><span class="sl-channel-label">{"NHỊP MẠCH" if channel == "bpm" else "OXY MÁU"}</span></div>', unsafe_allow_html=True)
                     st.metric(label, f"{result[channel]:.1f} {unit}" if valid else "—")
                     rule = limits.get(channel, {})
-                    if valid and rule.get("enabled"):
+                    if valid and rule.get("enabled") and not result.get("used_relaxed_quality"):
                         value = result[channel]
                         if value < rule["low"] or value > rule["high"]:
                             direction = "Thấp hơn" if value < rule["low"] else "Cao hơn"
@@ -217,36 +229,64 @@ def show_overview():
                         st.caption(" ".join(result["reasons"]))
                     st.markdown(f'<div class="sl-reading-footer">{"Ước tính từ phiên đo" if valid else "Chưa có kết quả"}</div>', unsafe_allow_html=True)
         temp = result["temperature"]["object"] if result else {"value": None, "count": 0, "stable": False}
-        with columns[2]:
-            with st.container(key="metric_temp"):
-                st.markdown(f'<div class="sl-reading-top"><span class="sl-reading-icon temperature">{icon("temperature", 23)}</span><span class="sl-channel-label">NHIỆT ĐỘ</span></div>', unsafe_allow_html=True)
-                st.metric("Nhiệt độ bề mặt", f"{temp['value']:.2f} °C" if temp["value"] is not None else "—")
-                note = "Chưa có kết quả" if temp["value"] is None else "Phép đo chưa ổn định" if not temp["stable"] else "Trung vị các lần đọc"
-                st.markdown(f'<div class="sl-reading-footer">{note}</div>', unsafe_allow_html=True)
-                rule = limits.get("object_temp", {})
-                if temp["stable"] and temp["value"] is not None and rule.get("enabled"):
-                    if temp["value"] < rule["low"] or temp["value"] > rule["high"]:
-                        st.warning(f"Ngoài ngưỡng nhiệt độ bề mặt {rule['low']:g}–{rule['high']:g} °C.")
+        with st.container(key="metric_temp"):
+            st.markdown(f'<div class="sl-reading-top"><span class="sl-reading-icon temperature">{icon("temperature", 23)}</span><span class="sl-channel-label">NHIỆT ĐỘ</span></div>', unsafe_allow_html=True)
+            st.metric("Nhiệt độ bề mặt", f"{temp['value']:.2f} °C" if temp["value"] is not None else "—")
+            note = "Chưa có kết quả" if temp["value"] is None else "Phép đo chưa ổn định" if not temp["stable"] else "Trung vị các lần đọc"
+            st.markdown(f'<div class="sl-reading-footer">{note}</div>', unsafe_allow_html=True)
+            rule = limits.get("object_temp", {})
+            if temp["stable"] and temp["value"] is not None and rule.get("enabled"):
+                if temp["value"] < rule["low"] or temp["value"] > rule["high"]:
+                    st.warning(f"Ngoài ngưỡng nhiệt độ bề mặt {rule['low']:g}–{rule['high']:g} °C.")
     st.caption("SpO₂ chưa hiệu chuẩn. Nhiệt độ là nhiệt độ bề mặt. Chưa có kết luận y khoa.")
     overview_planning(context)
     if result is None:
         return
     with st.expander("Biểu đồ và chi tiết phiên đo"):
+        if relaxed_ppg:
+            st.caption("Tiêu chuẩn nới lỏng: tuần hoàn ≥0,25; biến thiên khoảng nhịp ≤40%; sai khác cách tính ≤10 bpm hoặc 20%; tương quan RED/IR ≥0,70.")
+        if window_ppg:
+            st.caption("Dò đỉnh Elgendi v2 · chọn cực tính xuyên suốt phiên · cửa sổ 10 giây, bước 1 giây · các cửa sổ chồng lấn chưa phải kiểm chứng độc lập.")
+            selected = result.get("selected_window") if result else None
+            if selected:
+                st.caption(f"Đoạn được chọn: {selected['start_seconds']:.1f}–{selected['end_seconds']:.1f} giây; raw gốc được giữ nguyên.")
         st.caption(f"Phiên: {session or 'Minh họa'}")
         st.caption(f"{info['count']:,}/{info['expected']:,} cặp IR/RED · {info['rate']:g} Hz · {len(packets)} gói")
         for warning in info["warnings"]:
             st.write(warning)
         for reason in result["reasons"]:
             st.write(reason)
+        if result.get("window_checks"):
+            if result.get('polarity_selection'):
+                selection=result['polarity_selection']
+                st.caption("Chọn cực tính xuyên suốt phiên: IR " + str(selection['ir']['selected_polarity']) +
+                    " · RED " + str(selection['red']['selected_polarity']) + "; None nghĩa là chưa đủ bằng chứng chọn.")
+                st.dataframe(pd.DataFrame([{'channel':key,**track,'selection_reason':selection[key]['reason']}
+                    for key in ('ir','red') for track in selection[key]['tracks']]),hide_index=True)
+            st.dataframe(pd.DataFrame([{k:w.get(k) for k in ('start_seconds','end_seconds','bpm','spo2','reasons')}
+                for w in result['window_checks']]),hide_index=True)
+            st.caption("Chi tiết ứng viên đỉnh: accepted chỉ là đạt kiểm tra trong một cửa sổ, chưa phải kết quả cuối phiên.")
+            st.dataframe(pd.DataFrame(result['peak_details']),hide_index=True)
         filtered = bool(result["curve"])
         chart = pd.DataFrame(result["curve"]) if filtered else samples
         left, right = st.columns(2)
         with left:
             chart_heading("Tín hiệu IR", "Sau lọc" if filtered else "Dữ liệu thô")
-            plot(chart, "ir_ac" if filtered else "ir")
+            plot(chart, "ir_ac" if filtered else "ir", peaks=result.get('peaks'))
+            if result.get('peaks'):st.caption("Chấm cam: các đỉnh IR được dùng trong cặp cửa sổ đã chọn.")
         with right:
             chart_heading("Tín hiệu RED", "Sau lọc" if filtered else "Dữ liệu thô", "#7a75c5")
             plot(chart, "red_ac" if filtered else "red", "#7a75c5")
+        if result.get('window_checks'):
+            checks=result['window_checks']
+            chosen=st.selectbox('Kiểm tra đỉnh ứng viên theo cửa sổ',range(len(checks)),
+                format_func=lambda i:f"{checks[i]['start_seconds']:g}–{checks[i]['end_seconds']:g} giây")
+            w=checks[chosen]
+            for candidate in w['channels']['ir']['candidates']:
+                times=[float(samples['t'].iloc[w['offset']+i]) for i in candidate['peaks']]
+                st.caption(f"IR cực tính {candidate['polarity']:+d} · ứng viên {candidate.get('bpm', 0):.1f} bpm · {'đạt trong cửa sổ' if candidate['accepted'] else ', '.join(candidate['reasons'])}")
+                section_chart=chart[(chart['t']>=w['start_seconds'])&(chart['t']<w['end_seconds'])]
+                plot(section_chart,'ir_ac' if filtered else 'ir',height=170,peaks=times)
         left, right = st.columns(2)
         with left:
             st.caption("Nhiệt độ vật thể")

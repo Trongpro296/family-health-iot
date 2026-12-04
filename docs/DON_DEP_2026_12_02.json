@@ -1,0 +1,210 @@
+[
+  {
+    "path": ".build\\antam-visual-preview.json",
+    "absolute": "D:\\Project\\IOT\\.build\\antam-visual-preview.json",
+    "files": 1,
+    "bytes": 57,
+    "removed": true,
+    "error": null
+  },
+  {
+    "path": ".build\\base01-verify",
+    "absolute": "D:\\Project\\IOT\\.build\\base01-verify",
+    "files": 248,
+    "bytes": 49882774,
+    "removed": true,
+    "error": null
+  },
+  {
+    "path": ".build\\create_react_planning.py",
+    "absolute": "D:\\Project\\IOT\\.build\\create_react_planning.py",
+    "files": 1,
+    "bytes": 59898,
+    "removed": true,
+    "error": null
+  },
+  {
+    "path": ".build\\fw05-cache-file-test.exe",
+    "absolute": "D:\\Project\\IOT\\.build\\fw05-cache-file-test.exe",
+    "files": 1,
+    "bytes": 522325,
+    "removed": true,
+    "error": null
+  },
+  {
+    "path": ".build\\fw05-cache-storage-test.exe",
+    "absolute": "D:\\Project\\IOT\\.build\\fw05-cache-storage-test.exe",
+    "files": 1,
+    "bytes": 345474,
+    "removed": true,
+    "error": null
+  },
+  {
+    "path": ".build\\history_row_v2.txt",
+    "absolute": "D:\\Project\\IOT\\.build\\history_row_v2.txt",
+    "files": 1,
+    "bytes": 1368,
+    "removed": true,
+    "error": null
+  },
+  {
+    "path": ".build\\max30102-diagnostic",
+    "absolute": "D:\\Project\\IOT\\.build\\max30102-diagnostic",
+    "files": 155,
+    "bytes": 30171770,
+    "removed": true,
+    "error": null
+  },
+  {
+    "path": ".build\\preview_perf_ui.py",
+    "absolute": "D:\\Project\\IOT\\.build\\preview_perf_ui.py",
+    "files": 1,
+    "bytes": 1745,
+    "removed": true,
+    "error": null
+  },
+  {
+    "path": ".build\\results_ui_fragment.txt",
+    "absolute": "D:\\Project\\IOT\\.build\\results_ui_fragment.txt",
+    "files": 1,
+    "bytes": 6519,
+    "removed": true,
+    "error": null
+  },
+  {
+    "path": "health_portal\\__pycache__",
+    "absolute": "D:\\Project\\IOT\\health_portal\\__pycache__",
+    "files": 2,
+    "bytes": 51723,
+    "removed": true,
+    "error": null
+  },
+  {
+    "path": "iot_lab\\__pycache__",
+    "absolute": "D:\\Project\\IOT\\iot_lab\\__pycache__",
+    "files": 43,
+    "bytes": 465684,
+    "removed": true,
+    "error": null
+  },
+  {
+    "path": "iot_lab\\.venv",
+    "absolute": "D:\\Project\\IOT\\iot_lab\\.venv",
+    "files": 16120,
+    "bytes": 576173905,
+    "removed": true,
+    "error": null
+  },
+  {
+    "path": "iot_lab\\data\\build-adaptive",
+    "absolute": "D:\\Project\\IOT\\iot_lab\\data\\build-adaptive",
+    "files": 250,
+    "bytes": 50091112,
+    "removed": true,
+    "error": null
+  },
+  {
+    "path": "iot_lab\\data\\build-restored-baseline",
+    "absolute": "D:\\Project\\IOT\\iot_lab\\data\\build-restored-baseline",
+    "files": 250,
+    "bytes": 50031461,
+    "removed": true,
+    "error": null
+  },
+  {
+    "path": "iot_lab\\data\\fw05-before-home-io-fix.elf",
+    "absolute": "D:\\Project\\IOT\\iot_lab\\data\\fw05-before-home-io-fix.elf",
+    "files": 1,
+    "bytes": 14682836,
+    "removed": true,
+    "error": null
+  },
+  {
+    "path": "iot_lab\\data\\fw05-home-before-stack-fix.elf",
+    "absolute": "D:\\Project\\IOT\\iot_lab\\data\\fw05-home-before-stack-fix.elf",
+    "files": 1,
+    "bytes": 14643768,
+    "removed": true,
+    "error": null
+  },
+  {
+    "path": "iot_lab\\data\\prepare_design_skill.py",
+    "absolute": "D:\\Project\\IOT\\iot_lab\\data\\prepare_design_skill.py",
+    "files": 1,
+    "bytes": 4926,
+    "removed": true,
+    "error": null
+  },
+  {
+    "path": "iot_lab\\data\\restart-adaptive.ps1",
+    "absolute": "D:\\Project\\IOT\\iot_lab\\data\\restart-adaptive.ps1",
+    "files": 1,
+    "bytes": 1805,
+    "removed": true,
+    "error": null
+  },
+  {
+    "path": "iot_lab\\data\\restart-restored-baseline.ps1",
+    "absolute": "D:\\Project\\IOT\\iot_lab\\data\\restart-restored-baseline.ps1",
+    "files": 1,
+    "bytes": 1909,
+    "removed": true,
+    "error": null
+  },
+  {
+    "path": "iot_lab\\data\\skill-install",
+    "absolute": "D:\\Project\\IOT\\iot_lab\\data\\skill-install",
+    "files": 90,
+    "bytes": 2497406,
+    "removed": true,
+    "error": null
+  },
+  {
+    "path": "iot_lab\\data\\skill-tools",
+    "absolute": "D:\\Project\\IOT\\iot_lab\\data\\skill-tools",
+    "files": 44,
+    "bytes": 737243,
+    "removed": true,
+    "error": null
+  },
+  {
+    "path": "presentation-output\\ppt-deps",
+    "absolute": "D:\\Project\\IOT\\presentation-output\\ppt-deps",
+    "files": 744,
+    "bytes": 119602346,
+    "removed": true,
+    "error": null
+  },
+  {
+    "path": "report-work\\final-render",
+    "absolute": "D:\\Project\\IOT\\report-work\\final-render",
+    "files": 29,
+    "bytes": 7392989,
+    "removed": true,
+    "error": null
+  },
+  {
+    "path": "report-work\\final-v2-render",
+    "absolute": "D:\\Project\\IOT\\report-work\\final-v2-render",
+    "files": 23,
+    "bytes": 5831161,
+    "removed": true,
+    "error": null
+  },
+  {
+    "path": "report-work\\reference-render",
+    "absolute": "D:\\Project\\IOT\\report-work\\reference-render",
+    "files": 12,
+    "bytes": 1435077,
+    "removed": true,
+    "error": null
+  },
+  {
+    "path": "report-work\\report-test-env",
+    "absolute": "D:\\Project\\IOT\\report-work\\report-test-env",
+    "files": 17624,
+    "bytes": 572839413,
+    "removed": true,
+    "error": null
+  }
+]

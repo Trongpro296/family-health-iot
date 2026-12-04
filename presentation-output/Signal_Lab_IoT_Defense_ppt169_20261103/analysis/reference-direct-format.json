@@ -1,0 +1,956 @@
+{
+  "fonts": [
+    [
+      "Inter",
+      300
+    ],
+    [
+      "Roboto Condensed",
+      267
+    ]
+  ],
+  "sizes_raw": [
+    [
+      "1600",
+      65
+    ],
+    [
+      "1800",
+      62
+    ],
+    [
+      "950",
+      54
+    ],
+    [
+      "1700",
+      40
+    ],
+    [
+      "1200",
+      38
+    ],
+    [
+      "1350",
+      27
+    ],
+    [
+      "3000",
+      27
+    ],
+    [
+      "1900",
+      25
+    ],
+    [
+      "1550",
+      24
+    ],
+    [
+      "2100",
+      20
+    ],
+    [
+      "1650",
+      17
+    ],
+    [
+      "1400",
+      16
+    ],
+    [
+      "2000",
+      16
+    ],
+    [
+      "2500",
+      13
+    ],
+    [
+      "1250",
+      11
+    ],
+    [
+      "1300",
+      10
+    ],
+    [
+      "2300",
+      10
+    ],
+    [
+      "1500",
+      10
+    ],
+    [
+      "1810",
+      10
+    ],
+    [
+      "3900",
+      9
+    ],
+    [
+      "2200",
+      7
+    ],
+    [
+      "1560",
+      7
+    ],
+    [
+      "1580",
+      7
+    ],
+    [
+      "3100",
+      6
+    ],
+    [
+      "1520",
+      5
+    ],
+    [
+      "1280",
+      5
+    ],
+    [
+      "3500",
+      4
+    ],
+    [
+      "1980",
+      4
+    ],
+    [
+      "8500",
+      3
+    ],
+    [
+      "1850",
+      3
+    ],
+    [
+      "2600",
+      3
+    ],
+    [
+      "4500",
+      2
+    ],
+    [
+      "2800",
+      2
+    ],
+    [
+      "2400",
+      2
+    ],
+    [
+      "8800",
+      1
+    ],
+    [
+      "1670",
+      1
+    ],
+    [
+      "1750",
+      1
+    ]
+  ],
+  "slide_examples": [
+    {
+      "part": "ppt/slides/slide1.xml",
+      "texts": [
+        "HỌC VIỆN CÔNG NGHỆ BƯU CHÍNH VIỄN THÔNG",
+        "KHOA CÔNG NGHỆ THÔNG TIN 1",
+        "BÁO CÁO BÀI TẬP LỚN • INT1342_04",
+        "HỆ THỐNG QUẢN LÝ",
+        "MƯỢN TRẢ SÁCH",
+        "THƯ VIỆN PTIT",
+        "PHÂN TÍCH VÀ THIẾT KẾ HỆ THỐNG THÔNG TIN",
+        "Giảng viên hướng dẫn: Vũ Trọng Sinh",
+        "Hà Nội • 10/2026",
+        "PTIT"
+      ],
+      "pictures": 1,
+      "shapes": 12
+    },
+    {
+      "part": "ppt/slides/slide2.xml",
+      "texts": [
+        "ND",
+        "Nội dung thuyết trình",
+        "INT1342 • QUẢN LÝ MƯỢN TRẢ SÁCH • THƯ VIỆN PTIT",
+        "2",
+        "01",
+        "Bối cảnh & yêu cầu",
+        "Vấn đề, phạm vi, các use case chính",
+        "02",
+        "Phân tích hệ thống",
+        "Gói, lớp thực thể, tương tác, trạng thái",
+        "03",
+        "Thiết kế hệ thống",
+        "Kiến trúc, CSDL, bảo mật, giao diện",
+        "04",
+        "Đánh giá & kết luận",
+        "Truy vết, hạn chế và hướng phát triển"
+      ],
+      "pictures": 1,
+      "shapes": 26
+    },
+    {
+      "part": "ppt/slides/slide3.xml",
+      "texts": [
+        "01",
+        "Bối cảnh đề tài & quy mô giả định",
+        "Nguồn: báo cáo mục 2.1 — số liệu phục vụ thiết kế, không phải thống kê chính thức PTIT.",
+        "INT1342 • QUẢN LÝ MƯỢN TRẢ SÁCH • THƯ VIỆN PTIT",
+        "3",
+        "Đề tài tập trung quản lý từng bản sách vật lý, đồng thời cho phép bạn đọc tra cứu và đặt trước theo đầu sách.",
+        "5.000",
+        "ĐẦU SÁCH",
+        "Đối tượng tra cứu",
+        "15.000",
+        "BẢN SÁCH",
+        "Theo mã cá biệt",
+        "4.000",
+        "BẠN ĐỌC",
+        "Thẻ thư viện",
+        "100",
+        "ĐỒNG THỜI",
+        "Người dùng giả định",
+        "Định hướng: nhất quán dữ liệu • giảm thao tác tại quầy • phục vụ đặt trước công bằng"
+      ],
+      "pictures": 1,
+      "shapes": 26
+    },
+    {
+      "part": "ppt/slides/slide4.xml",
+      "texts": [
+        "02",
+        "Từ bất cập nghiệp vụ đến giải pháp",
+        "INT1342 • QUẢN LÝ MƯỢN TRẢ SÁCH • THƯ VIỆN PTIT",
+        "4",
+        "BÀI TOÁN",
+        "GIẢI PHÁP ĐỀ XUẤT",
+        "Khó biết bản sách ở đâu",
+        "→",
+        "Mã cá biệt + trạng thái từng bản",
+        "Mượn/trả nhiều thao tác",
+        "→",
+        "Quét mã vạch tại quầy",
+        "Hết sách, giữ chỗ thủ công",
+        "→",
+        "Đặt trước theo đầu sách + FIFO",
+        "Phạt và xử lý mất thiếu thống nhất",
+        "→",
+        "Áp dụng BR10/BR11 + lưu vết",
+        "Báo cáo thủ công",
+        "→",
+        "Thống kê lưu thông theo kỳ"
+      ],
+      "pictures": 1,
+      "shapes": 35
+    },
+    {
+      "part": "ppt/slides/slide5.xml",
+      "texts": [
+        "03",
+        "Phạm vi triển khai và ranh giới hệ thống",
+        "INT1342 • QUẢN LÝ MƯỢN TRẢ SÁCH • THƯ VIỆN PTIT",
+        "5",
+        "TRONG PHẠM VI",
+        "• Đầu sách, tác giả, thể loại, bản sách",
+        "• Bạn đọc, thẻ và tài khoản",
+        "• Mượn, trả, gia hạn, đặt trước",
+        "• Vi phạm, tiền phạt, bồi thường",
+        "• Nhắc hạn email, báo cáo, cấu hình",
+        "NGOÀI PHẠM VI",
+        "• Mua sắm và nhà cung cấp",
+        "• Liên thông trực tuyến với hệ đào tạo",
+        "• Sách điện tử, đọc trực tuyến",
+        "• Thanh toán trực tuyến",
+        "• Tự mượn không cần thủ thư"
+      ],
+      "pictures": 1,
+      "shapes": 12
+    },
+    {
+      "part": "ppt/slides/slide6.xml",
+      "texts": [
+        "04",
+        "Các nhóm người dùng và quyền nghiệp vụ",
+        "INT1342 • QUẢN LÝ MƯỢN TRẢ SÁCH • THƯ VIỆN PTIT",
+        "6",
+        "BẠN ĐỌC",
+        "Tra cứu • gia hạn",
+        "Đặt/hủy đặt trước",
+        "Xem lịch sử cá nhân",
+        "THỦ THƯ",
+        "Quét mã mượn/trả",
+        "Quản lý kho & thẻ",
+        "Xử lý mất, thu phạt",
+        "QUẢN LÍ THƯ VIỆN",
+        "Quyền của thủ thư",
+        "Duyệt miễn giảm",
+        "Quy định & thống kê",
+        "QUẢN TRỊ VIÊN",
+        "Tài khoản nhân viên",
+        "Gán vai trò",
+        "Hỗ trợ vận hành",
+        "Tác nhân ngoài: Bộ định thời, Dịch vụ thư điện tử, nguồn tệp dữ liệu bạn đọc"
+      ],
+      "pictures": 1,
+      "shapes": 20
+    },
+    {
+      "part": "ppt/slides/slide7.xml",
+      "texts": [
+        "05",
+        "Quy trình mượn sách: AS-IS và TO-BE",
+        "INT1342 • QUẢN LÝ MƯỢN TRẢ SÁCH • THƯ VIỆN PTIT",
+        "7",
+        "AS-IS • KỊCH BẢN NGHIỆP VỤ KẾ THỪA",
+        "1",
+        "Phiếu tạm",
+        "Bạn đọc",
+        "→",
+        "2",
+        "Kiểm tra thẻ",
+        "Thủ thư",
+        "→",
+        "3",
+        "Lấy & quét sách",
+        "Thủ thư",
+        "→",
+        "4",
+        "Ghi phiếu",
+        "Nhập/viết",
+        "TO-BE • XỬ LÝ TRÊN HỆ THỐNG ĐỀ XUẤT",
+        "1",
+        "Quét thẻ",
+        "Kiểm tra BR",
+        "→",
+        "2",
+        "Quét bản sách",
+        "Mã cá biệt",
+        "→",
+        "3",
+        "Kiểm tra",
+        "Hạn mức, giữ",
+        "→",
+        "4",
+        "Xác nhận",
+        "Giao dịch",
+        "→",
+        "5",
+        "In biên nhận",
+        "Hạn trả",
+        "Nguyên tắc: mã cá biệt để quản lý bản vật lý; kiểm tra quy định và ghi nhận dữ liệu trong một giao dịch."
+      ],
+      "pictures": 1,
+      "shapes": 53
+    },
+    {
+      "part": "ppt/slides/slide8.xml",
+      "texts": [
+        "HỌC VIỆN CÔNG NGHỆ BƯU CHÍNH VIỄN THÔNG",
+        "KHOA CÔNG NGHỆ THÔNG TIN 1",
+        "PHẦN I",
+        "ĐẶC TẢ YÊU CẦU",
+        "PHẦN MỀM",
+        "•",
+        "Use case và luồng nghiệp vụ",
+        "•",
+        "Quy tắc nghiệp vụ BR01–BR13",
+        "•",
+        "Yêu cầu phi chức năng NFR01–NFR10",
+        "PTIT"
+      ],
+      "pictures": 1,
+      "shapes": 13
+    },
+    {
+      "part": "ppt/slides/slide9.xml",
+      "texts": [
+        "5.2",
+        "Bức tranh chức năng: 17 use case",
+        "INT1342 • QUẢN LÝ MƯỢN TRẢ SÁCH • THƯ VIỆN PTIT",
+        "9",
+        "UC01–UC04",
+        "Tài khoản & bạn đọc",
+        "Đăng nhập; nhân viên; thẻ bạn đọc",
+        "UC05–UC07",
+        "Kho & tra cứu",
+        "Đầu sách; bản sách; tìm kiếm",
+        "UC08–UC13",
+        "Lưu thông cốt lõi",
+        "Mượn • trả • gia hạn • đặt trước • hủy • mất",
+        "UC14–UC17",
+        "Điều hành",
+        "Thu phạt; lịch tự động; thống kê; quy định",
+        "TRỌNG TÂM TRÌNH BÀY: UC08 • UC09 • UC10 • UC11 • UC13"
+      ],
+      "pictures": 1,
+      "shapes": 24
+    },
+    {
+      "part": "ppt/slides/slide10.xml",
+      "texts": [
+        "UC08",
+        "Mượn sách – kiểm soát trước khi ghi phiếu",
+        "Tác nhân chính: Thủ thư | Chương 5.5.8 • 9.1 • 16.1",
+        "INT1342 • QUẢN LÝ MƯỢN TRẢ SÁCH • THƯ VIỆN PTIT",
+        "10",
+        "1",
+        "Quét thẻ",
+        "BR01, 02, 04",
+        "→",
+        "2",
+        "Quét bản",
+        "BR05, 06",
+        "→",
+        "3",
+        "Tính hạn",
+        "BR03",
+        "→",
+        "4",
+        "Xác nhận",
+        "Một giao dịch",
+        "ĐIỀU KIỆN",
+        "Thẻ còn hạn; không quá hạn/nợ vượt ngưỡng; số bản chưa vượt hạn mức; bản sách hợp lệ.",
+        "KẾT QUẢ",
+        "Tạo PhieuMuon + ChiTietMuon; chuyển bản sang “Đang mượn”; cập nhật đặt trước liên quan.",
+        "Thất bại → rollback; không ghi phiếu mượn dở dang."
+      ],
+      "pictures": 1,
+      "shapes": 33
+    },
+    {
+      "part": "ppt/slides/slide11.xml",
+      "texts": [
+        "UC09",
+        "Trả sách – tự động quyết định bản về kệ hay giữ",
+        "Tác nhân chính: Thủ thư | Chương 5.5.9 • 9.2 • 16.2",
+        "INT1342 • QUẢN LÝ MƯỢN TRẢ SÁCH • THƯ VIỆN PTIT",
+        "11",
+        "1",
+        "Quét mã",
+        "Bản sách",
+        "→",
+        "2",
+        "Tìm lượt mượn",
+        "Đang mở",
+        "→",
+        "3",
+        "Đánh giá",
+        "Hư hỏng, quá hạn",
+        "→",
+        "4",
+        "Ghi trả",
+        "Đã trả",
+        "→",
+        "5",
+        "Phân bổ",
+        "FIFO hoặc sẵn sàng",
+        "SAU KHI TRẢ: ĐẦU SÁCH CÓ ĐẶT TRƯỚC ĐANG CHỜ?",
+        "CÓ",
+        "Giữ bản cho bạn đọc đầu hàng + email",
+        "KHÔNG",
+        "Chuyển bản sang “Sẵn sàng”",
+        "Tiền phạt phát sinh được lập riêng; có thể thu sau thông qua UC14."
+      ],
+      "pictures": 1,
+      "shapes": 40
+    },
+    {
+      "part": "ppt/slides/slide12.xml",
+      "texts": [
+        "UC10–11",
+        "Bạn đọc tự phục vụ: Gia hạn & Đặt trước",
+        "INT1342 • QUẢN LÝ MƯỢN TRẢ SÁCH • THƯ VIỆN PTIT",
+        "12",
+        "UC10 · GIA HẠN",
+        "1. Chọn lượt đang mượn.",
+        "2. Kiểm tra thẻ, hạn và số lần gia hạn.",
+        "3. Không có người chờ cùng đầu sách.",
+        "4. Cộng số ngày gia hạn, lưu hạn mới.",
+        "UC11 · ĐẶT TRƯỚC",
+        "1. Chọn đầu sách đã hết bản sẵn sàng.",
+        "2. Kiểm tra hạn mức đặt trước.",
+        "3. Tạo yêu cầu “Đang chờ”.",
+        "4. Hiển thị vị trí FIFO, gửi email.",
+        "Không đồng nhất hai đơn vị: gia hạn theo lượt mượn • đặt trước theo đầu sách"
+      ],
+      "pictures": 1,
+      "shapes": 14
+    },
+    {
+      "part": "ppt/slides/slide13.xml",
+      "texts": [
+        "UC13",
+        "Xử lý báo mất – bồi thường và lưu lịch sử",
+        "INT1342 • QUẢN LÝ MƯỢN TRẢ SÁCH • THƯ VIỆN PTIT",
+        "13",
+        "1",
+        "Xác định",
+        "Lượt đang mở",
+        "→",
+        "2",
+        "Chọn hình thức",
+        "Tiền / bản thay",
+        "→",
+        "3",
+        "Tính nghĩa vụ",
+        "BR10, BR11",
+        "→",
+        "4",
+        "Xác nhận",
+        "Mất + khoản phạt",
+        "BỒI THƯỜNG BẰNG TIỀN",
+        "Giá bìa × hệ số bồi thường + phí xử lý; cộng tiền quá hạn nếu có.",
+        "BỒI THƯỜNG BẰNG BẢN",
+        "Nộp bản thay thế cùng đầu sách; ghi bản vật lý mới, áp dụng phí xử lý.",
+        "BR12: bản sách mất không bị xóa khỏi hệ thống, chỉ thay đổi trạng thái."
+      ],
+      "pictures": 1,
+      "shapes": 32
+    },
+    {
+      "part": "ppt/slides/slide14.xml",
+      "texts": [
+        "BR",
+        "Các quy tắc nghiệp vụ điều khiển hệ thống",
+        "13 quy tắc BR01–BR13; tham số bên dưới kế thừa tình huống giả định của báo cáo.",
+        "INT1342 • QUẢN LÝ MƯỢN TRẢ SÁCH • THƯ VIỆN PTIT",
+        "14",
+        "MÃ",
+        "NHÓM QUY TẮC",
+        "Ý NGHĨA / MẶC ĐỊNH",
+        "BR02 / BR03",
+        "Hạn mức & hạn trả",
+        "Sinh viên: 5 bản / 14 ngày; học viên: 7 / 21; GV-CB: 10 / 30.",
+        "BR07",
+        "Gia hạn",
+        "Tối đa 2 lần × 7 ngày; chặn khi quá hạn hoặc có hàng chờ.",
+        "BR08 / BR09",
+        "Đặt trước & FIFO",
+        "Theo đầu sách; chỉ khi hết bản sẵn sàng; phục vụ theo thứ tự.",
+        "BR10 / BR11",
+        "Phạt & bồi thường",
+        "Phạt quá hạn 2.000đ/ngày; mất: hệ số 1,5 + phí 20.000đ.",
+        "BR12 / BR13",
+        "Lịch sử & duy nhất",
+        "Không xóa chứng từ; mỗi bản tối đa một lượt mượn đang mở.",
+        "Các giá trị phải được Thư viện PTIT xác nhận trước khi triển khai thực tế."
+      ],
+      "pictures": 1,
+      "shapes": 44
+    },
+    {
+      "part": "ppt/slides/slide15.xml",
+      "texts": [
+        "NFR",
+        "Yêu cầu phi chức năng: chỉ tiêu đo được",
+        "Đây là các mục tiêu thiết kế, không phải kết quả đo từ hệ thống đã triển khai.",
+        "INT1342 • QUẢN LÝ MƯỢN TRẢ SÁCH • THƯ VIỆN PTIT",
+        "15",
+        "NFR01",
+        "≤ 2 giây",
+        "95% truy vấn tra cứu ở tải giả định",
+        "NFR02",
+        "≤ 3 giây",
+        "95% giao dịch mượn/trả mỗi bản",
+        "NFR05",
+        "1 thành công",
+        "Hai giao dịch tranh chấp một bản",
+        "NFR07",
+        "≥ 99%",
+        "Sẵn sàng trong giờ phục vụ",
+        "NFR06",
+        "≤ 15 phút",
+        "Email báo bản giữ đã về",
+        "NFR09",
+        "≥ 4/5",
+        "Người thử hoàn thành kịch bản"
+      ],
+      "pictures": 1,
+      "shapes": 31
+    },
+    {
+      "part": "ppt/slides/slide16.xml",
+      "texts": [
+        "HỌC VIỆN CÔNG NGHỆ BƯU CHÍNH VIỄN THÔNG",
+        "KHOA CÔNG NGHỆ THÔNG TIN 1",
+        "PHẦN II",
+        "PHÂN TÍCH",
+        "HỆ THỐNG",
+        "•",
+        "Kiến trúc phân tích và các gói",
+        "•",
+        "Lớp thực thể, BCE và biểu đồ tương tác",
+        "•",
+        "Vòng đời bản sách và hàng chờ đặt trước",
+        "PTIT"
+      ],
+      "pictures": 1,
+      "shapes": 13
+    },
+    {
+      "part": "ppt/slides/slide17.xml",
+      "texts": [
+        "7.1",
+        "Kiến trúc phân tích gồm 5 gói nghiệp vụ",
+        "INT1342 • QUẢN LÝ MƯỢN TRẢ SÁCH • THƯ VIỆN PTIT",
+        "17",
+        "BÁO CÁO THỐNG KÊ",
+        "BẠN ĐỌC",
+        "LƯU THÔNG",
+        "KHO SÁCH",
+        "HỆ THỐNG CHUNG",
+        "Gói Lưu thông là lõi nghiệp vụ; không có phụ thuộc vòng trong mô hình đề xuất."
+      ],
+      "pictures": 1,
+      "shapes": 17
+    },
+    {
+      "part": "ppt/slides/slide18.xml",
+      "texts": [
+        "8.1",
+        "Phân biệt Đầu sách, Bản sách và Lượt mượn",
+        "INT1342 • QUẢN LÝ MƯỢN TRẢ SÁCH • THƯ VIỆN PTIT",
+        "18",
+        "DauSach",
+        "ĐẦU SÁCH",
+        "Tác phẩm / lần xuất bản; ISBN, tác giả, thể loại.",
+        "Tra cứu và đặt trước theo đầu sách.",
+        "BanSach",
+        "BẢN SÁCH",
+        "Cuốn vật lý cụ thể, mã cá biệt riêng.",
+        "Quản lý trạng thái, vị trí, mượn/trả.",
+        "ChiTietMuon",
+        "LƯỢT MƯỢN",
+        "Một bản được mượn trong một phiếu.",
+        "Có hạn trả, số lần gia hạn, trạng thái.",
+        "BanDoc → PhieuMuon → ChiTietMuon → BanSach → DauSach"
+      ],
+      "pictures": 1,
+      "shapes": 20
+    },
+    {
+      "part": "ppt/slides/slide19.xml",
+      "texts": [
+        "8.5",
+        "Biểu đồ lớp thực thể – nguồn từ báo cáo",
+        "13 lớp thực thể; hình gốc tại Chương 8, Hình 8.1. Phóng to trong PowerPoint để xem chi tiết.",
+        "INT1342 • QUẢN LÝ MƯỢN TRẢ SÁCH • THƯ VIỆN PTIT",
+        "19",
+        "ĐIỂM NHẤN",
+        "• 13 lớp thực thể",
+        "• 15 quan hệ R1–R15",
+        "• DatTruoc gắn DauSach",
+        "• ChiTietMuon mang vòng đời mượn"
+      ],
+      "pictures": 2,
+      "shapes": 11
+    },
+    {
+      "part": "ppt/slides/slide20.xml",
+      "texts": [
+        "9.1",
+        "Hiện thực hóa UC08 theo nguyên tắc Boundary–Control–Entity",
+        "INT1342 • QUẢN LÝ MƯỢN TRẢ SÁCH • THƯ VIỆN PTIT",
+        "20",
+        "TÁC NHÂN",
+        "Thủ thư",
+        "→",
+        "BOUNDARY",
+        "Giao diện mượn",
+        "→",
+        "CONTROL",
+        "Điều khiển mượn",
+        "→",
+        "ENTITY",
+        "BanDoc / BanSach",
+        "→",
+        "ENTITY",
+        "ChiTietMuon",
+        "1. Nhận thẻ và mã bản sách",
+        "2. Kiểm tra điều kiện BR",
+        "3. Điều phối giao dịch",
+        "4. Tạo phiếu và lượt mượn",
+        "5. Cập nhật trạng thái bản",
+        "6. Trả kết quả về giao diện",
+        "Lớp giao diện không truy cập trực tiếp lớp thực thể; lớp điều khiển điều phối nghiệp vụ."
+      ],
+      "pictures": 1,
+      "shapes": 35
+    },
+    {
+      "part": "ppt/slides/slide21.xml",
+      "texts": [
+        "10",
+        "Vòng đời bản sách và hàng chờ FIFO",
+        "INT1342 • QUẢN LÝ MƯỢN TRẢ SÁCH • THƯ VIỆN PTIT",
+        "21",
+        "TRẠNG THÁI BẢN SÁCH",
+        "SẴN SÀNG",
+        "Có thể mượn",
+        "ĐANG MƯỢN",
+        "Có lượt mở",
+        "ĐANG GIỮ",
+        "Đặt trước nhận",
+        "CHỜ XỬ LÝ",
+        "Hư hỏng",
+        "MẤT / THANH LÝ",
+        "Không lưu thông",
+        "PHÂN BỔ HÀNG CHỜ",
+        "1",
+        "Có bản về",
+        "Trả / nhập",
+        "→",
+        "2",
+        "Kiểm tra",
+        "Đặt trước",
+        "→",
+        "3",
+        "Giữ bản",
+        "Vị trí đầu",
+        "FIFO theo thời điểm đặt. Nếu không có người chờ, bản quay về “Sẵn sàng”."
+      ],
+      "pictures": 1,
+      "shapes": 40
+    },
+    {
+      "part": "ppt/slides/slide22.xml",
+      "texts": [
+        "HỌC VIỆN CÔNG NGHỆ BƯU CHÍNH VIỄN THÔNG",
+        "KHOA CÔNG NGHỆ THÔNG TIN 1",
+        "PHẦN III",
+        "THIẾT KẾ",
+        "HỆ THỐNG",
+        "•",
+        "Ứng dụng web Java theo mô hình 3 tầng",
+        "•",
+        "Cơ sở dữ liệu MySQL, khóa và giao dịch",
+        "•",
+        "Bảo mật, phân quyền, mockup giao diện",
+        "PTIT"
+      ],
+      "pictures": 1,
+      "shapes": 13
+    },
+    {
+      "part": "ppt/slides/slide23.xml",
+      "texts": [
+        "13",
+        "Thiết kế kiến trúc ứng dụng ba tầng",
+        "INT1342 • QUẢN LÝ MƯỢN TRẢ SÁCH • THƯ VIỆN PTIT",
+        "23",
+        "PRESENTATION",
+        "JSP / View + Servlet điều hướng",
+        "→",
+        "BUSINESS",
+        "Service nghiệp vụ + phân quyền + BR",
+        "→",
+        "PERSISTENCE",
+        "DAO / JDBC + MySQL",
+        "STACK CÔNG NGHỆ ĐỀ XUẤT",
+        "Java 17  •  Jakarta Servlet/JSP  •  Tomcat 10.1  •  JDBC  •  MySQL 8"
+      ],
+      "pictures": 1,
+      "shapes": 20
+    },
+    {
+      "part": "ppt/slides/slide24.xml",
+      "texts": [
+        "17",
+        "Thiết kế cơ sở dữ liệu gồm 17 bảng",
+        "INT1342 • QUẢN LÝ MƯỢN TRẢ SÁCH • THƯ VIỆN PTIT",
+        "24",
+        "13",
+        "BẢNG THỰC THỂ",
+        "BanDoc, DauSach, BanSach, PhieuMuon, ChiTietMuon, DatTruoc, KhoanPhat…",
+        "01",
+        "BẢNG LIÊN KẾT",
+        "tblDauSachTacGia giải quyết quan hệ nhiều–nhiều.",
+        "03",
+        "BẢNG KỸ THUẬT",
+        "tblTaiKhoan, tblNhatKy, tblThongBao.",
+        "Thiết kế theo 3NF, giữ khóa ngoại và lưu số tiền tại thời điểm giao dịch."
+      ],
+      "pictures": 1,
+      "shapes": 20
+    },
+    {
+      "part": "ppt/slides/slide25.xml",
+      "texts": [
+        "17.4",
+        "Toàn vẹn dữ liệu khi nhiều giao dịch cùng thao tác",
+        "INT1342 • QUẢN LÝ MƯỢN TRẢ SÁCH • THƯ VIỆN PTIT",
+        "25",
+        "CÁC RÀNG BUỘC",
+        "• Mỗi bản tối đa 1 lượt mượn đang mở.",
+        "• Tối đa 1 đặt trước đang giữ một bản.",
+        "• Bản giữ thuộc đúng đầu sách.",
+        "• Không xóa phiếu, lượt, biên lai.",
+        "CƠ CHẾ THỰC THI",
+        "• UNIQUE / FK / CHECK ở CSDL.",
+        "• Service khóa BanSach khi ghi.",
+        "• Kiểm tra lại trạng thái trong giao dịch.",
+        "• Rollback khi phát hiện xung đột.",
+        "Mục tiêu NFR05: hai giao dịch tranh cùng một bản → chỉ một giao dịch thành công."
+      ],
+      "pictures": 1,
+      "shapes": 14
+    },
+    {
+      "part": "ppt/slides/slide26.xml",
+      "texts": [
+        "14",
+        "Phân quyền và bảo mật dữ liệu cá nhân",
+        "INT1342 • QUẢN LÝ MƯỢN TRẢ SÁCH • THƯ VIỆN PTIT",
+        "26",
+        "VAI TRÒ",
+        "QUYỀN TIÊU BIỂU",
+        "Bạn đọc",
+        "Chỉ xem lịch sử, nợ và đặt trước của chính mình",
+        "Thủ thư",
+        "Nghiệp vụ tại quầy, thẻ bạn đọc, kho sách",
+        "Quản lí thư viện",
+        "Duyệt miễn giảm, cấu hình BR và báo cáo",
+        "Quản trị viên",
+        "Tài khoản nhân viên và phân quyền",
+        "BCrypt + salt • HttpOnly/Secure/SameSite • kiểm tra quyền phía server • audit log"
+      ],
+      "pictures": 1,
+      "shapes": 28
+    },
+    {
+      "part": "ppt/slides/slide27.xml",
+      "texts": [
+        "18.2",
+        "Mockup giao diện tại quầy – Mượn và Trả",
+        "Nguồn: báo cáo Hình 18.2–18.3. Đây là ảnh thiết kế, không phải hệ thống đã triển khai.",
+        "INT1342 • QUẢN LÝ MƯỢN TRẢ SÁCH • THƯ VIỆN PTIT",
+        "27",
+        "UC08 • Quét thẻ, mã cá biệt, xác nhận lập phiếu",
+        "UC09 • Tính phạt, xác định nơi đặt sách sau trả"
+      ],
+      "pictures": 3,
+      "shapes": 9
+    },
+    {
+      "part": "ppt/slides/slide28.xml",
+      "texts": [
+        "18.3",
+        "Mockup cổng bạn đọc – Gia hạn và Đặt trước",
+        "Nguồn: báo cáo Hình 18.4; ảnh mô phỏng luồng sử dụng.",
+        "INT1342 • QUẢN LÝ MƯỢN TRẢ SÁCH • THƯ VIỆN PTIT",
+        "28",
+        "ĐIỂM THIẾT KẾ",
+        "• Tập trung thông tin đang mượn.",
+        "• Hiển thị lượt gia hạn còn lại.",
+        "• Hàng chờ theo đầu sách.",
+        "• Cảnh báo khi không đủ điều kiện."
+      ],
+      "pictures": 2,
+      "shapes": 10
+    },
+    {
+      "part": "ppt/slides/slide29.xml",
+      "texts": [
+        "19–20",
+        "Truy vết yêu cầu đến thiết kế và kế hoạch kiểm thử",
+        "INT1342 • QUẢN LÝ MƯỢN TRẢ SÁCH • THƯ VIỆN PTIT",
+        "29",
+        "1",
+        "NC",
+        "Nhu cầu",
+        "→",
+        "2",
+        "F / UC",
+        "Tính năng",
+        "→",
+        "3",
+        "BR / NFR",
+        "Quy tắc",
+        "→",
+        "4",
+        "Lớp / CSDL",
+        "Thiết kế",
+        "→",
+        "5",
+        "TC",
+        "Kiểm thử",
+        "ĐÃ THỰC HIỆN TRONG BÁO CÁO",
+        "Đặc tả, mô hình lớp, biểu đồ tuần tự, thiết kế CSDL và ma trận truy vết.",
+        "CẦN THỰC HIỆN KHI TRIỂN KHAI",
+        "Chạy script SQL; test giao dịch; test đồng thời; đo NFR; kiểm thử khả dụng.",
+        "Các ca kiểm thử trong tài liệu là đề xuất, chưa có kết quả thực thi được cung cấp."
+      ],
+      "pictures": 1,
+      "shapes": 37
+    },
+    {
+      "part": "ppt/slides/slide30.xml",
+      "texts": [
+        "21.2",
+        "Hạn chế, vấn đề mở và hướng phát triển",
+        "INT1342 • QUẢN LÝ MƯỢN TRẢ SÁCH • THƯ VIỆN PTIT",
+        "30",
+        "CÒN HẠN CHẾ",
+        "• Chưa có mã nguồn, CSDL chạy thử.",
+        "• Chưa xác nhận quy định thư viện thực tế.",
+        "• Chưa đo NFR theo quy mô giả định.",
+        "• NFR10 ngoại tuyến chưa hoàn thiện.",
+        "• Chỉ 5 UC được phân tích sâu.",
+        "HƯỚNG TIẾP THEO",
+        "• Xác nhận quy tắc PTIT, ngày nghỉ.",
+        "• Hoàn thiện các UC còn lại.",
+        "• Kiểm thử rollback, tranh chấp.",
+        "• Thử nghiệm với thủ thư, bạn đọc.",
+        "• Đánh giá mở rộng nhiều cơ sở."
+      ],
+      "pictures": 1,
+      "shapes": 12
+    },
+    {
+      "part": "ppt/slides/slide31.xml",
+      "texts": [
+        "KL",
+        "Kết luận – giá trị của phương án thiết kế",
+        "INT1342 • QUẢN LÝ MƯỢN TRẢ SÁCH • THƯ VIỆN PTIT",
+        "31",
+        "NHẤT QUÁN NGHIỆP VỤ",
+        "Tách",
+        " ",
+        "Đầu",
+        " ",
+        "sách",
+        " / ",
+        "Bản",
+        " ",
+        "sách",
+        " / ",
+        "Lượt",
+        " ",
+        "mượn",
+        ".",
+        "01",
+        "CÓ THỂ TRUY VẾT",
+        "BR, NFR và 5 UC chính đi xuyên các lớp thiết kế.",
+        "02",
+        "BƯỚC TIẾP THEO",
+        "Có kiến trúc, dữ liệu và đầu vào lập trình/kiểm thử.",
+        "03",
+        "XIN CẢM ƠN THẦY VÀ CÁC BẠN!"
+      ],
+      "pictures": 1,
+      "shapes": 19
+    }
+  ],
+  "preview_count": 31
+}
